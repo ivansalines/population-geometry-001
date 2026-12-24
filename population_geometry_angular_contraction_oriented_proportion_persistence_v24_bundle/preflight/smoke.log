@@ -1,0 +1,65 @@
+SELF TEST PASS: Pythagorean shape, sign reflection, distinct planes, stable vector angles
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v22": "9dc1116c5436d970c198d07610252fa5eacef7e911c1e59cbeec65851c199f76",
+    "v23": "d1c819cea5fd53fece1e64f044a4645eae14bda3bc67a3e9a399444640819052"
+  },
+  "hashes_verified": {
+    "v22": 9,
+    "v23": 8
+  },
+  "windows": 64,
+  "variants": 320,
+  "comparisons": 1560,
+  "comparison_counts": {
+    "NORMALIZATION": 640,
+    "STRIDE": 480,
+    "ADJACENT_CENTER": 280,
+    "METHOD": 160
+  },
+  "near_345": 9,
+  "newton_sign_agreements": 320,
+  "errors": {
+    "parent_vectors": 0.0,
+    "parent_cosine": 4.440892098500626e-16,
+    "parent_norms": 5.551115123125783e-17,
+    "parent_alpha": 1.7763568394002505e-15,
+    "unit_circle": 6.661338147750939e-16,
+    "local_path_budget": 0.0,
+    "parent_newton_alpha": 1.7763568394002505e-15,
+    "commutator_sign": 1.1119230536316138e-13
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal width-8 root-bearing segments and counterfactual projections; no new solver data or physical time",
+    "Euclidean raw-Q metric; directions are expressed in ordered pair-role coordinates, not physical spatial vectors",
+    "Adjacent centers use different physical pairs; comparison is between rank roles, not a trajectory",
+    "Normalized proportions remove amplitude and acute angles remove sign; plane principal angles are unoriented",
+    "Five normalization variants and eight stencils are correlated, not independent samples; no periodicity inference",
+    "Newton comparison uses parent local predictions on full projected profiles, not blind independent prediction",
+    "3-4-5 screen retained for illustration only; no angle used in selection; kappa unchanged postselection"
+  ]
+}
+ center  rows  acute_min  acute_median  acute_max  positive  negative  error_median  parallel_median  orthogonal_median  newton_angle_error_max  path_fraction_median
+    6.0    40  13.200926     31.987202  79.008681        34         6      0.034550         0.030004           0.013346                1.410013                   0.0
+    7.0    40  20.969500     49.259432  84.641375        20        20      0.013546         0.003394           0.008943                0.000000                   0.0
+    8.0    40  23.329627     33.068052  81.335274         7        33      0.015129         0.007177           0.011387                1.383896                   0.0
+    9.0    40  34.603316     54.560206  89.918945        32         8      0.022611         0.007058           0.017508                0.520684                   0.0
+   10.0    40  20.629070     26.905234  70.097538        36         4      0.007429         0.006197           0.003708                0.000000                   0.0
+   11.0    40  22.995219     44.442578  89.167021        31         9      0.006188         0.004306           0.004090                0.000000                   0.0
+   12.0    40  12.845293     20.646494  29.370805        30        10      0.000665         0.000624           0.000232                0.000000                   0.0
+   13.0    40  33.758581     46.563237  87.241556        27        13      0.000573         0.000334           0.000516                0.000000                   0.0
+   method_a     variant_a  acute_distance  oriented_distance  sign_flip  e_direction_deg  t_direction_deg  plane_max_deg
+three_point           raw        0.500154         138.792572       True         1.160588       175.811328      12.150071
+three_point normalized_h1        0.499411         139.035768       True         1.260891       176.078719      11.834493
+three_point normalized_h2        0.440996         138.981583       True         1.141548       175.706406      12.565169
+three_point normalized_h4        0.526970         139.065643       True         1.185846       175.687301      12.526260
+three_point normalized_h8        0.477603         139.011319       True         1.140547       175.734683      12.452224
+ five_point           raw        0.381679         138.491756       True         1.526800       174.367741      16.268133
+ five_point normalized_h1        0.445086         138.717987       True         1.656960       174.634627      16.007737
+ five_point normalized_h2        0.347965         138.617196       True         1.504900       174.127923      16.991936
+ five_point normalized_h4        0.444453         138.715921       True         1.555462       174.139311      16.898251
+ five_point normalized_h8        0.386406         138.656038       True         1.503991       174.194838      16.796848

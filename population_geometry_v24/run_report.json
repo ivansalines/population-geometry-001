@@ -1,0 +1,44 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v22": "9dc1116c5436d970c198d07610252fa5eacef7e911c1e59cbeec65851c199f76",
+    "v23": "d1c819cea5fd53fece1e64f044a4645eae14bda3bc67a3e9a399444640819052"
+  },
+  "hashes_verified": {
+    "v22": 9,
+    "v23": 8
+  },
+  "windows": 64,
+  "variants": 320,
+  "comparisons": 1560,
+  "comparison_counts": {
+    "NORMALIZATION": 640,
+    "STRIDE": 480,
+    "ADJACENT_CENTER": 280,
+    "METHOD": 160
+  },
+  "near_345": 9,
+  "newton_sign_agreements": 320,
+  "errors": {
+    "parent_vectors": 0.0,
+    "parent_cosine": 3.3306690738754696e-16,
+    "parent_norms": 5.551115123125783e-17,
+    "parent_alpha": 0.0,
+    "unit_circle": 6.661338147750939e-16,
+    "local_path_budget": 0.0,
+    "parent_newton_alpha": 0.0,
+    "commutator_sign": 1.1119230536316138e-13
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal width-8 root-bearing segments and counterfactual projections; no new solver data or physical time",
+    "Euclidean raw-Q metric; directions are expressed in ordered pair-role coordinates, not physical spatial vectors",
+    "Adjacent centers use different physical pairs; comparison is between rank roles, not a trajectory",
+    "Normalized proportions remove amplitude and acute angles remove sign; plane principal angles are unoriented",
+    "Five normalization variants and eight stencils are correlated, not independent samples; no periodicity inference",
+    "Newton comparison uses parent local predictions on full projected profiles, not blind independent prediction",
+    "3-4-5 screen retained for illustration only; no angle used in selection; kappa unchanged postselection"
+  ]
+}
