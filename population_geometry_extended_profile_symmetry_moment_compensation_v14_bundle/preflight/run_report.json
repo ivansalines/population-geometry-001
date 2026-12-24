@@ -1,0 +1,39 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v13_hashes_verified": 9,
+  "parent_lobes": 1395,
+  "valid_closed_lobes": 1155,
+  "excluded_lobes": 240,
+  "matched_lobe_families": 125,
+  "matched_windows": 113,
+  "match_status_counts": {
+    "MATCHED": 113,
+    "COUNT_OR_SUPPORT_MISMATCH": 9
+  },
+  "small_edge_count": 110,
+  "small_edge_large_profile": 49,
+  "profile_range_smaller_than_edge_range": 120,
+  "max_replay_errors": {
+    "continuity": 8.470329472543003e-22,
+    "endpoint": 2.7483075852074344e-22,
+    "green": 2.567568621364598e-21,
+    "odd_profile": 1.6055575689654267e-21,
+    "odd_projection": 6.019629239517599e-13,
+    "moment_1": 3.216038546582922e-13,
+    "moment_3": 1.3139489496438728e-13,
+    "moment_5": 6.859096624012295e-14
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal affine primitive geometry, no new solver data or physical symmetry/stability certification",
+    "Closed uncensored v13 valid lobes only; excluded lobes retained in parent",
+    "Endpoint residual checked before setting zero; ties in peak location reported first and last",
+    "Concentration is normalized area of overlap, not physical density; effective width is inverse participation of normalized profile",
+    "Odd-profile jump split inherits symmetric v13 convention; projected L1 contribution is signed and not causal",
+    "Matched families require equal counts and common overlap in all eight stencils; correlated data, no extrapolation",
+    "Kappa copied unchanged, postselection only"
+  ]
+}

@@ -1,0 +1,65 @@
+./README.md: OK
+./preflight/extended_profile_symmetry.html: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/match_status.csv: OK
+./preflight/matched_stencil_moments.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/population_quantiles.csv: OK
+./preflight/profile_moments.csv: OK
+./preflight/profile_samples.csv.gz: OK
+./preflight/run_report.json: OK
+./preflight/smoke.log: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v14.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: symmetric/asymmetric triangles, exact moments, reflected profile, Green split
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v13_hashes_verified": 9,
+  "parent_lobes": 1395,
+  "valid_closed_lobes": 1155,
+  "excluded_lobes": 240,
+  "matched_lobe_families": 125,
+  "matched_windows": 113,
+  "match_status_counts": {
+    "MATCHED": 113,
+    "COUNT_OR_SUPPORT_MISMATCH": 9
+  },
+  "small_edge_count": 110,
+  "small_edge_large_profile": 49,
+  "profile_range_smaller_than_edge_range": 120,
+  "max_replay_errors": {
+    "continuity": 8.470329472543003e-22,
+    "endpoint": 2.7483075852074344e-22,
+    "green": 2.567568621364598e-21,
+    "odd_profile": 1.6055575689654267e-21,
+    "odd_projection": 6.019629239517599e-13,
+    "moment_1": 3.216038546582922e-13,
+    "moment_3": 1.3139489496438728e-13,
+    "moment_5": 6.859096624012295e-14
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal affine primitive geometry, no new solver data or physical symmetry/stability certification",
+    "Closed uncensored v13 valid lobes only; excluded lobes retained in parent",
+    "Endpoint residual checked before setting zero; ties in peak location reported first and last",
+    "Concentration is normalized area of overlap, not physical density; effective width is inverse participation of normalized profile",
+    "Odd-profile jump split inherits symmetric v13 convention; projected L1 contribution is signed and not causal",
+    "Matched families require equal counts and common overlap in all eight stencils; correlated data, no extrapolation",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
+                             0.05      0.25      0.50      0.75      0.95
+edge_defect          2.497718e-03  0.009638  0.025056  0.120757  0.664213
+profile_defect       2.197478e-03  0.004440  0.011797  0.119165  0.339212
+centroid_x           4.191240e-01  0.496532  0.499330  0.500980  0.537740
+peak_x               1.358446e-01  0.392432  0.480807  0.528428  0.771263
+mass_q50             3.864172e-01  0.497041  0.499670  0.502004  0.552631
+mass_iqr             2.926219e-01  0.293666  0.304793  0.361855  0.450006
+effective_width      7.150337e-01  0.750960  0.756975  0.826069  0.926656
+central_half_mass    5.470064e-01  0.658601  0.737194  0.749249  0.750127
+odd_l1_cancellation  3.375078e-15  0.106314  0.378390  0.703577  0.946441
