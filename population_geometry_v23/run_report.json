@@ -1,0 +1,39 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v22": "9dc1116c5436d970c198d07610252fa5eacef7e911c1e59cbeec65851c199f76"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v22": 9
+  },
+  "windows": 64,
+  "projection_variants": 320,
+  "root_rows": 1280,
+  "model_tests": 2560,
+  "full_improves": 127,
+  "near_345": 9,
+  "errors": {
+    "original_root_replay": 0.0,
+    "projected_root_replay": 0.0,
+    "commutator_sign": 1.1119230536316138e-13,
+    "pythagorean": 7.632783294297951e-17,
+    "orthogonality": 9.107298248878237e-18,
+    "gain_identity": 5.551115123125783e-17,
+    "finite_shift_budget": 0.0
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal piecewise affine profiles and width-8 root-bearing segments; no new solver data or physical time",
+    "Oracle alignment uses actual projected roots, not predictive; Euclidean raw-Q metric, signed alpha",
+    "Newton steps use full projected profile and inherited frozen estimate, not projected roots; no blind solver prediction; invalid steps retained, no clipping or search fallback",
+    "Local/path split uses actual root for evaluation and is reference dependent; knot count is diagnostic not physical curvature",
+    "Near-3-4-5 screen is illustrative: absolute difference of parallel norm fraction from 0.8 <= 0.01; not a physical threshold",
+    "Windows and stencils correlated; kappa unchanged postselection only"
+  ]
+}
