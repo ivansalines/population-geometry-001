@@ -1,0 +1,79 @@
+SELF TEST PASS: even radial weights, held-out errors, isolated roots
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v19": "de93d04e4cd2a014eb0133cf5052860d7e16b681b4137b2746840dd0c7383247"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v19": 11
+  },
+  "windows": 400,
+  "four_root_windows": 64,
+  "order_margin_tests": 768,
+  "margin_disagreements": 2,
+  "strict_reversals": 2,
+  "primitive_holdout_tests": 768,
+  "target_sample_tests": 1024,
+  "center_residual_tests": 192,
+  "max_errors": {
+    "root_replay": 0.0,
+    "v19_prediction": 0.0,
+    "v19_error_identity": 0.0,
+    "P_sum": 0.0,
+    "secant_budget": 2.4868995751603507e-14,
+    "secant_split": 1.554312234475219e-14
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Nominal affine primitives on inherited root-bearing segments, not new solver or physical time",
+    "Radial parity follows swapping L and R, not smoothness or polynomial law; divided difference order depends on width; primitive replay is restricted to width 8",
+    "Strict primitive holdout excludes entire target primitive; segment selection inherited from collective root, not blind independent data; unique means one isolated sign crossing, not a certificate excluding tangencies or zero intervals",
+    "Target-sample secants use held pair values at predetermined offsets, not strict pair holdout; extrapolations within segment allowed",
+    "Adjacent-centre residual holdout uses rank roles, not same physical pair; correlated stencils and windows",
+    "Residual and margin identities use truth and are explanatory not predictive; mean-slope split is a convention using observed roots; tie screen 1e-8 Q",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
+ center                      model  tests  unique correct  median_abs_error  median_relative_error
+    6.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.357693               0.009426
+    6.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          1.918592               0.050372
+    6.0        ROOT_EVEN_QUADRATIC     32      32      32          0.228688               0.006027
+    7.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.143140               0.005093
+    7.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          0.064695               0.002306
+    7.0        ROOT_EVEN_QUADRATIC     32      32      32          0.046774               0.001664
+    8.0   PRIMITIVE_EVEN_QUADRATIC     32      30      30          0.043859               0.002365
+    8.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          0.363309               0.019556
+    8.0        ROOT_EVEN_QUADRATIC     32      32      32          0.028602               0.001541
+    9.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.036998               0.003291
+    9.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          0.516993               0.046360
+    9.0        ROOT_EVEN_QUADRATIC     32      32      32          0.021751               0.001932
+   10.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.009429               0.001533
+   10.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          0.392976               0.063804
+   10.0        ROOT_EVEN_QUADRATIC     32      32      32          0.012653               0.002057
+   11.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.031252               0.011539
+   11.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      24          0.231501               0.082728
+   11.0        ROOT_EVEN_QUADRATIC     32      32      32          0.061508               0.022742
+   12.0   PRIMITIVE_EVEN_QUADRATIC     32      32      30          0.022054               0.050223
+   12.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      22          0.212367               0.515515
+   12.0        ROOT_EVEN_QUADRATIC     32      32      30          0.019551               0.044577
+   13.0   PRIMITIVE_EVEN_QUADRATIC     32      32      32          0.039718               0.036236
+   13.0 PRIMITIVE_RADIAL_QUADRATIC     32      32      32          0.121232               0.107253
+   13.0        ROOT_EVEN_QUADRATIC     32      32      32          0.033660               0.029916
+ center  offset  tests  unique  correct  median_abs_error
+   12.0       2     32      32       22          0.013361
+   12.0       4     32      32       17          0.044817
+   12.0       8     32      32       16          0.161410
+   12.0      16     32      32        8          0.616550
+ center  tests  correct  median_abs_error  median_residual_error
+    7.0     32       32          0.065114               0.325571
+    8.0     32       32          0.054807               0.180363
+    9.0     32       32          0.011057               0.038620
+   10.0     32       32          0.029369               0.118043
+   11.0     32       32          0.041261               0.158733
+   12.0     32       21          0.031718               0.114064

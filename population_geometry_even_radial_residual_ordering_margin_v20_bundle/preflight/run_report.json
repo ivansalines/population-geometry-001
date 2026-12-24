@@ -1,0 +1,41 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v19": "de93d04e4cd2a014eb0133cf5052860d7e16b681b4137b2746840dd0c7383247"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v19": 11
+  },
+  "windows": 400,
+  "four_root_windows": 64,
+  "order_margin_tests": 768,
+  "margin_disagreements": 2,
+  "strict_reversals": 2,
+  "primitive_holdout_tests": 768,
+  "target_sample_tests": 1024,
+  "center_residual_tests": 192,
+  "max_errors": {
+    "root_replay": 0.0,
+    "v19_prediction": 0.0,
+    "v19_error_identity": 0.0,
+    "P_sum": 0.0,
+    "secant_budget": 2.4868995751603507e-14,
+    "secant_split": 1.554312234475219e-14
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Nominal affine primitives on inherited root-bearing segments, not new solver or physical time",
+    "Radial parity follows swapping L and R, not smoothness or polynomial law; divided difference order depends on width; primitive replay is restricted to width 8",
+    "Strict primitive holdout excludes entire target primitive; segment selection inherited from collective root, not blind independent data; unique means one isolated sign crossing, not a certificate excluding tangencies or zero intervals",
+    "Target-sample secants use held pair values at predetermined offsets, not strict pair holdout; extrapolations within segment allowed",
+    "Adjacent-centre residual holdout uses rank roles, not same physical pair; correlated stencils and windows",
+    "Residual and margin identities use truth and are explanatory not predictive; mean-slope split is a convention using observed roots; tie screen 1e-8 Q",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
