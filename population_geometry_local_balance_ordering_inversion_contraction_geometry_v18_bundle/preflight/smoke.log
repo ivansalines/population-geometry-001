@@ -1,0 +1,127 @@
+SELF TEST PASS: crossing, zero interval, tie, permutation, spread identity
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v16_manifest_sha256": "3b19f1d939cc725620b3cb6365836f9bfe22d9d0ca10cd6f440ca9985b48a9e3",
+  "v17_manifest_sha256": "d455408757f3edbc3ce6026039f2c5548cd1726409dc555a7fada3011a697f84",
+  "hashes_verified": {
+    "v8": 12,
+    "v16": 8,
+    "v17": 6
+  },
+  "windows": 400,
+  "pair_root_inventories": 1080,
+  "unique_segment_windows": 400,
+  "selected_complete_windows": 240,
+  "eligible_lobes": 624,
+  "max_replay_root_error": 0.0,
+  "nested_comparisons": 408,
+  "nested_max_root_difference": 0.0,
+  "nested_order_disagreements": 0,
+  "adjacent_opposite_order_counts": {
+    "segment": 112,
+    "selected": 112
+  },
+  "all_eight_order_persistence": {
+    "segment": {
+      "families": 50,
+      "same_permutation": 50
+    },
+    "selected": {
+      "families": 30,
+      "same_permutation": 30
+    }
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Nominal affine crossings on root-bearing segments only; no new solver data or physical time",
+    "Unique segment mode requires one isolated sign crossing per pair; zero intervals and tangencies excluded",
+    "Selected mode requires exactly one eligible v17 lobe per exchange and consistent shared roots",
+    "Adjacent centers use rank roles, not identical physical winding pairs; secant zero is descriptive, not a measured continuous crossing",
+    "Nested comparisons use exact physical pair labels at fixed center; correlated windows and stencils",
+    "Coordinate tie screen 1e-8 Q is numerical only; kappa unchanged postselection"
+  ]
+}
+    mode  width  center  windows  span_median  rms_median  mean_abs_gap_median  positive  negative  ties permutations
+ segment      4     4.0        8     8.027962    4.013981             8.027962         0         8     0          2;1
+ segment      4     5.0        8     8.125384    4.062692             8.125384         0         8     0          2;1
+ segment      4     6.0        8     6.131419    3.065710             6.131419         0         8     0          2;1
+ segment      4     7.0        8     4.120124    2.060062             4.120124         0         8     0          2;1
+ segment      4     8.0        8     2.612355    1.306178             2.612355         0         8     0          2;1
+ segment      4     9.0        8     1.513601    0.756800             1.513601         0         8     0          2;1
+ segment      4    10.0        8     0.777760    0.388880             0.777760         0         8     0          2;1
+ segment      4    11.0        8     0.301225    0.150613             0.301225         0         8     0          2;1
+ segment      4    12.0        8     0.044248    0.022124             0.044248         8         0     0          1;2
+ segment      4    13.0        8     0.239884    0.119942             0.239884         8         0     0          1;2
+ segment      4    14.0        8     0.392950    0.196475             0.392950         8         0     0          1;2
+ segment      4    15.0        8     0.477665    0.238832             0.477665         8         0     0          1;2
+ segment      5     4.5        8    12.004534    6.002267            12.004534         0         8     0          2;1
+ segment      5     5.5        8    10.822645    5.411322            10.822645         0         8     0          2;1
+ segment      5     6.5        8     7.833212    3.916606             7.833212         0         8     0          2;1
+ segment      5     7.5        8     5.162138    2.581069             5.162138         0         8     0          2;1
+ segment      5     8.5        8     3.163455    1.581728             3.163455         0         8     0          2;1
+ segment      5     9.5        8     1.762873    0.881436             1.762873         0         8     0          2;1
+ segment      5    10.5        8     0.821854    0.410927             0.821854         0         8     0          2;1
+ segment      5    11.5        8     0.199445    0.099722             0.199445         0         8     0          2;1
+ segment      5    12.5        8     0.216024    0.108012             0.216024         8         0     0          1;2
+ segment      5    13.5        8     0.478489    0.239245             0.478489         8         0     0          1;2
+ segment      5    14.5        8     0.642161    0.321080             0.642161         8         0     0          1;2
+ segment      6     5.0        8    23.177321    9.602017            15.451547         0        24     0        3;2;1
+ segment      6     6.0        8    18.854485    7.852546            12.569657         0        24     0        3;2;1
+ segment      6     7.0        8    13.082754    5.461930             8.721836         0        24     0        3;2;1
+ segment      6     8.0        8     8.391223    3.506066             5.594149         0        24     0        3;2;1
+ segment      6     9.0        8     4.959353    2.074655             3.306236         0        24     0        3;2;1
+ segment      6    10.0        8     2.617855    1.097676             1.745237         0        24     0        3;2;1
+ segment      6    11.0        8     1.037603    0.434300             0.691735         0        24     0        3;2;1
+ segment      6    12.0        8     0.044248    0.018282             0.029499        16         8     0        1;3;2
+ segment      6    13.0        8     0.683058    0.283157             0.455372        24         0     0        1;2;3
+ segment      6    14.0        8     1.111360    0.459741             0.740907        24         0     0        1;2;3
+ segment      7     5.5        8    28.164482   11.600325            18.776322         0        24     0        3;2;1
+ segment      7     6.5        8    21.900189    9.060762            14.600126         0        24     0        3;2;1
+ segment      7     7.5        8    14.853386    6.157052             9.902257         0        24     0        3;2;1
+ segment      7     8.5        8     9.292677    3.857647             6.195118         0        24     0        3;2;1
+ segment      7     9.5        8     5.322399    2.213628             3.548266         0        24     0        3;2;1
+ segment      7    10.5        8     2.609240    1.089262             1.739493         0        24     0        3;2;1
+ segment      7    11.5        8     0.814225    0.346591             0.542817         0        24     0        3;2;1
+ segment      7    12.5        8     0.381096    0.156162             0.254064        24         0     0        1;2;3
+ segment      7    13.5        8     1.163955    0.477506             0.775970        24         0     0        1;2;3
+ segment      8     6.0        8    37.946216   14.516269            21.093619         0        48     0      4;3;2;1
+ segment      8     7.0        8    28.098174   10.777775            15.543398         0        48     0      4;3;2;1
+ segment      8     8.0        8    18.552439    7.124599            10.239364         0        48     0      4;3;2;1
+ segment      8     9.0        8    11.251874    4.327697             6.199298         0        48     0      4;3;2;1
+ segment      8    10.0        8     6.150352    2.372257             3.381839         0        48     0      4;3;2;1
+ segment      8    11.0        8     2.706707    1.049060             1.476083         0        48     0      4;3;2;1
+ segment      8    12.0        8     0.434159    0.178508             0.220060        16        32     0      4;1;3;2
+ segment      8    13.0        8     1.095397    0.420133             0.621730        48         0     0      1;2;3;4
+selected      4     4.0        8     8.027962    4.013981             8.027962         0         8     0          2;1
+selected      4     8.0        8     2.612355    1.306178             2.612355         0         8     0          2;1
+selected      4     9.0        8     1.513601    0.756800             1.513601         0         8     0          2;1
+selected      4    10.0        8     0.777760    0.388880             0.777760         0         8     0          2;1
+selected      4    11.0        8     0.301225    0.150613             0.301225         0         8     0          2;1
+selected      4    12.0        8     0.044248    0.022124             0.044248         8         0     0          1;2
+selected      4    13.0        8     0.239884    0.119942             0.239884         8         0     0          1;2
+selected      4    14.0        8     0.392950    0.196475             0.392950         8         0     0          1;2
+selected      4    15.0        8     0.477665    0.238832             0.477665         8         0     0          1;2
+selected      5     4.5        8    12.004534    6.002267            12.004534         0         8     0          2;1
+selected      5     8.5        8     3.163455    1.581728             3.163455         0         8     0          2;1
+selected      5     9.5        8     1.762873    0.881436             1.762873         0         8     0          2;1
+selected      5    10.5        8     0.821854    0.410927             0.821854         0         8     0          2;1
+selected      5    11.5        8     0.199445    0.099722             0.199445         0         8     0          2;1
+selected      5    12.5        8     0.216024    0.108012             0.216024         8         0     0          1;2
+selected      5    13.5        8     0.478489    0.239245             0.478489         8         0     0          1;2
+selected      5    14.5        8     0.642161    0.321080             0.642161         8         0     0          1;2
+selected      6    10.0        8     2.617855    1.097676             1.745237         0        24     0        3;2;1
+selected      6    11.0        8     1.037603    0.434300             0.691735         0        24     0        3;2;1
+selected      6    12.0        8     0.044248    0.018282             0.029499        16         8     0        1;3;2
+selected      6    13.0        8     0.683058    0.283157             0.455372        24         0     0        1;2;3
+selected      6    14.0        8     1.111360    0.459741             0.740907        24         0     0        1;2;3
+selected      7     9.5        8     5.322399    2.213628             3.548266         0        24     0        3;2;1
+selected      7    10.5        8     2.609240    1.089262             1.739493         0        24     0        3;2;1
+selected      7    11.5        8     0.814225    0.346591             0.542817         0        24     0        3;2;1
+selected      7    12.5        8     0.381096    0.156162             0.254064        24         0     0        1;2;3
+selected      7    13.5        8     1.163955    0.477506             0.775970        24         0     0        1;2;3
+selected      8    11.0        8     2.706707    1.049060             1.476083         0        48     0      4;3;2;1
+selected      8    12.0        8     0.434159    0.178508             0.220060        16        32     0      4;1;3;2
+selected      8    13.0        8     1.095397    0.420133             0.621730        48         0     0      1;2;3;4

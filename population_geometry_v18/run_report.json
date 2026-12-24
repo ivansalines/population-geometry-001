@@ -1,0 +1,45 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v16_manifest_sha256": "3b19f1d939cc725620b3cb6365836f9bfe22d9d0ca10cd6f440ca9985b48a9e3",
+  "v17_manifest_sha256": "d455408757f3edbc3ce6026039f2c5548cd1726409dc555a7fada3011a697f84",
+  "hashes_verified": {
+    "v8": 12,
+    "v16": 8,
+    "v17": 6
+  },
+  "windows": 400,
+  "pair_root_inventories": 1080,
+  "unique_segment_windows": 400,
+  "selected_complete_windows": 240,
+  "eligible_lobes": 624,
+  "max_replay_root_error": 0.0,
+  "nested_comparisons": 408,
+  "nested_max_root_difference": 0.0,
+  "nested_order_disagreements": 0,
+  "adjacent_opposite_order_counts": {
+    "segment": 112,
+    "selected": 112
+  },
+  "all_eight_order_persistence": {
+    "segment": {
+      "families": 50,
+      "same_permutation": 50
+    },
+    "selected": {
+      "families": 30,
+      "same_permutation": 30
+    }
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Nominal affine crossings on root-bearing segments only; no new solver data or physical time",
+    "Unique segment mode requires one isolated sign crossing per pair; zero intervals and tangencies excluded",
+    "Selected mode requires exactly one eligible v17 lobe per exchange and consistent shared roots",
+    "Adjacent centers use rank roles, not identical physical winding pairs; secant zero is descriptive, not a measured continuous crossing",
+    "Nested comparisons use exact physical pair labels at fixed center; correlated windows and stencils",
+    "Coordinate tie screen 1e-8 Q is numerical only; kappa unchanged postselection"
+  ]
+}
