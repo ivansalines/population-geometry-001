@@ -1,0 +1,38 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v20": "0dd06b8dc0e26153da97ac6648cc0cf53fa68a3ba14a8caac791aa1c9332e56d"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v20": 12
+  },
+  "windows": 64,
+  "anchor_rows": 960,
+  "anchor_valid": 960,
+  "projection_windows": 320,
+  "projection_unique": 320,
+  "profile_knots": 1554,
+  "holdout_rows": 384,
+  "errors": {
+    "root_replay": 0.0,
+    "residual_replay": 1.0658141036401503e-14,
+    "factorial_budget": 2.375877272697835e-14,
+    "projection_relative": 5.612155046546844e-15,
+    "parent_holdout": 1.1368683772161603e-13
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal affine primitives and collective-root segments; width 8 only; no physical time or new solver data",
+    "Factorial split uses true roots and Euclidean projection; reference slope and anchor choices are conventions, not causal attribution",
+    "Profile projection is a diagnostic intervention, not solver-admissible perturbation; slopes estimated at collective root from all four primitives",
+    "Isolated sign-crossing counts do not exclude tangencies or zero intervals; nonunique roots retained",
+    "Neighbor transfer excludes target primitive at target center but uses neighboring rank roles and inherited support; correlated windows; no independent validation; same common support for baseline and transfer",
+    "Kappa copied unchanged, postselection only"
+  ]
+}

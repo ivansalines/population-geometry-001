@@ -1,0 +1,81 @@
+./README.md: OK
+./preflight/anchor_factorial.csv: OK
+./preflight/anchor_summary.csv: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/neighbor_holdout_summary.csv: OK
+./preflight/neighbor_profile_holdout.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/profile_residual_knots.csv: OK
+./preflight/projection_budget.csv: OK
+./preflight/projection_roots.csv: OK
+./preflight/projection_summary.csv: OK
+./preflight/run_report.json: OK
+./preflight/smoke.log: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v21.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: projection, parity residual, unequal-response counterexample, root replay
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v20": "0dd06b8dc0e26153da97ac6648cc0cf53fa68a3ba14a8caac791aa1c9332e56d"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v20": 12
+  },
+  "windows": 64,
+  "anchor_rows": 960,
+  "anchor_valid": 960,
+  "projection_windows": 320,
+  "projection_unique": 320,
+  "profile_knots": 1554,
+  "holdout_rows": 384,
+  "errors": {
+    "root_replay": 0.0,
+    "residual_replay": 1.0658141036401503e-14,
+    "factorial_budget": 2.375877272697835e-14,
+    "projection_relative": 5.612155046546844e-15,
+    "parent_holdout": 1.1368683772161603e-13
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal affine primitives and collective-root segments; width 8 only; no physical time or new solver data",
+    "Factorial split uses true roots and Euclidean projection; reference slope and anchor choices are conventions, not causal attribution",
+    "Profile projection is a diagnostic intervention, not solver-admissible perturbation; slopes estimated at collective root from all four primitives",
+    "Isolated sign-crossing counts do not exclude tangencies or zero intervals; nonunique roots retained",
+    "Neighbor transfer excludes target primitive at target center but uses neighboring rank roles and inherited support; correlated windows; no independent validation; same common support for baseline and transfer",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
+ center        anchor_kind  reference  windows  direct_median  response_median  interaction_median  direct_share_median  response_share_median  interaction_share_median  compensation_median
+   12.0         collective arithmetic        8      -0.088370         0.007434           -0.000141             0.901685               0.096615                  0.001700             0.117875
+   12.0 collective_minus_2 arithmetic        8      -0.014794        -0.081335            0.000036             0.408148               0.588903                  0.001047             0.006292
+   12.0  collective_plus_2 arithmetic        8       0.010118        -0.091236            0.000062             0.122927               0.876882                  0.000791             0.246057
+   12.0               mean arithmetic        8      -0.088441         0.007511           -0.000141             0.901581               0.096720                  0.001699             0.118673
+   12.0             median arithmetic        8      -0.081304         0.000273           -0.000124             0.913427               0.085707                  0.001753             0.004702
+ center       variant  windows  unique  same_order  projected_D_abs_median  removed_D_abs_median  truth_D_abs_median
+   12.0 normalized_h1        8       8           8                0.001814              0.083249            0.081094
+   12.0 normalized_h2        8       8           8                0.002514              0.082291            0.081094
+   12.0 normalized_h4        8       8           8                0.002257              0.083903            0.081094
+   12.0 normalized_h8        8       8           8                0.002126              0.083324            0.081094
+   12.0           raw        8       8           8                0.003389              0.079891            0.081094
+ center                     model  tests  unique correct  median_abs_error
+    7.0                  BASELINE     32      32      32          0.143140
+    7.0 NEIGHBOR_PROFILE_TRANSFER     32      32      32          0.066192
+    8.0                  BASELINE     32      30      30          0.043859
+    8.0 NEIGHBOR_PROFILE_TRANSFER     32      30      30          0.037147
+    9.0                  BASELINE     32      32      32          0.036998
+    9.0 NEIGHBOR_PROFILE_TRANSFER     32      32      32          0.052880
+   10.0                  BASELINE     32      32      32          0.009429
+   10.0 NEIGHBOR_PROFILE_TRANSFER     32      32      32          0.030318
+   11.0                  BASELINE     32      32      32          0.031252
+   11.0 NEIGHBOR_PROFILE_TRANSFER     32      32      32          0.027322
+   12.0                  BASELINE     32      32      30          0.022054
+   12.0 NEIGHBOR_PROFILE_TRANSFER     32      32      22          0.013475
