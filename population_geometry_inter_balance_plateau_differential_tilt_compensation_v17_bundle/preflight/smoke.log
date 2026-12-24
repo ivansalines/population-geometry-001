@@ -1,0 +1,73 @@
+SELF TEST PASS: local and integrated compensation, exact superlevel width
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v16_manifest_sha256": "3b19f1d939cc725620b3cb6365836f9bfe22d9d0ca10cd6f440ca9985b48a9e3",
+  "hashes_verified": {
+    "v8": 12,
+    "v13": 9,
+    "v16": 8
+  },
+  "lobes": 1155,
+  "status_counts": {
+    "ELIGIBLE": 624,
+    "ROOT_COUNT": 379,
+    "ENDPOINT_CUSP_NOT_ISOLATED": 152
+  },
+  "eligible_subcells": 1565,
+  "states": {
+    "DECREASING": 361,
+    "MIXED": 169,
+    "INCREASING": 93,
+    "FLAT_SCREENED": 1
+  },
+  "single_subcell": 226,
+  "relative_max_slope_below_01": 110,
+  "relative_max_slope_below_05": 491,
+  "peak_inside": 624,
+  "matched_families": 125,
+  "all_eight": 78,
+  "all_eight_monotone_reversal": 21,
+  "errors": {
+    "slope_rel": 0.0,
+    "endpoint_budget_rel": 3.0150542950819514e-14,
+    "Q50_abs": 1.1368683772161603e-13
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Nominal affine geometry, not time or physical curvature",
+    "Exactly one isolated crossing per pair, both eligible v16 cusps; branch and slope checked on every internal subcell",
+    "Compensation local L1 vs signed integrated residual, no independent prediction",
+    "Endpoint-tie tilt is a hypothetical additive slope on the interval only, not a perturbation of solver or entire lobe",
+    "Flat screen 1e-8 times maximum absolute lobe slope; near-peak thresholds 0.1% and 1% of height, not uncertainty",
+    "Matched families inherited, correlated stencils and windows; excluded cases retained",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
+ center  lobes  eligible  root_inside_eligible  inter_width_fraction_median  local_compensation_median  net_compensation_median  relative_max_slope_median  inter_height_range_over_peak_median  inter_near_peak_fraction_001_median  near_peak_width_001_median  INCREASING  DECREASING  MIXED  FLAT_SCREENED
+    4.0     16         8                     8                     0.395056                   0.941414                 0.941506                   0.071839                             0.082609                             0.011463                    0.098953           0           6      2              0
+    4.5      8         8                     8                     0.835413                   0.971365                 0.972125                   0.053179                             0.281682                             0.003293                    0.040938           0           6      2              0
+    5.0     64         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    5.5     57         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    6.0     98         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    6.5     31         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    7.0    113         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    7.5     40         0                     0                          NaN                        NaN                      NaN                        NaN                                  NaN                                  NaN                         NaN           0           0      0              0
+    8.0     88        24                    16                     0.417181                   0.988997                 0.991272                   0.024967                             0.014235                             0.092837                    0.243149          12           0     12              0
+    8.5     32        16                    16                     0.471343                   0.983947                 0.987677                   0.027218                             0.025274                             0.047254                    0.150781           6           0     10              0
+    9.0     80        48                    48                     0.342179                   0.984693                 0.991516                   0.031164                             0.015705                             0.102855                    0.244613          12           6     30              0
+    9.5     32        32                    32                     0.277064                   0.990847                 0.994836                   0.018111                             0.008563                             0.100853                    0.310969           6           8     18              0
+   10.0     80        72                    72                     0.146697                   0.990795                 0.992939                   0.012424                             0.003343                             0.372315                    0.550447          11          30     31              0
+   10.5     32        32                    32                     0.113910                   0.985333                 0.990918                   0.021219                             0.004303                             0.279173                    0.608185           0          14     18              0
+   11.0     80        80                    80                     0.061197                   0.990542                 0.991336                   0.014182                             0.001338                             0.909233                    0.489226          10          50     20              0
+   11.5     32        32                    32                     0.033588                   0.986045                 0.987659                   0.016883                             0.001411                             0.722133                    0.207581           8          20      4              0
+   12.0     80        80                    80                     0.004140                   0.977119                 0.977119                   0.022881                             0.000162                             1.000000                    0.052859           2          77      0              1
+   12.5     32        32                    32                     0.018854                   0.971974                 0.971974                   0.028026                             0.001205                             0.831140                    0.179412           2          30      0              0
+   13.0     80        80                    80                     0.034590                   0.978924                 0.978924                   0.028929                             0.001602                             0.611875                    0.263240          10          58     12              0
+   13.5     32        32                    32                     0.051556                   0.983210                 0.983928                   0.017703                             0.002132                             0.469408                    0.296551           4          26      2              0
+   14.0     32        32                    32                     0.046585                   0.983433                 0.984708                   0.022559                             0.002450                             0.442565                    0.330976           8          18      6              0
+   14.5      8         8                     8                     0.062687                   0.984458                 0.984458                   0.018455                             0.002114                             0.471414                    0.307793           0           6      2              0
+   15.0      8         8                     8                     0.046886                   0.986396                 0.986396                   0.013604                             0.001338                             0.767916                    0.366493           2           6      0              0

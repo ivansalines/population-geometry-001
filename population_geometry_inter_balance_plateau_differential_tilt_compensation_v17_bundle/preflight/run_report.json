@@ -1,0 +1,48 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v16_manifest_sha256": "3b19f1d939cc725620b3cb6365836f9bfe22d9d0ca10cd6f440ca9985b48a9e3",
+  "hashes_verified": {
+    "v8": 12,
+    "v13": 9,
+    "v16": 8
+  },
+  "lobes": 1155,
+  "status_counts": {
+    "ELIGIBLE": 624,
+    "ROOT_COUNT": 379,
+    "ENDPOINT_CUSP_NOT_ISOLATED": 152
+  },
+  "eligible_subcells": 1565,
+  "states": {
+    "DECREASING": 361,
+    "MIXED": 169,
+    "INCREASING": 93,
+    "FLAT_SCREENED": 1
+  },
+  "single_subcell": 226,
+  "relative_max_slope_below_01": 110,
+  "relative_max_slope_below_05": 491,
+  "peak_inside": 624,
+  "matched_families": 125,
+  "all_eight": 78,
+  "all_eight_monotone_reversal": 21,
+  "errors": {
+    "slope_rel": 0.0,
+    "endpoint_budget_rel": 3.0150542950819514e-14,
+    "Q50_abs": 1.1368683772161603e-13
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Nominal affine geometry, not time or physical curvature",
+    "Exactly one isolated crossing per pair, both eligible v16 cusps; branch and slope checked on every internal subcell",
+    "Compensation local L1 vs signed integrated residual, no independent prediction",
+    "Endpoint-tie tilt is a hypothetical additive slope on the interval only, not a perturbation of solver or entire lobe",
+    "Flat screen 1e-8 times maximum absolute lobe slope; near-peak thresholds 0.1% and 1% of height, not uncertainty",
+    "Matched families inherited, correlated stencils and windows; excluded cases retained",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
