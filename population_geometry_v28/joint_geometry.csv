@@ -1,0 +1,3 @@
+method,radius_h4,radius_h7,joint_equality_radius,joint_equality_exact,joint_crossing_radius,equality_over_crossing,dual_normal_1,dual_normal_2,shared,union
+three_point,8.94125e-13,1.0694285714285714e-12,1.0694285714285714e-12,3743/3500000000000000,1.0694285714285714e-12,1.0,0,-7/8,16,80
+five_point,1.5526830357142856e-12,1.9510859375e-12,1.9510859375e-12,249739/128000000000000000,1.9510859375e-12,1.0,0,-7/6,32,128
