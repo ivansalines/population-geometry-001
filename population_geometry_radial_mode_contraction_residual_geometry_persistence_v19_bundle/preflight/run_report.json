@@ -1,0 +1,27 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v18_manifest_sha256": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+  "v18_hashes_verified": 11,
+  "windows": 400,
+  "roots": 1080,
+  "mode_rows": 680,
+  "truncation_rows": 680,
+  "root_holdout_rows": 3016,
+  "cluster_rows": 712,
+  "adjacent_mode_rows": 608,
+  "center_holdout_rows": 320,
+  "max_basis_replay_error": 2.2737367544323206e-13,
+  "max_parent_span_error": 0.0,
+  "max_parent_gap_error": 0.0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal roots, restricted to v18 root-bearing segments; no new solver data or physical time",
+    "Discrete radial basis of rank roles; coefficients depend on width and normalization",
+    "Full-basis replay is an identity; truncation uses all roots and is not prediction",
+    "Root holdout fits remaining roots at the same center; radius-power models fixed in advance; outer/inner extrapolation labelled; shared roots and stencils correlated",
+    "Center holdout uses adjacent discrete centers, not a continuity certificate; common Q removed separately; rank roles not physical pair identity",
+    "Tie screen 1e-8 Q is numerical only; kappa unchanged postselection"
+  ]
+}

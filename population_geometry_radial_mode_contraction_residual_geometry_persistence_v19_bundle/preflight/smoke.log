@@ -1,0 +1,53 @@
+SELF TEST PASS: oriented basis, quadratic holdout, sign/order checks
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v18_manifest_sha256": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+  "v18_hashes_verified": 11,
+  "windows": 400,
+  "roots": 1080,
+  "mode_rows": 680,
+  "truncation_rows": 680,
+  "root_holdout_rows": 3016,
+  "cluster_rows": 712,
+  "adjacent_mode_rows": 608,
+  "center_holdout_rows": 320,
+  "max_basis_replay_error": 2.2737367544323206e-13,
+  "max_parent_span_error": 0.0,
+  "max_parent_gap_error": 0.0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal roots, restricted to v18 root-bearing segments; no new solver data or physical time",
+    "Discrete radial basis of rank roles; coefficients depend on width and normalization",
+    "Full-basis replay is an identity; truncation uses all roots and is not prediction",
+    "Root holdout fits remaining roots at the same center; radius-power models fixed in advance; outer/inner extrapolation labelled; shared roots and stencils correlated",
+    "Center holdout uses adjacent discrete centers, not a continuity certificate; common Q removed separately; rank roles not physical pair identity",
+    "Tie screen 1e-8 Q is numerical only; kappa unchanged postselection"
+  ]
+}
+ width  center  mode  windows  coefficient_median  absolute_median  fraction_median  norm_median
+     8     6.0     1        8          -28.300060        28.300060         0.950177    29.032539
+     8     6.0     2        8           -6.480156         6.480156         0.049820    29.032539
+     8     6.0     3        8            0.049860         0.049860         0.000003    29.032539
+     8     7.0     1        8          -20.853657        20.853657         0.935936    21.555550
+     8     7.0     2        8           -5.443224         5.443224         0.063909    21.555550
+     8     7.0     3        8           -0.268456         0.268456         0.000155    21.555550
+     8     8.0     1        8          -13.737549        13.737549         0.929471    14.249198
+     8     8.0     2        8           -3.774430         3.774430         0.070165    14.249198
+     8     8.0     3        8           -0.271869         0.271869         0.000364    14.249198
+     8     9.0     1        8           -8.317231         8.317231         0.923387     8.655393
+     8     9.0     2        8           -2.386654         2.386654         0.076034     8.655393
+     8     9.0     3        8           -0.205231         0.205231         0.000561     8.655393
+     8    10.0     1        8           -4.537213         4.537213         0.914814     4.744514
+     8    10.0     2        8           -1.377349         1.377349         0.084303     4.744514
+     8    10.0     3        8           -0.140878         0.140878         0.000882     4.744514
+     8    11.0     1        8           -1.980374         1.980374         0.889832     2.098121
+     8    11.0     2        8           -0.688805         0.688805         0.106273     2.098121
+     8    11.0     3        8           -0.111261         0.111261         0.002821     2.098121
+     8    12.0     1        8           -0.267456         0.267456         0.568828     0.357016
+     8    12.0     2        8           -0.226636         0.226636         0.398372     0.357016
+     8    12.0     3        8           -0.069501         0.069501         0.037962     0.357016
+     8    13.0     1        8            0.834139         0.834139         0.985474     0.840267
+     8    13.0     2        8            0.086397         0.086397         0.010623     0.840267
+     8    13.0     3        8           -0.049477         0.049477         0.003218     0.840267
