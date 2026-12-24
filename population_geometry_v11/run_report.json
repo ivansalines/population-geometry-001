@@ -1,0 +1,69 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v10_manifest_sha256": "6405804e9739d1c5683c10e50c5897ff9629fa17ac16d863de40bb1156fdb4b7",
+  "v8_hashes_verified": 12,
+  "v10_hashes_verified": 9,
+  "aggregate_rows": 308479,
+  "exchange_evaluations": 755721,
+  "root_rows": 400,
+  "root_exchange_rows": 1024,
+  "field_counts": {
+    "samples": 308479,
+    "mixed_local": 289,
+    "mixed_global": 289,
+    "global_mixed_not_local": 0,
+    "local_mixed_not_global": 0,
+    "no_resolved_ascent_but_global": 0,
+    "no_resolved_descent_but_global": 0,
+    "positive_exchanges": 72537,
+    "negative_exchanges": 8861,
+    "unresolved_exchanges": 674323,
+    "order_contradictions": 0,
+    "resolved_order_zero_exchange": 674067,
+    "exchange_resolved_order_unresolved": 0,
+    "geometric_zero_overlap": 673689,
+    "nonzero_overlap_unresolved": 634,
+    "zero_overlap_resolved_order": 673435
+  },
+  "root_counts": {
+    "roots": 400,
+    "mixed_local": 23,
+    "mixed_global": 23,
+    "no_resolved_ascent_but_global": 0,
+    "no_resolved_descent_but_global": 0
+  },
+  "event_counts": {
+    "L_order": 664,
+    "R_order": 119,
+    "X": 46
+  },
+  "state_runs": 7026,
+  "paths": 800,
+  "path_steps": 1024,
+  "path_flat_steps": 215,
+  "replay_max_errors": {
+    "screen": 0.0,
+    "original_G": 3.3881317890172014e-21,
+    "min": 3.3881317890172014e-21,
+    "max": 3.3881317890172014e-21,
+    "exchange_replay": 5.929230630780102e-21,
+    "threshold_overlap": 5.082197683525802e-21,
+    "root_permutations": 0.0,
+    "root_extrema": 0.0,
+    "path_endpoint": 5.293955920339377e-23,
+    "path_telescoping": 2.6469779601696886e-23
+  },
+  "summary_only": false,
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Fixed halves and singleton; exchanges change pairing of perturbation groups, not physical dynamics",
+    "Signed ordering and monotone sorting are algebraic; nonzero exchange also requires overlap of signed threshold supports",
+    "2 G_screen for margin differences is conservative inherited arithmetic screen, not solver bound",
+    "Opposite resolved samples can enclose unresolved plateaus; event interpolation descriptive only, no time ordering",
+    "Local extrema are threshold dependent; flat exchanges need not exclude better multi-step permutations",
+    "Same selected windows and correlated data; kappa copied postselection only"
+  ]
+}
