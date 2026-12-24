@@ -1,0 +1,94 @@
+SELF TEST PASS: radial decomposition, symmetric response budget, sign flip without full cancellation
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v22": "9dc1116c5436d970c198d07610252fa5eacef7e911c1e59cbeec65851c199f76",
+    "v23": "d1c819cea5fd53fece1e64f044a4645eae14bda3bc67a3e9a399444640819052",
+    "v24": "32b410f75cdc3853a39aa5c0a668f735d7b0f146d8558dfea27e5ca878aa2f7e"
+  },
+  "hashes_verified": {
+    "v22": 9,
+    "v23": 8,
+    "v24": 8
+  },
+  "windows": 64,
+  "variants": 320,
+  "component_rows": 1280,
+  "scale_comparisons": 480,
+  "scale_triplets": 80,
+  "direction_holdouts": 320,
+  "affine_screen_count": 40,
+  "affine_sign_agreements": 246,
+  "newton_radial_sign_agreements": 320,
+  "errors": {
+    "parent_vectors": 0.0,
+    "parent_units": 2.220446049250313e-16,
+    "parent_norms": 5.551115123125783e-17,
+    "pythagorean": 4.163336342344337e-17,
+    "radial_orthogonality": 4.352163010626339e-17,
+    "newton_local": 5.6826071626048247e-14,
+    "response_budget": 5.6826288466482744e-14,
+    "total_budget": 5.6826288466482744e-14,
+    "radial_budget": 8.410633300925952e-14,
+    "complement_budget": 6.780860595245741e-14
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal width-8 root-bearing segments and diagnostic projected profiles; no physical time or new solver data",
+    "Euclidean fixed v is the algebraic radial residual direction, not a spatial axis; normalized projections are different interventions",
+    "Response budget uses inherited collective effective secants and original-root local slopes; symmetric split is a convention, not causal attribution",
+    "Local/path split and true displacement use actual roots for evaluation; Newton direction replay is not blind prediction",
+    "Straight chords are geometric constructions only; no intermediate stencil or zero crossing inferred",
+    "Direction holdout excludes one discrete stride only, uses the observed sign to fold directions and correlated variants; not sign or amplitude prediction",
+    "Rank-one affine surrogate assumes effective slopes across the original and projected intervals; compatibility screen uses actual local slopes, forcing and path remainder, not independent evidence",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
+ center  rows  radial_fraction_min  radial_fraction_median  radial_fraction_max  radial_angle_min  radial_angle_max  newton_sign_agrees  radial_fraction_span
+    6.0    40             0.163107                0.839267             0.971351         13.747856         80.612695                  40              0.808244
+    7.0    40             0.079601                0.660604             0.931480         21.333315         85.434377                  40              0.851879
+    8.0    40             0.152454                0.819166             0.920700         22.971378         81.230819                  40              0.768246
+    9.0    40             0.001074                0.594772             0.819549         34.960283         89.938489                  40              0.818476
+   10.0    40             0.329897                0.889249             0.934487         20.854643         70.737498                  40              0.604590
+   11.0    40             0.032098                0.702932             0.893198         26.722074         88.160578                  40              0.861100
+   12.0    40             0.930390                0.934293             0.938098         20.265459         21.504322                  40              0.007708
+   13.0    40             0.107310                0.689475             0.715821         44.289462         83.839729                  40              0.608511
+ center  q_stride  rows  radial_fraction_min  radial_fraction_median  radial_fraction_max  radial_angle_median  negative  error_median  radial_median  complement_median  force_radial_median  slope_radial_median  path_radial_median  radial_cancellation_median  vector_cancellation_median  complement_cancellation_median  shift_cancellation_median
+   12.0         1    10             0.937132                0.937421             0.938098            20.377164        10      0.012628      -0.011841           0.004390            -0.010575        -1.265931e-03                 0.0                3.324563e-13                    0.063842                        0.170878                   0.802158
+   12.0         2    10             0.930390                0.931474             0.932366            21.334294        10      0.001767      -0.001646           0.000642            -0.001601        -4.456338e-05                 0.0               -2.562339e-12                    0.023578                        0.068968                   0.907837
+   12.0         4    10             0.934644                0.935008             0.935365            20.770594         0      0.000094       0.000088           0.000033             0.000087         1.220384e-06                 0.0                1.348848e-10                    0.010777                        0.032342                   0.990218
+   12.0         8    10             0.933540                0.933917             0.933942            20.946181        10      0.000226      -0.000211           0.000081            -0.000210        -9.218794e-07                 0.0                1.156891e-11                    0.003616                        0.010619                   0.931742
+ center  h_a  h_b  rows  radial_sign_flips  folded_e_angle_median  folded_complement_angle_median  radial_ratio_median  complement_ratio_median  error_ratio_median  chord_residual_relative_median
+     12    1    2    10                  0               5.209452                       14.362792             0.150434                 0.157750            0.151340                             NaN
+     12    1    4    10                 10               5.026243                       14.290222             0.007738                 0.007912            0.007759                        0.086731
+     12    1    8    10                  0               5.070513                       14.293823             0.016713                 0.017314            0.016787                             NaN
+     12    2    4    10                 10               1.243827                        3.038993             0.055421                 0.053990            0.055235                        0.020825
+     12    2    8    10                  0               1.382441                        3.664670             0.117125                 0.114749            0.116812                             NaN
+     12    4    8    10                 10               0.294885                        0.635492             2.288453                 2.310904            2.291286                        0.003646
+ center  rows  held_direction_error_median  held_direction_error_max  fixed_axis_angle_median
+      6    40                    19.839370                 79.801687                32.937010
+      7    40                    36.782188                136.181997                48.651579
+      8    40                    50.003141                 97.689088                34.998212
+      9    40                    25.088779                135.442030                53.502328
+     10    40                    20.649946                 91.554488                27.220002
+     11    40                    44.464268                109.098404                45.331540
+     12    40                     1.938854                  5.818198                20.885743
+     13    40                    14.382912                 89.905277                46.411431
+ center  q_stride  rows  affine_screen  sign_agrees  beta_normalized_median  mode_radial_median  prediction_error_max  slope_defect_max  forcing_defect_max
+   12.0         1    10             10           10               -0.080435            0.147069          1.239317e-13      2.413129e-13        1.228085e-13
+   12.0         2    10             10           10               -0.011647            0.141214          1.539641e-13      3.929147e-13        1.241229e-13
+   12.0         4    10             10           10                0.000612            0.143793          1.556202e-13      3.320730e-13        1.328605e-13
+   12.0         8    10             10           10               -0.001462            0.144551          1.429381e-13      3.674756e-13        1.229550e-13
+     method       variant sign_sequence t_sign_sequence  h4_radial_min  h4_complement_min  h4_error_min
+three_point           raw          --+-            --++           True               True          True
+three_point normalized_h1          --+-            --++           True               True          True
+three_point normalized_h2          --+-            --++           True               True          True
+three_point normalized_h4          --+-            --++           True               True          True
+three_point normalized_h8          --+-            --++           True               True          True
+ five_point           raw          --+-            --++           True               True          True
+ five_point normalized_h1          --+-            --++           True               True          True
+ five_point normalized_h2          --+-            --++           True               True          True
+ five_point normalized_h4          --+-            --++           True               True          True
+ five_point normalized_h8          --+-            --++           True               True          True

@@ -1,0 +1,47 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v22": "9dc1116c5436d970c198d07610252fa5eacef7e911c1e59cbeec65851c199f76",
+    "v23": "d1c819cea5fd53fece1e64f044a4645eae14bda3bc67a3e9a399444640819052",
+    "v24": "32b410f75cdc3853a39aa5c0a668f735d7b0f146d8558dfea27e5ca878aa2f7e"
+  },
+  "hashes_verified": {
+    "v22": 9,
+    "v23": 8,
+    "v24": 8
+  },
+  "windows": 64,
+  "variants": 320,
+  "component_rows": 1280,
+  "scale_comparisons": 480,
+  "scale_triplets": 80,
+  "direction_holdouts": 320,
+  "affine_screen_count": 40,
+  "affine_sign_agreements": 246,
+  "newton_radial_sign_agreements": 320,
+  "errors": {
+    "parent_vectors": 0.0,
+    "parent_units": 0.0,
+    "parent_norms": 0.0,
+    "pythagorean": 5.551115123125783e-17,
+    "radial_orthogonality": 4.5102810375396984e-17,
+    "newton_local": 5.6826071626048247e-14,
+    "response_budget": 5.6826288466482744e-14,
+    "total_budget": 5.6826288466482744e-14,
+    "radial_budget": 8.410633300925952e-14,
+    "complement_budget": 6.780860595245741e-14
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal width-8 root-bearing segments and diagnostic projected profiles; no physical time or new solver data",
+    "Euclidean fixed v is the algebraic radial residual direction, not a spatial axis; normalized projections are different interventions",
+    "Response budget uses inherited collective effective secants and original-root local slopes; symmetric split is a convention, not causal attribution",
+    "Local/path split and true displacement use actual roots for evaluation; Newton direction replay is not blind prediction",
+    "Straight chords are geometric constructions only; no intermediate stencil or zero crossing inferred",
+    "Direction holdout excludes one discrete stride only, uses the observed sign to fold directions and correlated variants; not sign or amplitude prediction",
+    "Rank-one affine surrogate assumes effective slopes across the original and projected intervals; compatibility screen uses actual local slopes, forcing and path remainder, not independent evidence",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
