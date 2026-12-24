@@ -1,0 +1,61 @@
+SELF TEST PASS: even/odd identity, mixed-sign defect, primitive kink, gap exclusion
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v8_hashes_verified": 12,
+  "v3_hashes_verified": 12,
+  "aggregate_rows": 308479,
+  "pair_rows": 818662,
+  "event_rows": 687,
+  "root_rows": 400,
+  "max_field_replay_error": 6.776263578034403e-21,
+  "max_primitive_replay_error": 0.0,
+  "max_screen_replay_error": 0.0,
+  "max_event_replay_error": 1.1368683772161603e-13,
+  "max_collective_root_replay_error": 1.0587911840678754e-22,
+  "even_events": 399,
+  "odd_events": 288,
+  "even_half_coincident_own_screens": 380,
+  "even_coarse_coincident_common_screen": 391,
+  "odd_coarse_coincident_common_screen": 256,
+  "ordered_matches": 687,
+  "topology_mismatch": 0,
+  "resolved_defect_events": 40,
+  "max_primitive_interpolation_root_shift": 0.7191339603588176,
+  "median_shift_prediction_error": 3.415453975610438e-14,
+  "max_shift_prediction_error": 1.5443283970977282,
+  "non_same_segment_predictions": 35,
+  "non_same_segment_median_prediction_error": 0.07082838670550862,
+  "primitive_bracket_unique_count": 687,
+  "summary_only": true,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Same solver population and v7/v8 windows only; no independent solver error bound or dynamic stability claim",
+    "Defect identity is algebraic; G screen 2F, defect screen 4F conservative for inherited primitive arithmetic screens",
+    "Odd singleton included explicitly in coarse margin; odd coarse boundary need not be a half equilibrium",
+    "Ordered matching only for equal crossing counts and directions; not a physical continuation certificate",
+    "Local shift uses full sampled G slope at coarse root; same-segment interpolation is tautological; other predictions descriptive",
+    "Primitive piecewise-linear roots are interpolation diagnostics, not continuous physical roots",
+    "Kappa postselection only; no privileged anchor"
+  ]
+}
+ q_stride      method  direction    Q_event   Q_coarse    shift  predicted_shift  defect_at_event  primitive_G_at_event
+        1 three_point          1 571.526318 570.529996 0.996322     1.082207e+00    -1.961053e-08          1.588187e-22
+        1 three_point         -1 591.858823 591.858823 0.000000    -1.333199e-14     0.000000e+00         -2.382280e-22
+        1  five_point          1 571.529500 570.527495 1.002004     1.116929e+00    -1.965163e-08         -6.088049e-22
+        1  five_point         -1 591.814790 591.814790 0.000000     5.015412e-02    -2.156731e-23          8.417718e-10
+        2 three_point          1 571.516130 570.537499 0.978631     9.883234e-01    -1.946936e-08         -1.588187e-22
+        2 three_point         -1 591.841362 591.841362 0.000000    -4.255412e-14     0.000000e+00         -7.411538e-22
+        2  five_point          1 571.516105 570.535095 0.981009     9.933704e-01    -1.950167e-08         -5.823352e-22
+        2  five_point         -1 591.840842 591.840842 0.000000    -2.452872e-14    -2.225690e-23         -4.235165e-22
+        4 three_point          1 571.516204 570.544715 0.971489     9.732871e-01    -1.937246e-08          1.323489e-22
+        4 three_point         -1 591.842928 591.842928 0.000000     2.144672e-14     0.000000e+00          3.705769e-22
+        4  five_point          1 571.510936 570.538477 0.972459     9.753793e-01    -1.938740e-08          4.764560e-22
+        4  five_point         -1 591.836792 591.836792 0.000000    -1.732429e-14     2.214970e-23         -3.441071e-22
+        8 three_point          1 571.532076 570.563398 0.968678     9.669841e-01    -1.932913e-08         -2.646978e-23
+        8 three_point         -1 591.861269 591.861269 0.000000     2.363708e-14     0.000000e+00          4.235165e-22
+        8  five_point          1 571.509690 570.539269 0.970421     9.688226e-01    -1.936144e-08         -1.852885e-22
+        8  five_point         -1 591.835246 591.835246 0.000000     1.538627e-14    -4.421754e-23          2.911676e-22

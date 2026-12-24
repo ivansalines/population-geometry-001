@@ -1,0 +1,55 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v9_manifest_sha256": "1f82a4f7de3b4ac2701a92bf616a5d7984b382e8f0bc1169d3f695d1c1e832db",
+  "v8_hashes_verified": 12,
+  "v9_hashes_verified": 8,
+  "aggregate_rows": 308479,
+  "pair_rows": 818662,
+  "permutation_evaluations": 2037450,
+  "root_rows": 400,
+  "root_permutation_rows": 2816,
+  "segments": 474,
+  "fixed_permutation_segments": 3078,
+  "original_events": 687,
+  "all_fixed_permutation_events": 5136,
+  "replay_max_errors": {
+    "S": 6.776263578034403e-21,
+    "halves": 0.0,
+    "screen": 0.0,
+    "weighted_identity": 6.776263578034403e-21,
+    "G": 6.776263578034403e-21,
+    "sorted_extrema": 6.776263578034403e-21,
+    "event_Q": 1.1368683772161603e-13,
+    "root_G": 1.0587911840678754e-22
+  },
+  "field_counts": {
+    "all_negative": 298830,
+    "all_positive": 8746,
+    "both_signs": 849,
+    "negative_alt_positive": 849,
+    "positive_alt_negative": 0
+  },
+  "root_counts": {
+    "original_positive": 344,
+    "original_negative": 56,
+    "all_positive": 344,
+    "all_negative": 0,
+    "negative_alt_positive": 56,
+    "positive_alt_negative": 0,
+    "original_below_max": 127,
+    "original_above_min": 296
+  },
+  "summary_only": true,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "All bijections between fixed halves only; no within-half reassignment or singleton movement",
+    "Pointwise extrema may switch permutation; fixed-permutation events are separate",
+    "Inherited arithmetic screens not solver error bounds; 2F_G for comparing margins is conservative",
+    "Counterfactual pairing changes perturbation grouping, not the physical system or collective sum",
+    "Primitive interpolation at roots; sampled crossings not continuous certificates",
+    "Same selected windows and correlated parent data; kappa postselection only"
+  ]
+}

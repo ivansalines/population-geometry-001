@@ -1,0 +1,48 @@
+{
+  "summary_only": true,
+  "plot_requested": false,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v7_manifest_sha256": "522ecd816a83375ffed6d9a6ddf51d5613b7d1d4db9ce477e144939cb998ec04",
+  "v3_hashes_verified": 12,
+  "v7_hashes_verified": 10,
+  "root_rows": 400,
+  "shell_replay_rows": 1240,
+  "max_replay_error": 1.0587911840678754e-22,
+  "aggregate_rows": 308479,
+  "pair_rows": 818662,
+  "segments": 474,
+  "root_G_sign_counts": {
+    "1": 344,
+    "-1": 56
+  },
+  "aggregate_G_sign_counts": {
+    "-1": 299690,
+    "1": 8746,
+    "0": 43
+  },
+  "pair_sign_counts": {
+    "1": 790025,
+    "-1": 28536,
+    "0": 101
+  },
+  "event_counts": {
+    "L": 1080,
+    "R": 1075,
+    "G": 687
+  },
+  "root_segments_with_G_crossing": 344,
+  "matched_width_rows": 368,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "v7 selected windows only; all available contiguous segments, not all possible winding windows",
+    "Inherited arithmetic screens are not solver error bounds",
+    "G=B-A includes singleton in A for odd widths; pair topology excludes singleton",
+    "G screen=2 sum primitive screens by triangle inequality",
+    "Crossings interpolated between resolved opposite signs; unresolved interval not a certified zero; no time ordering inferred",
+    "Shared data and overlapping stencils, not independent observations",
+    "Kappa postselection only"
+  ]
+}
