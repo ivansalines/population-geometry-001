@@ -1,0 +1,156 @@
+INFO: W=1: 4000 rows from summary_winding_1_Q1-Q4000.csv
+INFO: W=2: 4000 rows from summary_winding_2_Q1-Q4000.csv
+INFO: W=3: 4000 rows from summary_winding_3_Q1-Q4000.csv
+INFO: W=4: 4000 rows from summary_winding_4_Q1-Q4000.csv
+INFO: W=5: 4000 rows from summary_winding_5_Q1-Q4000.csv
+INFO: W=6: 4000 rows from summary_winding_6_Q1-Q4000.csv
+INFO: W=7: 4000 rows from summary_winding_7_Q1-Q4000.csv
+INFO: W=8: 4000 rows from summary_winding_8_Q1-Q4000.csv
+INFO: W=9: 4000 rows from summary_winding_9_Q1-Q4000.csv
+INFO: W=10: 4000 rows from summary_winding_10_Q1-Q4000.csv
+INFO: W=11: 4000 rows from summary_winding_11_Q1-Q4000.csv
+INFO: W=12: 4000 rows from summary_winding_12_Q1-Q4000.csv
+INFO: W=13: 4000 rows from summary_winding_13_Q1-Q4000.csv
+INFO: W=14: 4000 rows from summary_winding_14_Q1-Q4000.csv
+INFO: W=15: 4000 rows from summary_winding_15_Q1-Q4000.csv
+INFO: W=16: 4000 rows from summary_winding_16_Q1-Q4000.csv
+INFO: W=17: 4000 rows from summary_winding_17_Q1-Q4000.csv
+INFO: W=18: 4000 rows from summary_winding_18_Q1-Q4000.csv
+INFO: W=19: 4000 rows from summary_winding_19_Q1-Q4000.csv
+INFO: W=20: 4000 rows from summary_winding_20_Q1-Q4000.csv
+INFO: W=21: 4000 rows from summary_winding_21_Q1-Q4000.csv
+INFO: W=22: 4000 rows from summary_winding_22_Q1-Q4000.csv
+INFO: W=23: 4000 rows from summary_winding_23_Q1-Q4000.csv
+INFO: W=24: 4000 rows from summary_winding_24_Q1-Q4000.csv
+INFO: W=25: 4000 rows from summary_winding_25_Q1-Q4000.csv
+INFO: W=26: 4000 rows from summary_winding_26_Q1-Q4000.csv
+INFO: W=27: 4000 rows from summary_winding_27_Q1-Q4000.csv
+INFO: W=28: 4000 rows from summary_winding_28_Q1-Q4000.csv
+INFO: W=29: 4000 rows from summary_winding_29_Q1-Q4000.csv
+INFO: W=30: 4000 rows from summary_winding_30_Q1-Q4000.csv
+INFO: W=31: 4000 rows from summary_winding_31_Q1-Q4000.csv
+INFO: W=32: 4000 rows from summary_winding_32_Q1-Q4000.csv
+INFO: W=33: 4000 rows from summary_winding_33_Q1-Q4000.csv
+INFO: W=34: 4000 rows from summary_winding_34_Q1-Q4000.csv
+INFO: W=35: 4000 rows from summary_winding_35_Q1-Q4000.csv
+INFO: W=36: 4000 rows from summary_winding_36_Q1-Q4000.csv
+INFO: Audit complete: /nfs-mount/population_geometry_v1
+ Winding       Type  n_rows  eligible  Q_min  Q_max  mean_theta_Q  mean_abs_bend_Q     mean_E_WQ  n_mixed
+       1  Converged     177       177    127    606  2.293909e+01     9.810595e-03           NaN        0
+       1  Stiffness    3823      3823      1   4000 -4.623870e-18     1.653427e-13           NaN        0
+       2  Converged     689       689     97   3405  2.277088e+01     8.213077e-03  7.782420e-03       85
+       2  Stiffness    3311      3311      1   4000 -2.313343e-17     9.846109e-14 -4.347992e-18     2677
+       3  Converged    1211      1211     97   1353  2.196835e+01     6.113282e-03  8.976085e-03      628
+       3  Stiffness    2789      2789      1   4000 -1.029834e-17     4.618545e-12 -2.967598e-17     2664
+       4  Converged    1200      1200    100   1330  2.251614e+01     5.991150e-03  1.196536e-02     1159
+       4  Stiffness    2800      2800      1   4000  2.221004e-16     4.898422e-12 -3.838197e-18     2745
+       5  Converged    1195      1195    118   1326  2.318495e+01     5.804042e-03  1.490725e-02     1166
+       5  Stiffness    2805      2805      1   4000  2.223470e-16     5.832850e-12  2.126111e-18     2769
+       6  Converged    1194      1194    133   1329  2.397617e+01     5.569147e-03  1.781351e-02     1168
+       6  Stiffness    2806      2806      1   4000  4.538313e-16     6.342652e-12  1.225652e-17     2781
+       7  Converged    1181      1181    151   1332  2.483803e+01     5.195749e-03  2.068122e-02     1157
+       7  Stiffness    2819      2819      1   4000  1.244606e-15     6.943835e-12  1.581867e-18     2796
+       8  Converged    1162      1162    169   1330  2.583180e+01     4.822067e-03  2.351733e-02     1128
+       8  Stiffness    2838      2838      1   4000  5.314931e-16     8.184275e-12 -1.035914e-17     2814
+       9  Converged    1130      1130    189   1318  2.694323e+01     4.441450e-03  2.632561e-02     1082
+       9  Stiffness    2870      2870      1   4000  3.020914e-16     8.170263e-12 -6.875018e-18     2834
+      10  Converged    1084      1084    210   1293  2.817493e+01     4.084772e-03  2.910914e-02     1022
+      10  Stiffness    2916      2916      1   4000  1.195720e-16     8.042812e-12 -2.423011e-18     2866
+      11  Converged    1024      1024    233   1256  2.951250e+01     3.749884e-03  3.187059e-02      948
+      11  Stiffness    2976      2976      1   4000  2.825545e-16     6.543637e-12 -1.230787e-17     2912
+      12  Converged     950       950    258   1207  3.094526e+01     3.440599e-03  3.461237e-02      859
+      12  Stiffness    3050      3050      1   4000  6.806825e-16     6.344002e-12 -3.585204e-18     2972
+      13  Converged     861       861    287   1147  3.245647e+01     3.151925e-03  3.733705e-02      756
+      13  Stiffness    3139      3139      1   4000  8.217205e-18     5.307010e-12 -5.124663e-18     3046
+      14  Converged     758       758    320   1077  3.403419e+01     2.886110e-03  4.004644e-02      635
+      14  Stiffness    3242      3242      1   4000  2.134445e-16     5.434329e-12  1.744833e-18     3135
+      15  Converged     637       637    359    995  3.566669e+01     2.644517e-03  4.274267e-02      486
+      15  Stiffness    3363      3363      1   4000  2.664313e-17     5.177054e-12 -1.732515e-17     3238
+      16  Converged     488       488    412    899  3.733245e+01     2.416085e-03  4.542708e-02      274
+      16  Stiffness    3512      3512      1   4000  1.989682e-16     5.617075e-12 -1.736910e-17     3359
+      17  Converged     276       276    495    770  3.902569e+01     2.208793e-03           NaN        0
+      17  Stiffness    3724      3724      1   4000  4.142476e-18     6.066355e-12 -1.567382e-17     3508
+      18  Stiffness    4000      4000      1   4000  8.749391e-17     5.229473e-12 -1.907036e-18     3720
+      19  Stiffness    4000      4000      1   4000  5.280410e-17     4.312361e-12 -5.839920e-19     3998
+      20  Stiffness    4000      4000      1   4000  1.484332e-17     4.726228e-12 -4.798962e-19     3998
+      21  Stiffness    4000      4000      1   4000 -5.941625e-18     3.727231e-12 -1.831041e-19     3998
+      22  Stiffness    4000      4000      1   4000 -5.344167e-19     3.363245e-12  3.497999e-20     3998
+      23  Stiffness    4000      4000      1   4000 -6.433060e-18     2.745489e-12  2.041646e-20     3998
+      24  Stiffness    4000      4000      1   4000 -8.914587e-18     2.789366e-12  2.061031e-20     3998
+      25  Stiffness    4000      4000      1   4000 -1.074565e-18     2.590077e-12  4.522886e-20     3998
+      26  Stiffness    4000      4000      1   4000 -7.249729e-19     2.560577e-12 -9.692346e-21     3998
+      27  Stiffness    4000      4000      1   4000  1.901263e-18     2.568918e-12 -5.266383e-20     3998
+      28  Stiffness    4000      4000      1   4000  5.291156e-18     1.835270e-12 -5.158829e-20     3998
+      29  Stiffness    4000      4000      1   4000 -6.275457e-18     1.764933e-12  1.600800e-21     3998
+      30  Stiffness    4000      4000      1   4000 -6.761160e-18     1.784182e-12 -7.572536e-21     3998
+      31  Stiffness    4000      4000      1   4000 -2.677815e-18     1.718595e-12 -9.498499e-21     3998
+      32  Stiffness    4000      4000      1   4000 -5.579139e-18     1.568952e-12  6.084292e-21     3998
+      33  Stiffness    4000      4000      1   4000 -7.676689e-18     1.550917e-12 -3.351051e-20     3998
+      34  Stiffness    4000      4000      1   4000 -9.380232e-18     1.503502e-12 -3.074037e-20     3998
+      35  Stiffness    4000      4000      1   4000 -1.371861e-17     1.253503e-12  9.085793e-20     3998
+      36  Stiffness    4000      4000      1   4000 -4.788259e-18     1.085380e-12           NaN        0
+{
+  "rows": 144000,
+  "eligible": 144000,
+  "status_counts": {
+    "eligible": 144000
+  },
+  "component_count": 121,
+  "edge_count": 283964,
+  "cross_class_edges_finite_E": 2719,
+  "classification_transitions": 2719,
+  "same_class_cells": 137319,
+  "centered_3x3_stencils": 131355,
+  "norm_mode": "minmax",
+  "axis_divisors_W_Q_E": [
+    35.0,
+    3999.0,
+    1314.397690468
+  ],
+  "marker_count": 391422,
+  "winding_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "python": "3.6.8",
+  "numpy": "1.19.5",
+  "pandas": "1.1.5",
+  "scipy": "1.5.4",
+  "script_sha256": "eca565d9e98a4bad50ae6936128dce5aabd1698ecdaac99eeada6bfecf55fc77",
+  "plotted_points": 144000
+}

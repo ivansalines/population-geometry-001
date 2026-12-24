@@ -1,0 +1,310 @@
+{
+  "rows": 144000,
+  "eligible": 144000,
+  "status_counts": {
+    "eligible": 144000
+  },
+  "component_count": 121,
+  "edge_count": 283964,
+  "cross_class_edges_finite_E": 2719,
+  "classification_transitions": 2719,
+  "same_class_cells": 137319,
+  "centered_3x3_stencils": 131355,
+  "norm_mode": "minmax",
+  "axis_divisors_W_Q_E": [
+    35.0,
+    3999.0,
+    1314.397690468
+  ],
+  "marker_count": 391422,
+  "winding_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "data_folder": "/root/work/csv_n1_36_Q1_4000",
+    "pattern": "summary_winding_{w}_Q*.csv",
+    "winding_min": 1,
+    "winding_max": null,
+    "q_step": 1.0,
+    "q_origin": 0.0,
+    "q_tol": 1e-07,
+    "branch_cols": [],
+    "norm_mode": "minmax",
+    "out_dir": "population_geometry_v1",
+    "no_html": false,
+    "plot_max_points": 0,
+    "self_test": false
+  },
+  "input_manifest": [
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_1_Q1-Q4000.csv",
+      "winding": 1,
+      "rows": 4000,
+      "sha256": "81e55a82cd928e0b41f4d4fcd528318ccdc7a5d9f34e1838f03c99369f1eac01"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_2_Q1-Q4000.csv",
+      "winding": 2,
+      "rows": 4000,
+      "sha256": "7933ff551fd425e7631c272fb19d41c263fe9d50b54a965ea0f47d56f995c7ae"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_3_Q1-Q4000.csv",
+      "winding": 3,
+      "rows": 4000,
+      "sha256": "040e69109e4cc29f192bc60ad9b3dae06be00f420288d496e86622d466b91316"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_4_Q1-Q4000.csv",
+      "winding": 4,
+      "rows": 4000,
+      "sha256": "d16fef72ba9c5d76c217cae6b95a0ef6dd3b530a2c06747652f96f4c5207e10d"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_5_Q1-Q4000.csv",
+      "winding": 5,
+      "rows": 4000,
+      "sha256": "eb505546a4058e6c2f401265266bdb9808702b4dfdfabadbeb784f4854d9be85"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_6_Q1-Q4000.csv",
+      "winding": 6,
+      "rows": 4000,
+      "sha256": "ad272c51e0f9d4e48284bff4c19966167aad96eb9e499726dc0ea1ed6569a0a5"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_7_Q1-Q4000.csv",
+      "winding": 7,
+      "rows": 4000,
+      "sha256": "d2a90c59d42d9fcf7540330c456c52cd81871bafa3bf1628d4fd42ba25192f58"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_8_Q1-Q4000.csv",
+      "winding": 8,
+      "rows": 4000,
+      "sha256": "67f14974c428c40bb8b1bf05495366aa27cc27d0b15fe5c9f798aa05923c5223"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_9_Q1-Q4000.csv",
+      "winding": 9,
+      "rows": 4000,
+      "sha256": "d66d44374a93d32375d7afe9fc35580346f4cde67086d14866d0029555148f74"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_10_Q1-Q4000.csv",
+      "winding": 10,
+      "rows": 4000,
+      "sha256": "2bc75c36ae775b7993003dae58ca93227b9476e524950df02709a093dfbb0a4b"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_11_Q1-Q4000.csv",
+      "winding": 11,
+      "rows": 4000,
+      "sha256": "7fd665c7054330f8b5fb268c9684df54a4869c483494d5f6f5d877bc936efdd6"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_12_Q1-Q4000.csv",
+      "winding": 12,
+      "rows": 4000,
+      "sha256": "d74cd83ecea12c1e736e47264533affd88602b3c917bfcc5c30249f15e43d899"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_13_Q1-Q4000.csv",
+      "winding": 13,
+      "rows": 4000,
+      "sha256": "6965a06673966c659fb275bd7c828142783bb6fde420526075bf1e1c6da9d2c8"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_14_Q1-Q4000.csv",
+      "winding": 14,
+      "rows": 4000,
+      "sha256": "d35f9db041102291e2574737fe560c0e322bbc066ede0f5b6aaa25706ce654fd"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_15_Q1-Q4000.csv",
+      "winding": 15,
+      "rows": 4000,
+      "sha256": "1fc468bc46fe1e508f9bc4a112343ae39e39c125b28ff28ed6f196852f0bb7d5"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_16_Q1-Q4000.csv",
+      "winding": 16,
+      "rows": 4000,
+      "sha256": "9ea24f22fb08fbbf0dbe0ae15b55ebb4e51158117d99ad8bd484a52f89d90f5d"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_17_Q1-Q4000.csv",
+      "winding": 17,
+      "rows": 4000,
+      "sha256": "1bd9f7f681866c38cc871d299bb3d143cea368257568d0a22f892ee7d55bb724"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_18_Q1-Q4000.csv",
+      "winding": 18,
+      "rows": 4000,
+      "sha256": "c0cbd6a40f2820e014b35dfaa830ccbda0e01186beadc47ec530693fa25eb615"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_19_Q1-Q4000.csv",
+      "winding": 19,
+      "rows": 4000,
+      "sha256": "83fa3f7e8d8ef31a3abf17b9477eb8e6dbe2d33018c5486fe340aa3bdfd992f2"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_20_Q1-Q4000.csv",
+      "winding": 20,
+      "rows": 4000,
+      "sha256": "30b895b51221264cefbead110f52fe922a4d0778a0048d16fdae0802624ecc6b"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_21_Q1-Q4000.csv",
+      "winding": 21,
+      "rows": 4000,
+      "sha256": "ce5e84a61b2a5647106b2fa6e6ff8f6dda94f36630d20587e91b1537c1d1acc6"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_22_Q1-Q4000.csv",
+      "winding": 22,
+      "rows": 4000,
+      "sha256": "f9140b364f9e6aa4207c82c6e583da50433dd2a0b4d278da730c86c3cd140306"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_23_Q1-Q4000.csv",
+      "winding": 23,
+      "rows": 4000,
+      "sha256": "bfae5f9bbf093d7056645ef0d9e8a0dbda0fb07d8d00ff64c8dabe28a76f2d41"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_24_Q1-Q4000.csv",
+      "winding": 24,
+      "rows": 4000,
+      "sha256": "b612b4c4c38b128f47ef6c5a3335c37e95454bd5570c0472f80b6c71a5f78c31"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_25_Q1-Q4000.csv",
+      "winding": 25,
+      "rows": 4000,
+      "sha256": "8732176e6b39e7554cb8d64a2b527edda01fb5690352804b349ecb844de16e2b"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_26_Q1-Q4000.csv",
+      "winding": 26,
+      "rows": 4000,
+      "sha256": "1dfd53e73c0b3d96f7aa7c7cbdaa50650466888c93d566493626f40f2490a9be"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_27_Q1-Q4000.csv",
+      "winding": 27,
+      "rows": 4000,
+      "sha256": "551e589029fd66a43b4bd4259669c654d69d00eefdcc04ed2ebb2fb4c990a85e"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_28_Q1-Q4000.csv",
+      "winding": 28,
+      "rows": 4000,
+      "sha256": "9a1637ff4d9549acfdcafb55a1a56aed561eb839cd910301ceca5af7a0ae99eb"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_29_Q1-Q4000.csv",
+      "winding": 29,
+      "rows": 4000,
+      "sha256": "e4e9007a4e90e7273b1dc755802bec98ef69562797ce08b9cf978f350a645ef5"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_30_Q1-Q4000.csv",
+      "winding": 30,
+      "rows": 4000,
+      "sha256": "51e252154d3281349ee591265e5933e4dd367ebf0e0e85c801055de2c6de0c0a"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_31_Q1-Q4000.csv",
+      "winding": 31,
+      "rows": 4000,
+      "sha256": "b602919eaf107c12e994dac1b410d8c90935a23e9e5f8cc19a5c31c9db9420d9"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_32_Q1-Q4000.csv",
+      "winding": 32,
+      "rows": 4000,
+      "sha256": "077b0671e88befa63970337acc9db4e2bb2c304d989160faeeb42894043cc1af"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_33_Q1-Q4000.csv",
+      "winding": 33,
+      "rows": 4000,
+      "sha256": "7a6f2523aab50d9197f89e1f2ed81128bb2b880921bd855267e72d3029b1f72b"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_34_Q1-Q4000.csv",
+      "winding": 34,
+      "rows": 4000,
+      "sha256": "68c037ee586d273688417fb0826c4cb99292843f872a3ce436af14ae09729d3a"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_35_Q1-Q4000.csv",
+      "winding": 35,
+      "rows": 4000,
+      "sha256": "03660a3999417013f379b7b202a9c4e7fed0dce5b6dfa73ca0500bda2a2c056c"
+    },
+    {
+      "file": "/root/work/csv_n1_36_Q1_4000/summary_winding_36_Q1-Q4000.csv",
+      "winding": 36,
+      "rows": 4000,
+      "sha256": "77c28a5c8d8ebf9827f66666ff84c879acd219476876a380a3a98d405d29e63d"
+    }
+  ],
+  "python": "3.6.8",
+  "numpy": "1.19.5",
+  "pandas": "1.1.5",
+  "scipy": "1.5.4",
+  "script_sha256": "eca565d9e98a4bad50ae6936128dce5aabd1698ecdaac99eeada6bfecf55fc77",
+  "plotted_points": 144000,
+  "output_sha256": {
+    "cells_same_type.csv.gz": "2a7ef52efbc74b3ccd88a94a2e1a18adc73636469ea469fa0a523c2879da8bb5",
+    "classification_map.html": "2bc4ff7c633dacdb25e50c07468e83706f7e8f8abb65737f53627472df401f42",
+    "classification_transitions.csv.gz": "e570e86173a4387529b2565945c019eca4e850e389a341bae946a5146fb12135",
+    "components.csv.gz": "76a7f0e4c1d755ee5df0c71f363d86f6f9aa4d4de7cdd359248e3c472fd4eb67",
+    "edges.csv.gz": "5f3569ad2450e30991dc8cf6329650bdfc1b18defcf2e765d98f23b03fad56b2",
+    "geometry_markers.csv.gz": "654404068683b283b2ec850a1b8bdf64952626343957ee46dfe9fae77e27920a",
+    "kappa_comparison.csv.gz": "27d07d5b0a404001a1a9fdd83ee3cc5c9b07c3e8920cbdd07eaecfa9c28ac4ba",
+    "points_all.csv.gz": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+    "population_geometry.html": "dfb4d1da2b5713b5282ae9c8b7b64dd98311312262f2dda2e7c701904103a422",
+    "summary_by_winding_type.csv.gz": "335baf0c746308ee71355a7f1eb36905dd5f7f16d559dc8231561ec7e25f0092"
+  }
+}
