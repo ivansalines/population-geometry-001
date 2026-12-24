@@ -1,0 +1,45 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v15_manifest_sha256": "c1dd71a506a57acc89f060ac6b39a28e178c7a22fa6e1aa1d67881d2ee4c799c",
+  "hashes_verified": {
+    "v8": 12,
+    "v13": 9,
+    "v15": 9
+  },
+  "lobes": 1155,
+  "root_containing_lobes": 904,
+  "events": 57959,
+  "peak_matches": 563,
+  "containing_peak_matches": 555,
+  "fully_eligible_lobes": 352,
+  "isolated_cusps": 1320,
+  "cusp_prediction_agreements": 1318,
+  "cusp_screened_class_agreements": 1320,
+  "cusp_predicted_classes": {
+    "MAXIMUM": 663,
+    "NON_MAXIMUM": 655,
+    "MARGINAL": 2
+  },
+  "matched_families": 125,
+  "max_replay_errors": {
+    "admissible_profile_rel": 1.2592380221332378e-13,
+    "admissible_slope_rel": 2.6297230136337582e-11,
+    "jump_split_rel": 2.6297264601907876e-11,
+    "parent_event_jump_rel": 1.9753747838632478e-16,
+    "isolated_cusp_jump_rel": 4.8356571315914606e-12
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Nominal affine interpolants, not physical time or physical curvature",
+    "Only v15 closed lobes; isolated P sign changes, not zero intervals or tangencies",
+    "Coordinate match tolerance 1e-8 Q, peak ties relative 1e-10; no physical uncertainty implied",
+    "Branch identity restricted to opposed halves and coherent order, plus affine subcell checks; unstable slope splits excluded",
+    "Cusp test conditioned on observed primitive slopes, not independent prediction; marginal band 1e-8 times maximum absolute lobe slope",
+    "Root spans use distinct observed roots within selected lobes, not all roots over segment; stencil and windows correlated",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
