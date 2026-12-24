@@ -1,0 +1,77 @@
+./README.md: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/matched_width_support.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/root_replay.csv: OK
+./preflight/run_report.json: OK
+./preflight/segment_summary.csv: OK
+./preflight/shell_root_replay.csv: OK
+./preflight/sign_events.csv: OK
+./preflight/smoke.log: OK
+./preflight/topology_runs.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v8.py: OK
+./scripts/parent_v7_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: sign resolution, gap exclusion, crossings, margin screen
+{
+  "summary_only": false,
+  "plot_requested": true,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v7_manifest_sha256": "522ecd816a83375ffed6d9a6ddf51d5613b7d1d4db9ce477e144939cb998ec04",
+  "v3_hashes_verified": 12,
+  "v7_hashes_verified": 10,
+  "root_rows": 400,
+  "shell_replay_rows": 1240,
+  "max_replay_error": 1.0587911840678754e-22,
+  "aggregate_rows": 308479,
+  "pair_rows": 818662,
+  "segments": 474,
+  "root_G_sign_counts": {
+    "1": 344,
+    "-1": 56
+  },
+  "aggregate_G_sign_counts": {
+    "-1": 299690,
+    "1": 8746,
+    "0": 43
+  },
+  "pair_sign_counts": {
+    "1": 790025,
+    "-1": 28536,
+    "0": 101
+  },
+  "event_counts": {
+    "L": 1080,
+    "R": 1075,
+    "G": 687
+  },
+  "root_segments_with_G_crossing": 344,
+  "matched_width_rows": 368,
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "v7 selected windows only; all available contiguous segments, not all possible winding windows",
+    "Inherited arithmetic screens are not solver error bounds",
+    "G=B-A includes singleton in A for odd widths; pair topology excludes singleton",
+    "G screen=2 sum primitive screens by triangle inequality",
+    "Crossings interpolated between resolved opposite signs; unresolved interval not a certified zero; no time ordering inferred",
+    "Shared data and overlapping stencils, not independent observations",
+    "Kappa postselection only"
+  ]
+}
+ W_lo  W_hi     Q_root       Gamma  G_sign  nearest_G_event  delta_Q_G
+    2     6 571.851356    5.335460       1       590.177764  18.326408
+    3     7 586.187504    2.346276       1       594.945924   8.758420
+    4     8 591.858823    0.523001      -1              NaN        NaN
+    5     9 591.297875    1.638536       1       587.907211  -3.390664
+    6    10 586.659575    5.190735       1       580.106371  -6.553204
+    7    11 579.385415   10.745729       1       570.957441  -8.427974
+    8    12 570.529996   24.016543       1       580.106371   9.576375
+    9    13 560.750007   53.384602       1       570.957441  10.207434
+   10    14 550.489794 1156.653986       1       560.941184  10.451389
+   11    15 540.048076   99.727104       1       550.480766  10.432689
+   12    16 529.647618   53.403550       1       539.943392  10.295774
+   13    17 519.355156   40.876636       1       529.440003  10.084847
