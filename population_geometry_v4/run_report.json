@@ -1,0 +1,39 @@
+{
+  "parent_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "parent_fields_sha256": "5a0649182c16b9e6a252928320cc23493e67457377b5cd9682a1fd35c1d07e15",
+  "parent_report_sha256": "10acbb811f27b16ca65852975ec1cea8d117139f2aab3fab5fb07184528ec23a",
+  "parent_hashes_verified": 12,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "component": 4,
+  "component_rows": 15117,
+  "profile_rows": 178795,
+  "root_rows": 207,
+  "root_class_counts": {
+    "RESOLVED_OPPOSITE_SIGNS": 207
+  },
+  "max_composition_error": 8.470329472543003e-22,
+  "weight_budgets": [
+    0,
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "weight_status_counts": {
+    "OPPOSITE_SIGNS_PERSIST": 1449
+  },
+  "python": "3.13.16 (main, Oct  1 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Parent v3 fields only; no new solver trajectories or independent solver-error estimates",
+    "Arithmetic screen inherited from v3; five-point uses its conservative 4x screen, not physical error bound",
+    "Root interpolation is descriptive; opposite-sign sample brackets do not certify a continuous zero or uniqueness",
+    "Independent positive relative reweighting is a sensitivity model, not dynamically admissible perturbation",
+    "Activity and balance refer to unit pair differences in parameter space; no physical energy flux inferred",
+    "Kappa references evaluated after selection; no fitted kappa or privileged winding coordinate",
+    "Common support compares identical Q samples; no gap bridging in root brackets"
+  ]
+}

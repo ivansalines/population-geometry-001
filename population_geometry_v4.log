@@ -1,0 +1,62 @@
+./README.md: OK
+./preflight/common_support_modulation.csv: OK
+./preflight/composition_support.csv: OK
+./preflight/root_balance.csv: OK
+./preflight/root_contributions.csv: OK
+./preflight/run_report.json: OK
+./preflight/smoke.log: OK
+./preflight/weight_robustness.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v4.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: active balance, quiet zero, envelope, gap exclusion
+{
+  "parent_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "parent_fields_sha256": "5a0649182c16b9e6a252928320cc23493e67457377b5cd9682a1fd35c1d07e15",
+  "parent_report_sha256": "10acbb811f27b16ca65852975ec1cea8d117139f2aab3fab5fb07184528ec23a",
+  "parent_hashes_verified": 12,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "component": 4,
+  "component_rows": 15117,
+  "profile_rows": 178795,
+  "root_rows": 207,
+  "root_class_counts": {
+    "RESOLVED_OPPOSITE_SIGNS": 207
+  },
+  "max_composition_error": 8.470329472543003e-22,
+  "weight_budgets": [
+    0,
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "weight_status_counts": {
+    "OPPOSITE_SIGNS_PERSIST": 1449
+  },
+  "python": "3.13.16 (main, Oct  1 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Parent v3 fields only; no new solver trajectories or independent solver-error estimates",
+    "Arithmetic screen inherited from v3; five-point uses its conservative 4x screen, not physical error bound",
+    "Root interpolation is descriptive; opposite-sign sample brackets do not certify a continuous zero or uniqueness",
+    "Independent positive relative reweighting is a sensitivity model, not dynamically admissible perturbation",
+    "Activity and balance refer to unit pair differences in parameter space; no physical energy flux inferred",
+    "Kappa references evaluated after selection; no fitted kappa or privileged winding coordinate",
+    "Common support compares identical Q samples; no gap bridging in root brackets"
+  ]
+}
+ W_lo  W_hi  w_stride  q_stride      method  root_id     Q_root  Q_left  Q_right       J_plus      J_minus     activity    signed_sum                balance   screen_sum  activity_to_screen          classification  n_positive  n_negative  n_unresolved  effective_contributors  max_share  bracket_slope  linear_shift_per_fraction
+   10    14         4         1 three_point        0 550.489794     550      551 5.430204e-08 5.430204e-08 1.086041e-07  3.044025e-22 2.8028637925347143e-15 1.645583e-10          659.973210 RESOLVED_OPPOSITE_SIGNS           2           2             0                3.202208    0.37500   9.799976e-09                  11.082077
+   10    14         4         1  five_point        0 550.488771     550      551 5.430651e-08 5.430651e-08 1.086130e-07 -4.566037e-22 -4.203949984084044e-15 6.582322e-10          165.007156 RESOLVED_OPPOSITE_SIGNS           2           2             0                3.200862    0.37503   9.649971e-09                  11.255269
+ W_lo  W_hi  w_stride  q_stride      method  root_id     Q_root  Q_left  Q_right  relative_weight_budget  Q_negative  Q_positive  width                 status
+   10    14         4         1 three_point        0 550.489794     550      551                   0.000       550.0       551.0    1.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.001       550.0       551.0    1.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.010       550.0       551.0    1.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.050       549.0       552.0    3.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.100       549.0       552.0    3.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.200       548.0       553.0    5.0 OPPOSITE_SIGNS_PERSIST
+   10    14         4         1 three_point        0 550.489794     550      551                   0.500       545.0       556.0   11.0 OPPOSITE_SIGNS_PERSIST
