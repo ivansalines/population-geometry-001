@@ -1,0 +1,28 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_rows": 144000,
+  "component": 4,
+  "branch": 0,
+  "component_rows": 15117,
+  "strides": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "metrics": 28,
+  "selection": "largest Converged component; kappa evaluated after geometric markers",
+  "python": "3.13.16 (main, Oct  1 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "plot": "created",
+  "limitations": [
+    "positive diagonal coordinate scaling only; no physical metric inferred",
+    "fixed Q unit grid; winding remains discrete",
+    "no dynamical kappa counterfactual or solver restart",
+    "holdout winding split is deterministic and descriptive, not independent samples",
+    "nonconverged energies are solver diagnostics only",
+    "marker proximity percentile is descriptive, not a p-value; no fitted kappa"
+  ]
+}
