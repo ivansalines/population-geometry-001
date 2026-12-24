@@ -1,0 +1,44 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifests": {
+    "v8": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v21": "f9a01eaf926ab867387b28444ce9afbbf99d5bf6254a55143088ea319630192c"
+  },
+  "hashes_verified": {
+    "v8": 12,
+    "v18": 11,
+    "v21": 10
+  },
+  "windows": 64,
+  "anchor_response_rows": 1600,
+  "valid": 1600,
+  "ranks": {
+    "2": 1600
+  },
+  "projection_variants": 320,
+  "projection_unique": 320,
+  "errors": {
+    "root_replay": 0.0,
+    "factorization": 1.4104115011320806e-16,
+    "spectral_identity": 1.3921155894713877e-16,
+    "orthogonal_budget": 4.621513404173133e-16,
+    "order_action": 1.1119230536316138e-13,
+    "root_vector": 3.552713678800501e-15,
+    "factorial_response": 3.785860513971784e-14,
+    "covariance": 9.367506770274758e-17,
+    "projection_replay": 1.1368683772161603e-13
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Inherited nominal affine primitives, width 8 only; no physical time or new solver data",
+    "Effective secants use observed roots; centered slopes are local diagnostics on inherited collective-root support, not blind prediction",
+    "Using the same Euclidean projector after normalization changes the raw-coordinate projector; similarity preserves capacity in the transported metric",
+    "Frozen slopes approximate finite root shifts; actual counterfactual profiles are not solver-admissible interventions",
+    "Plane angle is unoriented; signed b cosine separately exported; capacity is an operator bound, not observed action",
+    "Profile L2 uses frozen collective response on root envelope, exact for piecewise affine interpolant; correlated windows and stencils",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
