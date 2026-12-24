@@ -1,0 +1,33 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifest": "b1bcb9e6d23dfa22236a2587028a186774e3fcfcf18105dcd879e8066cf1cdd8",
+  "parent_hashes_verified": 11,
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "factor_rows": 640,
+  "factor_comparisons": 400,
+  "exact_cases": 80,
+  "exact_failures": 0,
+  "exact_sign_agreements": 80,
+  "raw_margins": 16,
+  "uniform_witness_flips": 16,
+  "printed_witness_flips": 16,
+  "max_parse_shift": 4.827295032751311e-05,
+  "max_arithmetic_shift": 5.189250071313545e-12,
+  "max_total_shift": 4.827295064976922e-05,
+  "max_pair_root_delta": 4.090255049504776e-05,
+  "max_projected_root_delta": 3.912092495284014e-05,
+  "max_factor_identity": 5.551115123125783e-17,
+  "max_ratio_identity": 1.0658141036401503e-14,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Exact rational arithmetic on archived v1 decimal strings and historical pandas binary64 parse, not original solver precision or a solver error bound",
+    "Exact replay restricted to retrospectively affine-compatible center 12, inherited local root cell; not a global root/tangency certificate",
+    "Four factor ratio includes projector prefactor as well as amplitude, uncompensated fraction and mode; affine surrogate outside compatibility subset is not actual error",
+    "Raw energy sign radius is exact only for the fixed-cell linear slope numerator; explicit 101% perturbation witnesses test preservation of local roots/cell, not global roots, support, or solver admissibility",
+    "Printed last-place and binary half-ULP budgets are hypothetical perturbation models, not known archival or solver uncertainties",
+    "Normalized slope margins use independent relative changes of effective slopes with fixed scale, or independent slope and scale changes; no full energy-space bound for normalized projections",
+    "Correlated stencils and distinct diagnostic projectors; no physical time or independent validation; kappa unchanged"
+  ]
+}

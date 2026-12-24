@@ -1,0 +1,48 @@
+SELF TEST PASS: exact stencil, signed margins, constant cancellation
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifest": "b1bcb9e6d23dfa22236a2587028a186774e3fcfcf18105dcd879e8066cf1cdd8",
+  "parent_hashes_verified": 11,
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "factor_rows": 640,
+  "factor_comparisons": 400,
+  "exact_cases": 80,
+  "exact_failures": 0,
+  "exact_sign_agreements": 80,
+  "raw_margins": 16,
+  "uniform_witness_flips": 16,
+  "printed_witness_flips": 16,
+  "max_parse_shift": 4.827295032751311e-05,
+  "max_arithmetic_shift": 5.189250071313545e-12,
+  "max_total_shift": 4.827295064976922e-05,
+  "max_pair_root_delta": 4.090255049504776e-05,
+  "max_projected_root_delta": 3.912092495284014e-05,
+  "max_factor_identity": 5.551115123125783e-17,
+  "max_ratio_identity": 1.0658141036401503e-14,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Exact rational arithmetic on archived v1 decimal strings and historical pandas binary64 parse, not original solver precision or a solver error bound",
+    "Exact replay restricted to retrospectively affine-compatible center 12, inherited local root cell; not a global root/tangency certificate",
+    "Four factor ratio includes projector prefactor as well as amplitude, uncompensated fraction and mode; affine surrogate outside compatibility subset is not actual error",
+    "Raw energy sign radius is exact only for the fixed-cell linear slope numerator; explicit 101% perturbation witnesses test preservation of local roots/cell, not global roots, support, or solver admissibility",
+    "Printed last-place and binary half-ULP budgets are hypothetical perturbation models, not known archival or solver uncertainties",
+    "Normalized slope margins use independent relative changes of effective slopes with fixed scale, or independent slope and scale changes; no full energy-space bound for normalized projections",
+    "Correlated stencils and distinct diagnostic projectors; no physical time or independent validation; kappa unchanged"
+  ]
+}
+ q_stride  rows  sign_agrees  beta_decimal_min  beta_decimal_max  max_parse_shift  max_arithmetic_shift  min_fixed_slope_margin  min_joint_margin
+        1    10           10         -0.094959         -0.066859     4.827295e-05          3.228806e-13                0.051016          0.025525
+        2    10           10         -0.015826         -0.006825     3.106318e-06          2.900943e-13                0.005019          0.002509
+        3    10           10         -0.011198         -0.007349     3.569154e-06          5.189250e-12                0.005401          0.002700
+        4    10           10          0.000110          0.001317     4.363821e-06          2.850564e-13                0.000080          0.000040
+        5    10           10         -0.005789         -0.003442     1.174079e-06          1.229878e-12                0.002521          0.001261
+        6    10           10         -0.001143         -0.000441     6.088128e-07          4.328419e-12                0.000323          0.000161
+        7    10           10         -0.000253          0.000484     1.527089e-07          3.286510e-12                0.000013          0.000007
+        8    10           10         -0.001889         -0.001145     1.400294e-06          2.838047e-13                0.000838          0.000419
+ W_lo  W_hi  q_stride      method  uniform_perturbation_multiplier  uniform_local_cell_preserved  uniform_beta_flip  uniform_beta_after  uniform_pair_root_shift_max  printed_perturbation_multiplier  printed_local_cell_preserved  printed_beta_flip  printed_beta_after  printed_pair_root_shift_max  cell  energy_terms    numerator  absolute_energy_linf_margin  relative_energy_linf_margin  printed_half_unit_bound  binary_half_ulp_bound  printed_bound_to_margin  ulp_bound_to_margin  printed_sign_robust  ulp_sign_robust
+    8    16         4  five_point                     1.568210e-12                          True               True           -0.000010                     0.000340                         0.009899                          True               True           -0.000010                     0.000411   550            80 7.245854e-11                 1.552683e-12                 4.268556e-15             7.392785e-09           1.326346e-12               102.027786             0.018305                False             True
+    8    16         4 three_point                     9.030662e-13                          True               True           -0.000004                     0.000145                         0.005747                          True               True           -0.000004                     0.000176   550            48 3.129438e-11                 8.941250e-13                 2.458081e-15             5.500058e-09           9.947598e-13               175.752292             0.031787                False             True
+    8    16         7  five_point                     1.970597e-12                          True               True           -0.000004                     0.000143                         0.033899                          True               True           -0.000004                     0.000173   550            80 2.973083e-11                 1.951086e-12                 5.363840e-15             8.858224e-10           4.330927e-13                29.794740             0.014567                False             True
+    8    16         7 three_point                     1.080123e-12                          True               True           -0.000002                     0.000056                         0.019543                          True               True           -0.000002                     0.000070   550            48 1.222204e-11                 1.069429e-12                 2.940024e-15             6.316505e-10           3.248195e-13                51.681263             0.026577                False             True
