@@ -1,0 +1,83 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v11_manifest_sha256": "5975401fe863efd4b36545d5af589c8d4689327ce068dc3de0672861c994d725",
+  "v8_hashes_verified": 12,
+  "v11_hashes_verified": 11,
+  "field_counts": {
+    "samples": 755721,
+    "nominal_absent": 0,
+    "nominal_separated": 673689,
+    "nominal_contact": 0,
+    "nominal_overlap": 82032,
+    "robust_absent": 0,
+    "robust_separated": 673606,
+    "robust_ambiguous": 189,
+    "robust_overlap": 81926,
+    "resolved_exchange": 81398,
+    "positive_overlap_unresolved": 634,
+    "robust_overlap_unresolved": 528,
+    "resolved_without_robust_overlap": 0,
+    "same_side_overlap": 71299,
+    "cross_side_overlap": 13233,
+    "both_channel_types": 2500,
+    "pp_active": 13174,
+    "pn_active": 3543,
+    "np_active": 10992,
+    "nn_active": 59427
+  },
+  "root_exchange_rows": 1024,
+  "root_states": {
+    "1": 72,
+    "3": 952
+  },
+  "separation_quantiles": {
+    "min": 2.842170943040401e-14,
+    "p05": 1.1200029348401586e-08,
+    "median": 3.517705711904756e-08,
+    "p95": 1.2530943322985868e-07,
+    "max": 3.387999925053009e-07
+  },
+  "resolved_exchange_transitions": 2504,
+  "candidate_cells_examined": 11839,
+  "event_rows": 2498,
+  "event_kinds": {
+    "DEACTIVATION": 1313,
+    "ACTIVATION": 1177,
+    "NOMINAL_ISOLATED_TOUCH_CANDIDATE": 8
+  },
+  "event_contact_classes": {
+    "NONDEGENERATE_TOUCH": 2490,
+    "DEGENERATE_OR_MIXED": 8
+  },
+  "event_G_sign": {
+    "1": 1600,
+    "-1": 897,
+    "0": 1
+  },
+  "hidden_cell_events": 8,
+  "overlap_runs": 1399,
+  "runs_without_resolved_exchange": 18,
+  "runs_left_censored": 222,
+  "runs_right_censored": 86,
+  "replay_max_errors": {
+    "overlap": 0.0,
+    "exchange": 5.082197683525802e-21,
+    "screen": 0.0,
+    "root_X": 7.940933880509066e-23
+  },
+  "summary_only": false,
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Fixed halves and inherited windows; parameter-space geometry, not physical activation or time",
+    "Four folded threshold intersections; zero-length intervals excluded from nominal contact",
+    "Endpoint bounds conditional on inherited arithmetic screens, not solver uncertainty bounds; independent interval enclosure conservative",
+    "Contact events are nominal piecewise-linear primitive interpolation; floating-point isolated touches are candidates, not certificates",
+    "Only adjacent Q cells within existing contiguous support; no extrapolation; event G is interpolated aggregate, not a primitive reconstruction",
+    "Events may be duplicated across neighboring cells and overlapping windows; censored runs retained",
+    "One-sided overlap slopes are nominal affine-cell derivatives with respect to Q; resolved exchange transitions are sampled brackets",
+    "Kappa copied unchanged, postselection only"
+  ]
+}
