@@ -1,0 +1,85 @@
+./README.md: OK
+./preflight/adjacent_integer_scales.csv: OK
+./preflight/center_stride_summary.csv: OK
+./preflight/historical_replay.csv: OK
+./preflight/kappa_new_postselection.csv: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/pair_root_inventory.csv: OK
+./preflight/rebuilt_unit_fields.csv.gz: OK
+./preflight/run_report.json: OK
+./preflight/slope_compensation.csv: OK
+./preflight/smoke.log: OK
+./preflight/width_summary.csv: OK
+./preflight/windows.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v26.py: OK
+./scripts/parent_reference.py: OK
+./scripts/parent_v3_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: differential contrast, affine rank-one identity
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source": {
+    "v1_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+    "v2_fields_sha256": "8e759d2f46a44e9ab49d49e80b07efef6e325a9beec31e268d7f99d15e20866e",
+    "v2_report_sha256": "d3a47e6bd02843f14dd70c563ca07264ad2ab89dc3e0ed91ee3265af569d7415",
+    "component": 4,
+    "branch": 0,
+    "component_rows": 15117,
+    "parent_rows": 144000
+  },
+  "parent_manifests": {
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v25": "57c5327d3bf91362af209b9258d278b902b31237ef0f39b044a74aea433463ea"
+  },
+  "hashes_verified": {
+    "v18": 11,
+    "v25": 13
+  },
+  "compositions": 50,
+  "windows": 800,
+  "window_status": {
+    "OK": 800
+  },
+  "projection_status": {
+    "OK": 640
+  },
+  "affine_count": 80,
+  "historical_window_replay": 400,
+  "historical_root_error_max": 0.0,
+  "historical_pair_error_max": 0.0,
+  "historical_segment_match": 400,
+  "historical_support_match": 400,
+  "historical_projection_replay": 320,
+  "historical_beta_error_max": 1.9483113039564515e-16,
+  "historical_vector_error_max": 1.1368683772161603e-13,
+  "historical_affine_match": 320,
+  "contrast_identity_max": 2.5977484052752686e-16,
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Archived v1 energy values, not new solver runs; inherited v3 arithmetic and rectangular support",
+    "Only historical v18 compositions; all integer steps 1..8, two methods; 5-point uses h and 2h",
+    "Unique isolated sign crossings on piecewise affine profiles, no tangency certificate; screen for collective crossing only",
+    "Rank-one compensation applies to width 8 only; other widths report pair-root contraction",
+    "Normalized variants are separate projections; secant normalizations remain h=1,2,4,8 for comparison",
+    "Affine compatibility assessed retrospectively; no physical continuation or solver-admissibility claim",
+    "Correlated stencils; no statistical independence; kappa postselection only"
+  ],
+  "unit_field_rows": 215193,
+  "pair_root_rows": 2160,
+  "adjacent_integer_comparisons": 560,
+  "common_support_root_windows": 800,
+  "projection_order_preserved": 640
+}
+ center  q_stride  rows  affine  beta_min  beta_median  beta_max  cancellation_median  mode_radial_median  error_median  radial_fraction_min  radial_fraction_max
+   12.0         1    10      10 -0.094920    -0.080435 -0.066830             0.086067            0.147069      0.012628             0.937132             0.938098
+   12.0         2    10      10 -0.015825    -0.011647 -0.006822             0.000000            0.141214      0.001767             0.930390             0.932366
+   12.0         3    10      10 -0.011201    -0.009067 -0.007349             0.002230            0.143322      0.001391             0.933957             0.934367
+   12.0         4    10      10  0.000112     0.000612  0.001321             0.811685            0.143793      0.000094             0.934644             0.935365
+   12.0         5    10      10 -0.005789    -0.004452 -0.003443             0.000000            0.144281      0.000688             0.933358             0.933817
+   12.0         6    10      10 -0.001143    -0.000745 -0.000441             0.362011            0.144354      0.000115             0.934025             0.934540
+   12.0         7    10      10 -0.000253     0.000168  0.000484             0.235847            0.144392      0.000034             0.933557             0.933951
+   12.0         8    10      10 -0.001888    -0.001462 -0.001145             0.000000            0.144551      0.000226             0.933540             0.933942

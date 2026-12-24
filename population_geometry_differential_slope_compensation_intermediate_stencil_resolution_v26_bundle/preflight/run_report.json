@@ -1,0 +1,56 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source": {
+    "v1_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+    "v2_fields_sha256": "8e759d2f46a44e9ab49d49e80b07efef6e325a9beec31e268d7f99d15e20866e",
+    "v2_report_sha256": "d3a47e6bd02843f14dd70c563ca07264ad2ab89dc3e0ed91ee3265af569d7415",
+    "component": 4,
+    "branch": 0,
+    "component_rows": 15117,
+    "parent_rows": 144000
+  },
+  "parent_manifests": {
+    "v18": "67c9483e88dbbf2a28fa2db20ae2d78ef1d7b7e193ebc57f76ed4abb45fb8a99",
+    "v25": "57c5327d3bf91362af209b9258d278b902b31237ef0f39b044a74aea433463ea"
+  },
+  "hashes_verified": {
+    "v18": 11,
+    "v25": 13
+  },
+  "compositions": 50,
+  "windows": 800,
+  "window_status": {
+    "OK": 800
+  },
+  "projection_status": {
+    "OK": 640
+  },
+  "affine_count": 80,
+  "historical_window_replay": 400,
+  "historical_root_error_max": 0.0,
+  "historical_pair_error_max": 0.0,
+  "historical_segment_match": 400,
+  "historical_support_match": 400,
+  "historical_projection_replay": 320,
+  "historical_beta_error_max": 1.9255430583342559e-16,
+  "historical_vector_error_max": 1.1368683772161603e-13,
+  "historical_affine_match": 320,
+  "contrast_identity_max": 2.362205483302793e-16,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Archived v1 energy values, not new solver runs; inherited v3 arithmetic and rectangular support",
+    "Only historical v18 compositions; all integer steps 1..8, two methods; 5-point uses h and 2h",
+    "Unique isolated sign crossings on piecewise affine profiles, no tangency certificate; screen for collective crossing only",
+    "Rank-one compensation applies to width 8 only; other widths report pair-root contraction",
+    "Normalized variants are separate projections; secant normalizations remain h=1,2,4,8 for comparison",
+    "Affine compatibility assessed retrospectively; no physical continuation or solver-admissibility claim",
+    "Correlated stencils; no statistical independence; kappa postselection only"
+  ],
+  "unit_field_rows": 215193,
+  "pair_root_rows": 2160,
+  "adjacent_integer_comparisons": 560,
+  "common_support_root_windows": 800,
+  "projection_order_preserved": 640
+}
