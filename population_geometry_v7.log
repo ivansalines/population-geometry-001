@@ -1,0 +1,78 @@
+./README.md: OK
+./preflight/center12_coherence_frontier.html: OK
+./preflight/channel_tolerances.csv: OK
+./preflight/coherence_frontier.csv: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/root_channel_activity.html: OK
+./preflight/root_channels.csv: OK
+./preflight/run_report.json: OK
+./preflight/shell_channels.csv: OK
+./preflight/smoke.log: OK
+./preflight/tolerance_summary.csv: OK
+./preflight/v6_radius_replay.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v7.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: shell channels, diamond identity, box corners, sampled frontier, singleton
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v6_manifest_sha256": "1c27e9a4f87bb479082a46194b57864ce09b7b7396aa32f77364a22f9f135086",
+  "v3_hashes_verified": 12,
+  "v6_hashes_verified": 10,
+  "root_rows": 400,
+  "shell_rows": 1240,
+  "radius_replay_rows": 9600,
+  "radius_replay_max_abs_error": 0.0,
+  "max_root_replay_error": 0.0,
+  "max_diamond_identity_error": 3.3881317890172014e-21,
+  "frontier_status": {
+    "SAMPLED_MARGIN": 11775,
+    "NO_STRICT_BRACKET": 9825
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Same parent solver data; no physical error estimate or dynamic admissibility",
+    "Common/differential channels are parameter-space perturbations, not time modes",
+    "Box envelope exact for nominal terms, arithmetic screen conservative and not solver bound",
+    "Budgets capped at one; strict sampled sign margins are suprema, not attained endpoints",
+    "Finite sampled brackets do not certify continuous uniqueness; local shift coefficients are segment linearizations",
+    "Kappa postselection only"
+  ]
+}
+ radius_Q                 scenario  count   median      min      max
+      0.1        all_shells_common      0      NaN      NaN      NaN
+      0.1  all_shells_differential      0      NaN      NaN      NaN
+      0.1        independent_units      0      NaN      NaN      NaN
+      0.1       outer_shell_common      0      NaN      NaN      NaN
+      0.1 outer_shell_differential      0      NaN      NaN      NaN
+      0.5        all_shells_common      0      NaN      NaN      NaN
+      0.5  all_shells_differential      0      NaN      NaN      NaN
+      0.5        independent_units      0      NaN      NaN      NaN
+      0.5       outer_shell_common      0      NaN      NaN      NaN
+      0.5 outer_shell_differential      0      NaN      NaN      NaN
+      1.0        all_shells_common    396 0.163217 0.001884 0.998969
+      1.0  all_shells_differential    396 0.025116 0.000429 0.328977
+      1.0        independent_units    396 0.022707 0.000429 0.088696
+      1.0       outer_shell_common    396 0.342925 0.003996 1.000000
+      1.0 outer_shell_differential    396 0.046499 0.000802 0.977856
+      2.0        all_shells_common    400 0.901518 0.097233 0.999672
+      2.0  all_shells_differential    400 0.110359 0.051062 1.000000
+      2.0        independent_units    400 0.104479 0.051062 0.384614
+      2.0       outer_shell_common    400 1.000000 0.217004 1.000000
+      2.0 outer_shell_differential    400 0.175940 0.069445 1.000000
+      5.0        all_shells_common    400 0.992831 0.332406 0.999895
+      5.0  all_shells_differential    400 0.364924 0.198230 1.000000
+      5.0        independent_units    400 0.329291 0.198230 0.883579
+      5.0       outer_shell_common    400 1.000000 0.748004 1.000000
+      5.0 outer_shell_differential    400 0.570510 0.268610 1.000000
+     10.0        all_shells_common    400 0.999082 0.594604 0.999950
+     10.0  all_shells_differential    400 0.789001 0.420752 1.000000
+     10.0        independent_units    400 0.644480 0.403170 0.999950
+     10.0       outer_shell_common    400 1.000000 1.000000 1.000000
+     10.0 outer_shell_differential    400 1.000000 0.570717 1.000000
+ W_lo  W_hi  width  center  q_stride      method  root_id     Q_root  common_activity  differential_activity  unit_activity       screen  common_to_unit  differential_to_unit  common_to_screen  differential_to_screen  root_segment_slope  common_shift_per_fraction  differential_shift_per_fraction  diamond_identity_max_error  root_replay_abs_error
+    8    16      8    12.0         1 three_point        0 550.393207     2.925045e-09           4.221854e-07   4.221854e-07 3.317924e-10        0.006928                   1.0          8.815891             1272.438517        2.060000e-08                   0.141993                        20.494438                         0.0                    0.0
