@@ -1,0 +1,37 @@
+{
+  "v1_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "v2_fields_sha256": "8e759d2f46a44e9ab49d49e80b07efef6e325a9beec31e268d7f99d15e20866e",
+  "v2_report_sha256": "d3a47e6bd02843f14dd70c563ca07264ad2ab89dc3e0ed91ee3265af569d7415",
+  "component": 4,
+  "branch": 0,
+  "component_rows": 15117,
+  "parent_rows": 144000,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "q_strides": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "w_strides": [
+    1,
+    2,
+    4
+  ],
+  "field_rows": 144303,
+  "root_count": 164,
+  "five_point_root_count": 162,
+  "max_path_error": 0.0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "plot": "created",
+  "limitations": [
+    "Arithmetic paths are algebraically equivalent, not independent physical measurements",
+    "Five-point estimator has wider support; no solver error bound or continuous winding assumed",
+    "Only largest authenticated converged component; no bridge across missing points",
+    "Kappa is evaluated post-selection; midpoints are plotting coordinates, not physical windings",
+    "Root interpolation is descriptive, not a certified zero",
+    "Transport denotes parameter-space slope variation, not time evolution"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v6_manifest_sha256": "1c27e9a4f87bb479082a46194b57864ce09b7b7396aa32f77364a22f9f135086",
+  "v3_hashes_verified": 12,
+  "v6_hashes_verified": 10,
+  "root_rows": 400,
+  "shell_rows": 1240,
+  "radius_replay_rows": 9600,
+  "radius_replay_max_abs_error": 0.0,
+  "max_root_replay_error": 0.0,
+  "max_diamond_identity_error": 3.3881317890172014e-21,
+  "frontier_status": {
+    "SAMPLED_MARGIN": 11775,
+    "NO_STRICT_BRACKET": 9825
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Same parent solver data; no physical error estimate or dynamic admissibility",
+    "Common/differential channels are parameter-space perturbations, not time modes",
+    "Box envelope exact for nominal terms, arithmetic screen conservative and not solver bound",
+    "Budgets capped at one; strict sampled sign margins are suprema, not attained endpoints",
+    "Finite sampled brackets do not certify continuous uniqueness; local shift coefficients are segment linearizations",
+    "Kappa postselection only"
+  ]
+}

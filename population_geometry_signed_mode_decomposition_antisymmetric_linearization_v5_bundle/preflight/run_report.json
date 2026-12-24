@@ -1,0 +1,61 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v4_manifest_sha256": "8dd1612e0157b73dc85770a1e9966234c1d956901767d068ea9e8cd8efdd4a09",
+  "v3_hashes_verified": 12,
+  "v4_hashes_verified": 10,
+  "v4_replay_rows": 207,
+  "v4_replay_max_abs_error": 0.0,
+  "widths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "root_rows": 615,
+  "nontrivial_root_rows": 504,
+  "root_directions": {
+    "1": 615
+  },
+  "common_support_rows": 148260,
+  "quadratic_crossings": 48,
+  "prediction_status": {
+    "EMPTY_BOTH": 37522,
+    "MATCH_ONE": 1619,
+    "COUNT_OR_DIRECTION_MISMATCH": 114,
+    "SUPPORT_LIMITED": 55
+  },
+  "prediction_matched_stats": {
+    "1": {
+      "n": 499,
+      "median_abs_Q_error": 3.85651829778476,
+      "max_abs_Q_error": 12.541202475048635
+    },
+    "2": {
+      "n": 560,
+      "median_abs_Q_error": 0.05992503168960184,
+      "max_abs_Q_error": 0.6757244533052926
+    },
+    "3": {
+      "n": 560,
+      "median_abs_Q_error": 0.021400368143758897,
+      "max_abs_Q_error": 0.25247691685535756
+    }
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Unit-pair fields from v3 only; wider spans are sums of complete adjacent unit pairs, not independent solver calculations.",
+    "Root screen is sum of unit arithmetic screens; v4 direct collective screen may differ.",
+    "Width two is tautologically linear after centering.",
+    "Polynomial modes are discrete parameter-space descriptions, not physical modes.",
+    "Arithmetic screen is not a solver error bound; root interpolation is not certification.",
+    "Blocked holdout uses fixed Q lattice and two flanks with nonoverlapping stencil footprints, but same parent dataset; no independent physical validation.",
+    "Common support uses identical samples across windows of each width.",
+    "Kappa postselection uses all anchors, implied anchor is a diagnostic not a fitted or physical winding."
+  ]
+}

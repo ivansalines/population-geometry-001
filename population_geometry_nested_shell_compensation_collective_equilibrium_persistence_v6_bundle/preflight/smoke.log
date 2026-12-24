@@ -1,0 +1,37 @@
+SELF TEST PASS: nested balance, root shift, strict envelopes, gap exclusion
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v3_manifest_sha256": "13b2b992348d0f87e3c53119826f1517daeb8c54d66e8a34d6737edad95120e0",
+  "v5_manifest_sha256": "e58a2c799707e56b100a9d0e6751dfbb4cfeb1ba41b4989c5fb09b24900e5dda",
+  "v3_hashes_verified": 12,
+  "v5_hashes_verified": 13,
+  "v5_replay_rows": 615,
+  "max_root_replay_error": 0.0,
+  "max_term_replay_error": 0.0,
+  "nested_status": {
+    "COMMON_SUPPORT": 400
+  },
+  "shell_rows": 1559,
+  "envelope_status": {
+    "OPPOSITE_SIGNS_PERSIST": 11200
+  },
+  "median_shift_prediction_error": 0.0024745501002154113,
+  "max_shift_prediction_error": 0.6188463058705498,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Discrete parameter-space geometry, not physical stability or time transport",
+    "Arithmetic screens are not solver error bounds",
+    "Linear interpolation is descriptive; opposite signs do not certify uniqueness or a continuous physical zero",
+    "Local shift prediction uses the outer sum near the inner root; not an independent simulation",
+    "Perturbations are declared reweighting models, not dynamically admissible perturbations",
+    "Radius budgets are strict sampled sign-margin suprema capped at one, not physical tolerances",
+    "Only nested widths 4\u20138 with inner width >=2 are compared; odd widths have a central singleton",
+    "Kappa references are post-selection only"
+  ]
+}
+ width    Q_inner    Q_outer     shift  shell_residual  shell_activity  predicted_shift  prediction_abs_error
+     4 550.480766 550.489794  0.009029   -8.848010e-11    8.141160e-08         0.009029          3.152860e-14
+     6 550.489794 550.490064  0.000269   -4.067867e-12    1.328530e-07         0.000269          1.754429e-14
+     8 550.490064 550.393207 -0.096856    1.995237e-09    1.806510e-07        -0.096856          3.941292e-15

@@ -1,0 +1,58 @@
+SELF TEST PASS: cubic analytic field, independent arithmetic paths, gap exclusion, roots
+{
+  "v1_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "v2_fields_sha256": "8e759d2f46a44e9ab49d49e80b07efef6e325a9beec31e268d7f99d15e20866e",
+  "v2_report_sha256": "d3a47e6bd02843f14dd70c563ca07264ad2ab89dc3e0ed91ee3265af569d7415",
+  "component": 4,
+  "branch": 0,
+  "component_rows": 15117,
+  "parent_rows": 144000,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "q_strides": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "w_strides": [
+    1,
+    2,
+    4
+  ],
+  "field_rows": 144303,
+  "root_count": 164,
+  "five_point_root_count": 162,
+  "max_path_error": 0.0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "plot": "created",
+  "limitations": [
+    "Arithmetic paths are algebraically equivalent, not independent physical measurements",
+    "Five-point estimator has wider support; no solver error bound or continuous winding assumed",
+    "Only largest authenticated converged component; no bridge across missing points",
+    "Kappa is evaluated post-selection; midpoints are plotting coordinates, not physical windings",
+    "Root interpolation is descriptive, not a certified zero",
+    "Transport denotes parameter-space slope variation, not time evolution"
+  ]
+}
+ W_lo  W_hi  w_stride  q_stride  root_id     Q_root  Q_left  Q_right        J_left      J_right  sign_left  sign_right  local_slope  support_n  support_min  support_max  min_boundary_distance  support_gap_count
+    2     3         1         1        0 521.687521     521      522 -1.100034e-09 4.999663e-10         -1           1 1.600000e-09        635          140          788             266.312479                  4
+    3     4         1         1        0 564.117701     564      565 -2.001173e-10 1.500098e-09         -1           1 1.700215e-09       1165          154         1325             410.117701                  2
+    4     5         1         1        0 585.550010     585      586 -1.099977e-09 8.999450e-10         -1           1 1.999922e-09       1166          151         1322             434.550010                  2
+    5     6         1         1        0 594.347808     594      595 -7.999574e-10 1.500041e-09         -1           1 2.299998e-09       1174          146         1322             448.347808                  1
+    6     7         1         1        0 595.393926     595      596 -1.299952e-09 2.000036e-09         -1           1 3.299988e-09       1172          152         1326             443.393926                  1
+    7     8         1         1        0 591.454538     591      592 -9.999894e-10 1.200021e-09         -1           1 2.200011e-09       1160          170         1329             421.454538                  0
+    8     9         1         1        0 584.520009     584      585 -1.300009e-09 1.199965e-09         -1           1 2.499974e-09       1128          190         1317             394.520009                  0
+    9    10         1         1        0 575.826092     575      576 -1.900105e-09 4.000071e-10         -1           1 2.300112e-09       1082          211         1292             364.826092                  0
+   10    11         1         1        0 566.058826     565      567 -2.700062e-09 2.400043e-09         -1           1 2.550053e-09       1022          234         1255             332.058826                  0
+   11    12         1         1        0 555.666660     555      556 -1.799947e-09 9.000019e-10         -1           1 2.699949e-09        948          259         1206             296.666660                  0
+   12    13         1         1        0 545.086921     545      546 -1.999183e-10 2.100080e-09         -1           1 2.299998e-09        859          288         1146             257.086921                  0
+   13    14         1         1        0 534.629640     534      535 -1.699959e-09 9.999326e-10         -1           1 2.699892e-09        756          321         1076             213.629640                  0
+   14    15         1         1        0 524.266665     524      525 -7.999574e-10 2.199897e-09         -1           1 2.999855e-09        635          360          994             164.266665                  0
+   15    16         1         1        0 513.966688     513      514 -2.899924e-09 9.993073e-11         -1           1 2.999855e-09        486          413          898             100.966688                  0
+   16    17         1         1        0 504.037032     504      505 -9.998757e-11 2.600018e-09         -1           1 2.700006e-09        274          496          769               8.037032                  0
+  field     n  max_abs_error
+E_QQ_lo 11376   9.996344e-17
+E_QQ_hi 11376   9.999055e-17
+      J 11376   9.915029e-17

@@ -1,0 +1,5 @@
+numpy>=1.19
+pandas>=1.1
+scipy>=1.5
+# Optional interactive HTML plots
+plotly>=4.14
