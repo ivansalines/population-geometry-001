@@ -1,0 +1,44 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v14_manifest_sha256": "7d93d7409b944d4fc36c061ffe6bd3b1fbffe5b848ed4489e1b6583b0468e5b4",
+  "hashes_verified": {
+    "v8": 12,
+    "v13": 9,
+    "v14": 8
+  },
+  "lobes": 1155,
+  "root_rows": 400,
+  "root_containing_lobes": 904,
+  "same_root_segment_lobes": 1155,
+  "complete_pair_coverage_roots": 320,
+  "complete_multi_pair_roots": 136,
+  "secant_valid": 1079,
+  "matched_lobe_families": 125,
+  "max_replay_errors": {
+    "primitive_profile_abs": 4.235164736271502e-22,
+    "primitive_profile_rel": 3.6352419413337407e-12,
+    "endpoint_rel": 4.5434063319731016e-13,
+    "v14_q50": 1.6986412276764895e-14,
+    "v14_centroid": 1.6486811915683575e-14,
+    "v14_iqr": 6.8833827526759706e-15,
+    "v14_area_rel": 3.63520324953015e-12
+  },
+  "descriptive_locus_fit": {
+    "slope": -10.065436256421949,
+    "intercept": 670.8259921854471,
+    "max_abs_residual": 0.746134463476551
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal primitive affine interpolants, no new solver data or physical density",
+    "Endpoint-secant surrogate uses observed lobe boundaries; diagnostic, not independent prediction",
+    "Distances exact for reconstructed affine profiles; 101-point HTML is presentation only",
+    "Root-containing lobes selected by containment; report all same-segment lobes and coverage separately",
+    "Overlapping windows and stencils correlated; descriptive center medians not independent samples",
+    "No extrapolation; no kappa used for selection or fit; postselection copied unchanged"
+  ]
+}

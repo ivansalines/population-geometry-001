@@ -1,0 +1,85 @@
+./README.md: OK
+./preflight/center_summary.csv: OK
+./preflight/concentration_triangle_geometry.html: OK
+./preflight/kappa_postselection.csv: OK
+./preflight/lobe_triangle_geometry.csv: OK
+./preflight/locus_fit.csv: OK
+./preflight/matched_lobe_persistence.csv: OK
+./preflight/normalized_profiles.csv.gz: OK
+./preflight/output_sha256.txt: OK
+./preflight/root_concentration_locus.csv: OK
+./preflight/run_report.json: OK
+./preflight/smoke.log: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v15.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: affine threshold intersections, triangular profile, exact absolute integral, first moment
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "v8_manifest_sha256": "848fed91fa29c4c1b0ed014dbb1f09adf567dda860736ae5fca111de42aab4ec",
+  "v13_manifest_sha256": "f01a1cd1f762aa915b96516bf2c8da505cf7392e7e27a3761a9ff4c69bc3b1f5",
+  "v14_manifest_sha256": "7d93d7409b944d4fc36c061ffe6bd3b1fbffe5b848ed4489e1b6583b0468e5b4",
+  "hashes_verified": {
+    "v8": 12,
+    "v13": 9,
+    "v14": 8
+  },
+  "lobes": 1155,
+  "root_rows": 400,
+  "root_containing_lobes": 904,
+  "same_root_segment_lobes": 1155,
+  "complete_pair_coverage_roots": 320,
+  "complete_multi_pair_roots": 136,
+  "secant_valid": 1079,
+  "matched_lobe_families": 125,
+  "max_replay_errors": {
+    "primitive_profile_abs": 4.235164736271502e-22,
+    "primitive_profile_rel": 3.6352419413337407e-12,
+    "endpoint_rel": 4.5434063319731016e-13,
+    "v14_q50": 1.6986412276764895e-14,
+    "v14_centroid": 1.6486811915683575e-14,
+    "v14_iqr": 6.8833827526759706e-15,
+    "v14_area_rel": 3.63520324953015e-12
+  },
+  "descriptive_locus_fit": {
+    "slope": -10.065436256421949,
+    "intercept": 670.8259921854471,
+    "max_abs_residual": 0.746134463476551
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Inherited nominal primitive affine interpolants, no new solver data or physical density",
+    "Endpoint-secant surrogate uses observed lobe boundaries; diagnostic, not independent prediction",
+    "Distances exact for reconstructed affine profiles; 101-point HTML is presentation only",
+    "Root-containing lobes selected by containment; report all same-segment lobes and coverage separately",
+    "Overlapping windows and stencils correlated; descriptive center medians not independent samples",
+    "No extrapolation; no kappa used for selection or fit; postselection copied unchanged"
+  ]
+}
+ center  lobes  root_containing_lobes  complete_multi_pair_windows  all_Q50_median  root_containing_Q50_median  all_triangle_median  containing_triangle_median  all_secant_median  containing_abs_offset_median  complete_multi_pair_span_median
+    4.0     16                      8                            0      631.005524                  571.083846             0.125631                    0.078585           0.010760                      0.766044                              NaN
+    4.5      8                      8                            0      574.430223                  574.430223             0.205971                    0.205971           0.004814                      3.136751                              NaN
+    5.0     64                     24                            0      622.467684                  580.491369             0.161701                    0.208148           0.015795                      0.521014                              NaN
+    5.5     57                     24                            0      624.035841                  585.428843             0.117738                    0.146315           0.017599                      4.380177                              NaN
+    6.0     98                     48                            0      600.546901                  608.456320             0.171920                    0.171920           0.076340                     24.878248                              NaN
+    6.5     31                     24                            0      365.378096                  365.395828             0.395842                    0.395901           0.998342                    219.731309                              NaN
+    7.0    113                     48                            0      442.350214                  494.929882             0.168448                    0.194091           0.011526                     90.218797                              NaN
+    7.5     40                     24                            0      579.836911                  579.836911             0.176317                    0.176323           0.009250                      4.655923                              NaN
+    8.0     88                     64                            8      582.437527                  583.301666             0.092650                    0.172747           0.005830                      2.140420                         4.268126
+    8.5     32                     32                            8      580.730291                  580.730291             0.138798                    0.138798           0.003261                      1.276220                         4.738276
+    9.0     80                     72                            8      577.339042                  577.710176             0.086507                    0.061522           0.005755                      1.152003                         2.455223
+    9.5     32                     32                            8      573.526705                  573.526705             0.049841                    0.049841           0.004552                      0.867380                         2.636156
+   10.0     80                     80                           16      569.425495                  569.425495             0.023986                    0.023986           0.006981                      0.718942                         2.629050
+   10.5     32                     32                            8      564.933213                  564.933213             0.013933                    0.013933           0.006214                      0.456852                         1.295341
+   11.0     80                     80                           16      560.284962                  560.284962             0.005401                    0.005401           0.009162                      0.367607                         1.105869
+   11.5     32                     32                            8      555.404329                  555.404329             0.003416                    0.003416           0.007411                      0.175863                         0.397944
+   12.0     80                     80                           16      550.449996                  550.449996             0.002281                    0.002281           0.008840                      0.088203                         0.226350
+   12.5     32                     32                            8      545.379320                  545.379320             0.002423                    0.002423           0.007491                      0.061814                         0.194462
+   13.0     80                     80                           16      540.240994                  540.240994             0.002734                    0.002734           0.009423                      0.147801                         0.550911
+   13.5     32                     32                            8      535.155669                  535.155669             0.003885                    0.003885           0.007291                      0.154059                         0.576174
+   14.0     32                     32                            8      529.766759                  529.766759             0.003849                    0.003849           0.007079                      0.135658                         0.557719
+   14.5      8                      8                            0      524.716196                  524.716196             0.004150                    0.004150           0.007690                      0.082284                              NaN
+   15.0      8                      8                            0      519.331496                  519.331496             0.002468                    0.002468           0.007228                      0.025845                              NaN
