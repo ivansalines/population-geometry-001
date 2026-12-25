@@ -1,0 +1,459 @@
+{
+  "edge_sample_diagnostics.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "k"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Charge Q, independent population coordinate.",
+        "units": "model charge"
+      },
+      "k": {
+        "meaning": "Accepted update counter; initial node zero.",
+        "units": "accepted updates"
+      },
+      "p": {
+        "meaning": "Normalized post-update diagnostic energy progress.",
+        "units": "dimensionless"
+      },
+      "T": {
+        "meaning": "W4-calibrated trapezoid clock on historical nodes; exact ledger clock when applicable.",
+        "units": "numerical time"
+      },
+      "E": {
+        "meaning": "Post-update diagnostic energy.",
+        "units": "model energy"
+      },
+      "Fpre": {
+        "meaning": "Pre-update relative constrained force norm.",
+        "units": "relative force norm"
+      },
+      "dt": {
+        "meaning": "Reported adaptive dt, potentially next proposal after growth.",
+        "units": "numerical time"
+      },
+      "relE": {
+        "meaning": "Original accepted step relative diagnostic energy loss.",
+        "units": "dimensionless"
+      },
+      "ratio": {
+        "meaning": "D/(Q F_pre\u00b2 dt_report) for historical samples.",
+        "units": "dimensionless"
+      },
+      "ratio_hi": {
+        "meaning": "Nominal upper ratio after possible factor 1.2 growth correction at multiples of 50; not rounding bound.",
+        "units": "dimensionless"
+      }
+    }
+  },
+  "edge_summary.csv": {
+    "key": [
+      "Winding"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "Q_first": {
+        "meaning": "First or final converged Q of selected 15-case edge, respectively.",
+        "units": "model charge"
+      },
+      "Q_peak": {
+        "meaning": "First or final converged Q of selected 15-case edge, respectively.",
+        "units": "model charge"
+      },
+      "F_min_drop": {
+        "meaning": "Ratio of initial-edge to peak-edge force minimum or 10th percentile, respectively.",
+        "units": "dimensionless"
+      },
+      "F_p10_drop": {
+        "meaning": "Ratio of initial-edge to peak-edge force minimum or 10th percentile, respectively.",
+        "units": "dimensionless"
+      },
+      "core_p_span90_first": {
+        "meaning": "Central sampled low-force energetic span at first or peak edge case, multiplier two.",
+        "units": "dimensionless"
+      },
+      "core_p_span90_peak": {
+        "meaning": "Central sampled low-force energetic span at first or peak edge case, multiplier two.",
+        "units": "dimensionless"
+      },
+      "core_p_span_first": {
+        "meaning": "Full sampled low-force energetic span at first or peak edge case, multiplier two.",
+        "units": "dimensionless"
+      },
+      "core_p_span_peak": {
+        "meaning": "Full sampled low-force energetic span at first or peak edge case, multiplier two.",
+        "units": "dimensionless"
+      },
+      "core_T_both_first": {
+        "meaning": "Estimated pair duration with both endpoints qualifying at first or peak case, multiplier two.",
+        "units": "numerical time"
+      },
+      "core_T_both_peak": {
+        "meaning": "Estimated pair duration with both endpoints qualifying at first or peak case, multiplier two.",
+        "units": "numerical time"
+      },
+      "ratio_low_force_first": {
+        "meaning": "Nominal low-force local dissipation ratio median at first or peak case.",
+        "units": "dimensionless"
+      },
+      "ratio_low_force_peak": {
+        "meaning": "Nominal low-force local dissipation ratio median at first or peak case.",
+        "units": "dimensionless"
+      },
+      "ratio_low_force_hi_peak": {
+        "meaning": "Nominal upper ratio median at peak case for multiplier two.",
+        "units": "dimensionless"
+      },
+      "trap_over_drop_peak": {
+        "meaning": "Heuristic trapezoid or minimum-endpoint integral / observed sample loss at peak case, respectively.",
+        "units": "dimensionless"
+      },
+      "min_endpoint_over_drop_peak": {
+        "meaning": "Heuristic trapezoid or minimum-endpoint integral / observed sample loss at peak case, respectively.",
+        "units": "dimensionless"
+      }
+    }
+  },
+  "exact_controls.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Charge Q, independent population coordinate.",
+        "units": "model charge"
+      },
+      "accepted": {
+        "meaning": "Complete accepted ledger update count.",
+        "units": "accepted updates"
+      },
+      "exact_total_T": {
+        "meaning": "Sum of accepted dt_used.",
+        "units": "numerical time"
+      },
+      "exact_ratio_median": {
+        "meaning": "Median / 10th percentile / 90th percentile of per-update D/(Q F_pre\u00b2 dt_used), respectively.",
+        "units": "dimensionless"
+      },
+      "exact_ratio_p10": {
+        "meaning": "Median / 10th percentile / 90th percentile of per-update D/(Q F_pre\u00b2 dt_used), respectively.",
+        "units": "dimensionless"
+      },
+      "exact_ratio_p90": {
+        "meaning": "Median / 10th percentile / 90th percentile of per-update D/(Q F_pre\u00b2 dt_used), respectively.",
+        "units": "dimensionless"
+      },
+      "exact_energy_drop": {
+        "meaning": "Total diagnostic energy drop from complete ledger.",
+        "units": "model energy"
+      },
+      "exact_F2_sum": {
+        "meaning": "Sum of Q F_pre\u00b2 dt_used over selected accepted updates; exact mode only.",
+        "units": "model energy"
+      },
+      "exact_total_dissipation_ratio": {
+        "meaning": "Total diagnostic loss / exact accepted-step Q F_pre\u00b2 dt sum.",
+        "units": "dimensionless"
+      }
+    }
+  },
+  "low_force_geometry.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "kind",
+      "multiplier"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Charge Q, independent population coordinate.",
+        "units": "model charge"
+      },
+      "mode": {
+        "meaning": "historical = printed samples, exact = complete W4 accepted ledger, exact_sampled = W4 ledger at historical sample indices.",
+        "units": "category"
+      },
+      "kind": {
+        "meaning": "Region identifier; see README for exact band definitions.",
+        "units": "category"
+      },
+      "multiplier": {
+        "meaning": "Multiplier of within-region F_p10 defining low-force subset.",
+        "units": "dimensionless"
+      },
+      "threshold": {
+        "meaning": "multiplier times F_p10.",
+        "units": "relative force norm"
+      },
+      "samples_below": {
+        "meaning": "Number of qualifying sampled nodes (<= threshold).",
+        "units": "samples"
+      },
+      "sample_fraction": {
+        "meaning": "samples_below / eligible region samples.",
+        "units": "dimensionless"
+      },
+      "p_first": {
+        "meaning": "First or last qualifying sampled energy position, respectively.",
+        "units": "dimensionless"
+      },
+      "p_last": {
+        "meaning": "First or last qualifying sampled energy position, respectively.",
+        "units": "dimensionless"
+      },
+      "p_span": {
+        "meaning": "Last minus first qualifying p; includes any intervening nonqualifying nodes.",
+        "units": "dimensionless"
+      },
+      "p_span90": {
+        "meaning": "95th minus 5th percentile of qualifying sampled p positions.",
+        "units": "dimensionless"
+      },
+      "T_span": {
+        "meaning": "Last minus first qualifying sampled clock, includes gaps.",
+        "units": "numerical time"
+      },
+      "T_both_endpoints": {
+        "meaning": "Summed pair durations for both or either observed endpoint qualifying, respectively; descriptive, not bounds on continuous occupation.",
+        "units": "numerical time"
+      },
+      "T_either_endpoint": {
+        "meaning": "Summed pair durations for both or either observed endpoint qualifying, respectively; descriptive, not bounds on continuous occupation.",
+        "units": "numerical time"
+      },
+      "step_both_endpoints": {
+        "meaning": "Summed accepted-counter differences of observed pairs with both or either endpoint qualifying, respectively.",
+        "units": "accepted updates"
+      },
+      "step_either_endpoint": {
+        "meaning": "Summed accepted-counter differences of observed pairs with both or either endpoint qualifying, respectively.",
+        "units": "accepted updates"
+      },
+      "segments": {
+        "meaning": "Count of runs of qualifying sampled nodes, not continuous components.",
+        "units": "runs"
+      }
+    }
+  },
+  "region_dissipation.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "kind"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Charge Q, independent population coordinate.",
+        "units": "model charge"
+      },
+      "mode": {
+        "meaning": "historical = printed samples, exact = complete W4 accepted ledger, exact_sampled = W4 ledger at historical sample indices.",
+        "units": "category"
+      },
+      "kind": {
+        "meaning": "Region identifier; see README for exact band definitions.",
+        "units": "category"
+      },
+      "samples": {
+        "meaning": "Count of eligible positive pre-update force sample nodes in region.",
+        "units": "samples"
+      },
+      "p_start": {
+        "meaning": "Lower or upper normalized energy progress boundary, respectively.",
+        "units": "dimensionless"
+      },
+      "p_end": {
+        "meaning": "Lower or upper normalized energy progress boundary, respectively.",
+        "units": "dimensionless"
+      },
+      "step_est": {
+        "meaning": "Interpolated difference of accepted counters at region boundaries.",
+        "units": "accepted updates"
+      },
+      "T_est": {
+        "meaning": "Interpolated numerical clock difference at region boundaries.",
+        "units": "numerical time"
+      },
+      "energy_drop_window": {
+        "meaning": "Positive diagnostic energy loss corresponding to specified progress width.",
+        "units": "model energy"
+      },
+      "rate_est": {
+        "meaning": "Energy drop window / estimated or exact-clock interpolated duration.",
+        "units": "model energy / numerical time"
+      },
+      "F_min": {
+        "meaning": "Minimum / 10th percentile / median / 90th percentile of positive pre-update relative force norm within region, respectively.",
+        "units": "relative force norm"
+      },
+      "F_p10": {
+        "meaning": "Minimum / 10th percentile / median / 90th percentile of positive pre-update relative force norm within region, respectively.",
+        "units": "relative force norm"
+      },
+      "F_median": {
+        "meaning": "Minimum / 10th percentile / median / 90th percentile of positive pre-update relative force norm within region, respectively.",
+        "units": "relative force norm"
+      },
+      "F_p90": {
+        "meaning": "Minimum / 10th percentile / median / 90th percentile of positive pre-update relative force norm within region, respectively.",
+        "units": "relative force norm"
+      },
+      "p_at_F_min": {
+        "meaning": "Post-update normalized energy progress of first sampled force minimum.",
+        "units": "dimensionless"
+      },
+      "ratio_median": {
+        "meaning": "Median / 10th percentile / 90th percentile of local D/(Q F_pre\u00b2 dt), respectively; historical uses reported dt.",
+        "units": "dimensionless"
+      },
+      "ratio_hi_median": {
+        "meaning": "Median of local nominal upper ratio after allowed growth correction (historical) or actual ratio (ledger).",
+        "units": "dimensionless"
+      },
+      "ratio_p10": {
+        "meaning": "Median / 10th percentile / 90th percentile of local D/(Q F_pre\u00b2 dt), respectively; historical uses reported dt.",
+        "units": "dimensionless"
+      },
+      "ratio_p90": {
+        "meaning": "Median / 10th percentile / 90th percentile of local D/(Q F_pre\u00b2 dt), respectively; historical uses reported dt.",
+        "units": "dimensionless"
+      },
+      "ratio_low_force_median": {
+        "meaning": "Median local nominal ratio among samples with F_pre <= 2 F_p10.",
+        "units": "dimensionless"
+      },
+      "ratio_low_force_hi_median": {
+        "meaning": "Median nominal upper growth-corrected ratio for the same low-force subset.",
+        "units": "dimensionless"
+      },
+      "ratio_positive_count": {
+        "meaning": "Number of valid positive local ratios.",
+        "units": "samples"
+      },
+      "ratio_valid_count": {
+        "meaning": "Count of finite nonnegative ratios.",
+        "units": "samples"
+      },
+      "observed_sample_drop": {
+        "meaning": "Energy at first eligible observed node minus energy at last eligible node.",
+        "units": "model energy"
+      },
+      "F2_trap_integral": {
+        "meaning": "Heuristic Q times trapezoidal or minimum-endpoint F\u00b2 quadrature over observed node pairs, respectively; neither is a bound.",
+        "units": "model energy"
+      },
+      "F2_min_endpoint_integral": {
+        "meaning": "Heuristic Q times trapezoidal or minimum-endpoint F\u00b2 quadrature over observed node pairs, respectively; neither is a bound.",
+        "units": "model energy"
+      },
+      "F2_trap_over_drop": {
+        "meaning": "Corresponding heuristic quadrature divided by observed sample drop; missing if denominator is zero.",
+        "units": "dimensionless"
+      },
+      "F2_min_endpoint_over_drop": {
+        "meaning": "Corresponding heuristic quadrature divided by observed sample drop; missing if denominator is zero.",
+        "units": "dimensionless"
+      },
+      "exact_F2_sum": {
+        "meaning": "Sum of Q F_pre\u00b2 dt_used over selected accepted updates; exact mode only.",
+        "units": "model energy"
+      },
+      "exact_drop_sum": {
+        "meaning": "Sum of E_before-E_after over same selected accepted updates; exact mode only.",
+        "units": "model energy"
+      },
+      "exact_sum_ratio": {
+        "meaning": "exact_drop_sum / exact_F2_sum, exact mode only.",
+        "units": "dimensionless"
+      }
+    }
+  },
+  "threshold_sensitivity.csv": {
+    "key": [
+      "Winding",
+      "multiplier"
+    ],
+    "generator": "scripts/inspect_population_geometry_v47.py",
+    "source": "Authenticated v46 sendback and embedded v45 archive, including W4 exact ledgers; see README for case filters and formulas.",
+    "missing": "Empty = unavailable or not applicable; no imputation. Ratios with zero denominator undefined. Exact-only fields empty for historical/sampled modes.",
+    "sign_convention": "Energy loss, residence, force norms and ratios nonnegative by definition; tiny floating-point errors possible. p increases as diagnostic energy falls.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "identifier"
+      },
+      "multiplier": {
+        "meaning": "Multiplier of within-region F_p10 defining low-force subset.",
+        "units": "dimensionless"
+      },
+      "Q_first": {
+        "meaning": "First or final converged Q of selected 15-case edge, respectively.",
+        "units": "model charge"
+      },
+      "Q_peak": {
+        "meaning": "First or final converged Q of selected 15-case edge, respectively.",
+        "units": "model charge"
+      },
+      "span90_contraction": {
+        "meaning": "First central low-force energy span divided by peak span.",
+        "units": "dimensionless"
+      },
+      "step_pair_growth": {
+        "meaning": "Peak/first sampled both-endpoint occupation measured in accepted updates or estimated numerical time, respectively.",
+        "units": "dimensionless"
+      },
+      "T_pair_growth": {
+        "meaning": "Peak/first sampled both-endpoint occupation measured in accepted updates or estimated numerical time, respectively.",
+        "units": "dimensionless"
+      },
+      "log_width_force_slope": {
+        "meaning": "Descriptive least-squares slope of log central sampled span on log threshold across the 15 selected points; not a certified critical exponent.",
+        "units": "dimensionless"
+      }
+    }
+  }
+}

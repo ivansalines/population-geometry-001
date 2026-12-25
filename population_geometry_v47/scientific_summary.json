@@ -1,0 +1,173 @@
+{
+  "report": {
+    "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+    "scope": "derived_v46_v45_no_solver",
+    "parent_v46_source_verified": 23,
+    "parent_v46_outputs_verified": 14,
+    "parent_v46_manifest_sha256": "8b1ebae77c442aaf98e5e425a3223ec77ec78a98f14a3a0efaa834e534b64743",
+    "parent_v45_source_verified": 159,
+    "parent_v45_outputs_verified": 16,
+    "parent_v45_manifest_sha256": "3abc403ddfa4b05e03a1367cf28598d0a4eebeaf88d6450800a7224e52335723",
+    "sample_rows": 676767,
+    "historical_cases": 719,
+    "region_rows": 837,
+    "core_rows": 3348,
+    "edge_sample_rows": 80983,
+    "threshold_sensitivity_rows": 8,
+    "exact_controls": 2,
+    "edge_parent_force_min_matches": 30,
+    "limitations": [
+      "Energy diagnostic uses centered gradients; conservative Laplacian is not necessarily its discrete gradient. Local dissipation ratio need not equal one.",
+      "Historical force is pre-update, energy post-update; relE reconstructs the local drop for positive monotone energy. Printed values and possible dt growth limit accuracy. Ratio endpoints use nominal printed values, not rigorous rounding bounds.",
+      "Sparse F\u00b2 quadrature is a diagnostic only, not a bound; spikes and unobserved between-sample variation can dominate. Exact W4 controls do not establish W1/W2 time accuracy.",
+      "Low-force core is defined by sample p10 multiples within a selected band; sample spans and pair occupations are not continuous residence or connected state-space widths. Energy progress is not state-space distance.",
+      "Final 15 points and fixed centers inherited retrospectively from v46. No physical time, metastability, bifurcation, gate or causal inference. Stiffness cases excluded from normalized equilibrium analysis."
+    ]
+  },
+  "edge_summary": [
+    {
+      "Winding": 1,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "F_min_drop": 60.336906585,
+      "F_p10_drop": 59.4325535092,
+      "core_p_span90_first": 0.0034488657,
+      "core_p_span90_peak": 6.0856e-06,
+      "core_p_span_first": 0.0043302314,
+      "core_p_span_peak": 7.8557e-06,
+      "core_T_both_first": 211.5474079323,
+      "core_T_both_peak": 1671.3060920866,
+      "ratio_low_force_first": 0.830361614,
+      "ratio_low_force_peak": 0.6491068659,
+      "ratio_low_force_hi_peak": 0.7789282391,
+      "trap_over_drop_peak": 12.2338123059,
+      "min_endpoint_over_drop_peak": 0.9823728658
+    },
+    {
+      "Winding": 2,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "F_min_drop": 15.9626802375,
+      "F_p10_drop": 15.8912486571,
+      "core_p_span90_first": 0.0002133516,
+      "core_p_span90_peak": 2.3513e-06,
+      "core_p_span_first": 0.0002709951,
+      "core_p_span_peak": 3.0831e-06,
+      "core_T_both_first": 536.2874324594,
+      "core_T_both_peak": 2153.6255202851,
+      "ratio_low_force_first": 0.8151584051,
+      "ratio_low_force_peak": 0.5504903167,
+      "ratio_low_force_hi_peak": 0.6605883801,
+      "trap_over_drop_peak": 9.6335781002,
+      "min_endpoint_over_drop_peak": 0.9936653529
+    }
+  ],
+  "exact_controls": [
+    {
+      "Winding": 4,
+      "Numberline_Q": 216,
+      "accepted": 176032,
+      "exact_total_T": 172.3957441826,
+      "exact_ratio_median": 1.1046464931,
+      "exact_ratio_p10": 0.9984720674,
+      "exact_ratio_p90": 61.3117140951,
+      "exact_energy_drop": 47.0468600488,
+      "exact_F2_sum": 227.4686005283,
+      "exact_total_dissipation_ratio": 0.2068279311
+    },
+    {
+      "Winding": 4,
+      "Numberline_Q": 1269,
+      "accepted": 115260,
+      "exact_total_T": 113.7994030372,
+      "exact_ratio_median": 1.0000086556,
+      "exact_ratio_p10": 0.9963163154,
+      "exact_ratio_p90": 22.4803659012,
+      "exact_energy_drop": 286.3417255516,
+      "exact_F2_sum": 1622.3802220081,
+      "exact_total_dissipation_ratio": 0.1764948325
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "Winding": 1,
+      "multiplier": 1.5,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "span90_contraction": 579.2573832525,
+      "step_pair_growth": 8.1253731343,
+      "T_pair_growth": 7.8957008114,
+      "log_width_force_slope": 1.5460396388
+    },
+    {
+      "Winding": 1,
+      "multiplier": 2.0,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "span90_contraction": 566.7243934541,
+      "step_pair_growth": 8.1147540984,
+      "T_pair_growth": 7.9003855846,
+      "log_width_force_slope": 1.5430358091
+    },
+    {
+      "Winding": 1,
+      "multiplier": 4.0,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "span90_contraction": 422.3099842707,
+      "step_pair_growth": 9.0233009709,
+      "T_pair_growth": 8.7825016041,
+      "log_width_force_slope": 1.4699079522
+    },
+    {
+      "Winding": 1,
+      "multiplier": 8.0,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "span90_contraction": 249.6901299287,
+      "step_pair_growth": 10.0222222222,
+      "T_pair_growth": 9.7682608625,
+      "log_width_force_slope": 1.3549429846
+    },
+    {
+      "Winding": 2,
+      "multiplier": 1.5,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "span90_contraction": 94.8616410909,
+      "step_pair_growth": 4.0682080925,
+      "T_pair_growth": 4.002261771,
+      "log_width_force_slope": 1.6187277811
+    },
+    {
+      "Winding": 2,
+      "multiplier": 2.0,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "span90_contraction": 90.7376093185,
+      "step_pair_growth": 4.0784671533,
+      "T_pair_growth": 4.0158045666,
+      "log_width_force_slope": 1.6061413229
+    },
+    {
+      "Winding": 2,
+      "multiplier": 4.0,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "span90_contraction": 81.9958251597,
+      "step_pair_growth": 4.0704607046,
+      "T_pair_growth": 3.9986363181,
+      "log_width_force_slope": 1.5771723817
+    },
+    {
+      "Winding": 2,
+      "multiplier": 8.0,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "span90_contraction": 76.4787829734,
+      "step_pair_growth": 4.0768782761,
+      "T_pair_growth": 4.0102439396,
+      "log_width_force_slope": 1.5546848718
+    }
+  ]
+}

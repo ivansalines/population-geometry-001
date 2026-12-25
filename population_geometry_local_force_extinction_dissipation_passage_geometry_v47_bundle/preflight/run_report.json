@@ -1,0 +1,25 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "derived_v46_v45_no_solver",
+  "parent_v46_source_verified": 23,
+  "parent_v46_outputs_verified": 14,
+  "parent_v46_manifest_sha256": "8b1ebae77c442aaf98e5e425a3223ec77ec78a98f14a3a0efaa834e534b64743",
+  "parent_v45_source_verified": 159,
+  "parent_v45_outputs_verified": 16,
+  "parent_v45_manifest_sha256": "3abc403ddfa4b05e03a1367cf28598d0a4eebeaf88d6450800a7224e52335723",
+  "sample_rows": 676767,
+  "historical_cases": 719,
+  "region_rows": 837,
+  "core_rows": 3348,
+  "edge_sample_rows": 80983,
+  "threshold_sensitivity_rows": 8,
+  "exact_controls": 2,
+  "edge_parent_force_min_matches": 30,
+  "limitations": [
+    "Energy diagnostic uses centered gradients; conservative Laplacian is not necessarily its discrete gradient. Local dissipation ratio need not equal one.",
+    "Historical force is pre-update, energy post-update; relE reconstructs the local drop for positive monotone energy. Printed values and possible dt growth limit accuracy. Ratio endpoints use nominal printed values, not rigorous rounding bounds.",
+    "Sparse F\u00b2 quadrature is a diagnostic only, not a bound; spikes and unobserved between-sample variation can dominate. Exact W4 controls do not establish W1/W2 time accuracy.",
+    "Low-force core is defined by sample p10 multiples within a selected band; sample spans and pair occupations are not continuous residence or connected state-space widths. Energy progress is not state-space distance.",
+    "Final 15 points and fixed centers inherited retrospectively from v46. No physical time, metastability, bifurcation, gate or causal inference. Stiffness cases excluded from normalized equilibrium analysis."
+  ]
+}
