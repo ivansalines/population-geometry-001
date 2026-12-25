@@ -1,0 +1,79 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_sha256.txt: OK
+./inputs/parent_v45_sendback.zip: OK
+./preflight.log: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/bottleneck_profiles.csv: OK
+./preflight/bottleneck_scaling.png: OK
+./preflight/csv_dictionary.json: OK
+./preflight/edge_summary.csv: OK
+./preflight/force_clock_controls.csv: OK
+./preflight/force_zero_holdout.csv: OK
+./preflight/heldout_predictions.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/primary_holdout.csv: OK
+./preflight/run_report.json: OK
+./preflight/scaling_fits.csv: OK
+./preflight/scientific_summary.json: OK
+./preflight/stiffness_controls.csv: OK
+./preflight/training_selected_holdout.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v46.py: OK
+./scripts/run_on_server.sh: OK
+V46 SELF TEST PASS: synthetic known exponent, fixed exponent, prediction, positive interval division
+Authenticated parent: 159 source; 16 output files; 676767 sample rows
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "derived_v45_outputs_no_solver",
+  "parent_source_verified": 159,
+  "parent_outputs_verified": 16,
+  "parent_source_manifest_sha256": "4b75c2c7bbf070d0a1d572d95f0adc10f40a83302571e4c74132e1239917ebb0",
+  "parent_output_manifest_sha256": "3abc403ddfa4b05e03a1367cf28598d0a4eebeaf88d6450800a7224e52335723",
+  "parent_zip_sha256": "99ad2d02fe6a2908f5dcf45a064ae633b31d7b941656e01e353968cac612f3eb",
+  "profile_rows": 180,
+  "fit_rows": 7128,
+  "force_control_rows": 30,
+  "stiffness_controls": 144,
+  "edge_summaries": [
+    {
+      "Winding": 1,
+      "Q_first": 186,
+      "Q_peak": 200,
+      "next_status": "Stiffness",
+      "step_growth": 12.395114072605386,
+      "step_growth_lower": 12.380281690140846,
+      "time_growth": 12.144445884090295,
+      "time_growth_lower": 1.9585332538763527,
+      "dt_effective_span_ratio": 1.020640562023787,
+      "F_min_drop": 60.33690658499235,
+      "F_linear_zero_Q": 200.16588294142778,
+      "F_residence_log_exponent": 0.6187855690132833,
+      "window_start": 0.93,
+      "window_end": 0.94
+    },
+    {
+      "Winding": 2,
+      "Q_first": 775,
+      "Q_peak": 789,
+      "next_status": "Stiffness",
+      "step_growth": 4.5059955438614505,
+      "step_growth_lower": 4.50244140625,
+      "time_growth": 4.434131126224605,
+      "time_growth_lower": 0.7150912066904849,
+      "dt_effective_span_ratio": 1.016207102494516,
+      "F_min_drop": 15.962680237489396,
+      "F_linear_zero_Q": 789.895877262593,
+      "F_residence_log_exponent": 0.5447606063418556,
+      "window_start": 0.815,
+      "window_end": 0.825
+    }
+  ],
+  "limitations": [
+    "Critical Q values are hypothetical, not observed; next stiffness status does not establish a bifurcation.",
+    "Final 15 points and energy anchors selected retrospectively from v45; holdouts test regression, not independent discovery.",
+    "Time reconstruction calibrated only on W4; conditional bounds and point estimates are distinct.",
+    "Sampled pre-update F is paired with post-update E; its minimum is not a continuous minimum or spectral eigenvalue.",
+    "No physical time, metastability, bifurcation or gate causality established."
+  ]
+}

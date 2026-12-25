@@ -1,0 +1,216 @@
+{
+  "conventions": "All times are numerical relaxation units, never physical or wall-clock; step counts accepted updates. Blank means not applicable or undefined, never zero. p normalized to each converged endpoint. All bounds conditional, not statistical. Ratios dimensionless. No solver run.",
+  "files": {
+    "primary_holdout.csv": {
+      "keys": [
+        "Winding",
+        "model"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "width": "Energy progress window width, dimensionless fraction.",
+        "choice": "dominant_step or fixed_anchor window selection.",
+        "metric": "Response variable used in log fit (step_est or T_est).",
+        "n_points": "Number of consecutive final Q included, including holdout.",
+        "holdout": "Number of largest Q omitted from fitting. 0=in-sample.",
+        "model": "exp_Q, power_half, power_one, power_free, or log_growth.",
+        "Qc": "Hypothetical critical Q; not an observed critical point. Blank for exp_Q.",
+        "offset_Q": "Qc minus last converged Q, hypothetical.",
+        "exponent": "Positive inverse-power exponent (negative slope of log residence versus log distance); blank for non-power.",
+        "train_log_rmse": "Root mean square natural-log prediction error on training points, dimensionless.",
+        "holdout_log_rmse": "Root mean square natural-log prediction error on withheld points; blank for in-sample.",
+        "endpoint_pred_ratio": "Prediction at largest withheld Q divided by observed value; blank for in-sample or invalid."
+      }
+    },
+    "heldout_predictions.csv": {
+      "keys": [
+        "Winding",
+        "model",
+        "offset_Q",
+        "Q_test"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "width": "Energy progress window width, dimensionless fraction.",
+        "choice": "dominant_step or fixed_anchor window selection.",
+        "metric": "Response variable used in log fit (step_est or T_est).",
+        "n_points": "Number of consecutive final Q included, including holdout.",
+        "holdout": "Number of largest Q omitted from fitting. 0=in-sample.",
+        "model": "exp_Q, power_half, power_one, power_free, or log_growth.",
+        "Qc": "Hypothetical critical Q; not an observed critical point. Blank for exp_Q.",
+        "offset_Q": "Qc minus last converged Q, hypothetical.",
+        "exponent": "Positive inverse-power exponent (negative slope of log residence versus log distance); blank for non-power.",
+        "train_log_rmse": "Root mean square natural-log prediction error on training points, dimensionless.",
+        "holdout_log_rmse": "Root mean square natural-log prediction error on withheld points; blank for in-sample.",
+        "endpoint_pred_ratio": "Prediction at largest withheld Q divided by observed value; blank for in-sample or invalid.",
+        "Q_test": "Withheld Q being predicted.",
+        "observed": "Observed (interpolated step residence) in test window, steps.",
+        "predicted": "Regression predicted step residence, steps."
+      }
+    },
+    "stiffness_controls.csv": {
+      "keys": [
+        "Winding",
+        "Numberline_Q"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "Numberline_Q": "Q target, model units; population integer grid.",
+        "status": "Original logged status, not physical stability certificate.",
+        "last_step": "Last printed accepted-update index for nonconverged run; not necessarily termination count.",
+        "samples": "Number of samples preserved in historical log inventory.",
+        "archive_match": "Parent v45 archive agreement classification.",
+        "sha256": "SHA256 of original source log.",
+        "source_max_steps_exceeded": "True when observed count exceeds received solver source default max_steps."
+      }
+    },
+    "force_clock_controls.csv": {
+      "keys": [
+        "Winding",
+        "Numberline_Q"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "Numberline_Q": "Q target, model units; population integer grid.",
+        "p_start": "Lower energy progress boundary, fraction.",
+        "p_end": "Upper energy progress boundary, fraction.",
+        "sample_count": "Number of printed samples in fixed energy band with nonmissing F.",
+        "F_min": "Minimum sampled pre-update relative projected force norm, solver units.",
+        "F_p10": "10th percentile sampled pre-update relative projected force norm, solver units.",
+        "F_median": "Median sampled pre-update relative projected force norm, solver units.",
+        "F_max": "Maximum sampled pre-update relative projected force norm, solver units.",
+        "dt_report_median": "Median printed proposed dt inside band, numerical time units.",
+        "dt_report_p10": "10th percentile printed proposed dt inside band, numerical time units.",
+        "dt_report_p90": "90th percentile printed proposed dt inside band, numerical time units.",
+        "step_est": "Interpolated accepted update residence, steps.",
+        "T_est": "Reconstructed numerical flow duration, model relaxation units.",
+        "dt_effective_est": "T_est/step_est, estimated duration per accepted update.",
+        "energy_drop": "Diagnostic energy drop across fixed fractional window, energy units.",
+        "energy_rate_est": "energy_drop/T_est, energy per numerical relaxation time."
+      }
+    },
+    "edge_summary.csv": {
+      "keys": [
+        "Winding"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "Q_first": "First Q in selected final 15-point interval.",
+        "Q_peak": "Last converged Q (selected step pennant maximum).",
+        "next_status": "Archived solver status at Q_peak+1.",
+        "step_growth": "Peak/first estimated step residence ratio.",
+        "step_growth_lower": "Peak lower step bound / first upper step bound.",
+        "time_growth": "Peak/first estimated numerical duration ratio.",
+        "time_growth_lower": "Peak lower conditional duration bound / first upper duration bound.",
+        "dt_effective_span_ratio": "Maximum/minimum effective dt estimate over selected interval.",
+        "F_min_drop": "First/peak sampled minimum relative force ratio.",
+        "F_linear_zero_Q": "Extrapolated Q intercept of linear fit to sampled minimum force in all 15 points; diagnostic.",
+        "F_residence_log_exponent": "Negative slope of log step residence vs log sampled F_min across 15 points.",
+        "window_start": "Fixed one-percent energy window start, fraction.",
+        "window_end": "Fixed one-percent energy window end, fraction."
+      }
+    },
+    "bottleneck_profiles.csv": {
+      "keys": [
+        "Winding",
+        "Numberline_Q",
+        "width",
+        "choice"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "Numberline_Q": "Q target, model units; population integer grid.",
+        "width": "Energy progress window width, dimensionless fraction.",
+        "p_start": "Lower energy progress boundary, fraction.",
+        "p_end": "Upper energy progress boundary, fraction.",
+        "p_center": "Window midpoint, fraction.",
+        "step_est": "Interpolated accepted update residence, steps.",
+        "step_lo": "Conditional lower bound on accepted update residence, steps.",
+        "step_hi": "Conditional upper bound on accepted update residence, steps.",
+        "T_est": "Reconstructed numerical flow duration, model relaxation units.",
+        "T_lo": "Conditional lower duration bound, model relaxation units.",
+        "T_hi": "Conditional upper duration bound, model relaxation units.",
+        "choice": "dominant_step or fixed_anchor window selection.",
+        "delta_Q_last": "Q_peak minus Q, nonnegative grid units.",
+        "dt_effective_est": "T_est/step_est, estimated duration per accepted update."
+      }
+    },
+    "scaling_fits.csv": {
+      "keys": [
+        "Winding",
+        "width",
+        "choice",
+        "metric",
+        "n_points",
+        "holdout",
+        "model",
+        "offset_Q"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "width": "Energy progress window width, dimensionless fraction.",
+        "choice": "dominant_step or fixed_anchor window selection.",
+        "metric": "Response variable used in log fit (step_est or T_est).",
+        "n_points": "Number of consecutive final Q included, including holdout.",
+        "holdout": "Number of largest Q omitted from fitting. 0=in-sample.",
+        "model": "exp_Q, power_half, power_one, power_free, or log_growth.",
+        "Qc": "Hypothetical critical Q; not an observed critical point. Blank for exp_Q.",
+        "offset_Q": "Qc minus last converged Q, hypothetical.",
+        "exponent": "Positive inverse-power exponent (negative slope of log residence versus log distance); blank for non-power.",
+        "train_log_rmse": "Root mean square natural-log prediction error on training points, dimensionless.",
+        "holdout_log_rmse": "Root mean square natural-log prediction error on withheld points; blank for in-sample.",
+        "endpoint_pred_ratio": "Prediction at largest withheld Q divided by observed value; blank for in-sample or invalid."
+      }
+    },
+    "training_selected_holdout.csv": {
+      "keys": [
+        "Winding",
+        "model"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "width": "Energy progress window width, dimensionless fraction.",
+        "choice": "dominant_step or fixed_anchor window selection.",
+        "metric": "Response variable used in log fit (step_est or T_est).",
+        "n_points": "Number of consecutive final Q included, including holdout.",
+        "holdout": "Number of largest Q omitted from fitting. 0=in-sample.",
+        "model": "exp_Q, power_half, power_one, power_free, or log_growth.",
+        "Qc": "Hypothetical critical Q; not an observed critical point. Blank for exp_Q.",
+        "offset_Q": "Qc minus last converged Q, hypothetical.",
+        "exponent": "Positive inverse-power exponent (negative slope of log residence versus log distance); blank for non-power.",
+        "train_log_rmse": "Root mean square natural-log prediction error on training points, dimensionless.",
+        "holdout_log_rmse": "Root mean square natural-log prediction error on withheld points; blank for in-sample.",
+        "endpoint_pred_ratio": "Prediction at largest withheld Q divided by observed value; blank for in-sample or invalid."
+      }
+    },
+    "force_zero_holdout.csv": {
+      "keys": [
+        "Winding",
+        "holdout",
+        "force_metric",
+        "model"
+      ],
+      "generator": "scripts/inspect_population_geometry_v46.py",
+      "columns": {
+        "Winding": "Integer winding n, dimensionless.",
+        "holdout": "Number of largest Q omitted from fitting. 0=in-sample.",
+        "force_metric": "Sampled force statistic fitted linearly on training Q only.",
+        "force_zero_Q": "Extrapolated Q where fitted force statistic reaches zero; not observed.",
+        "model": "exp_Q, power_half, power_one, power_free, or log_growth.",
+        "valid": "True if training force slope negative and extrapolated zero lies beyond all evaluation Q.",
+        "exponent": "Positive inverse-power exponent (negative slope of log residence versus log distance); blank for non-power.",
+        "train_log_rmse": "Root mean square natural-log prediction error on training points, dimensionless.",
+        "holdout_log_rmse": "Root mean square natural-log prediction error on withheld points; blank for in-sample.",
+        "endpoint_pred_ratio": "Prediction at largest withheld Q divided by observed value; blank for in-sample or invalid."
+      }
+    }
+  }
+}
