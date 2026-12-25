@@ -1,0 +1,154 @@
+{
+  "schema_version": "v41.1",
+  "scope": "Frozen v40 spatial observation, not physical time",
+  "missing": "Empty cells denote undefined, invalid or unmeasured, not zero. Angles are acute line angles in degrees.",
+  "common_keys": {
+    "mode": "v40 native or matched_l2",
+    "alpha": "inverse energy graph scale",
+    "h": "normal stencil radius",
+    "r": "Hessian stencil radius",
+    "witness": "parent exact perturbation direction",
+    "sign": "polarity",
+    "t": "area homotopy weight, not time",
+    "W": "winding anchor index",
+    "Q": "charge anchor index",
+    "role": "recent or control in v39",
+    "amplitude": "nonnegative parent perturbation coordinate coefficient",
+    "halo": "grid steps beyond each side of four-corner square"
+  },
+  "tables": {
+    "scale_samples.csv": {
+      "keys": [
+        "mode",
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "sign",
+        "t",
+        "W",
+        "Q",
+        "amplitude",
+        "halo"
+      ],
+      "columns": {
+        "valid": "derivative support exists",
+        "parent_status": "v40 ambient .5 status: 0 ridge; 1 nonnegative concavity; 2 weak concavity; 3 small eigengap; 4 incoherent eigenline; 5 ambiguous zero; 6 no crossing; 7 multiple crossings; 8 degenerate tangent",
+        "parent_bracket": "original gauge-aligned sign bracket; unreliable if incoherent",
+        "ambient_coherence": "original signed alignment score",
+        "concavity_margin": "minimum negative eigenvalue strength margin",
+        "eigengap_margin": "minimum spectral separation margin",
+        "expected_nodes": "(2+2 halo)^2",
+        "reachable_nodes": "four-connected valid derivative sites within box",
+        "qualified_nodes": "reachable sites passing parent relative eigengap rule",
+        "coverage": "qualified / expected nodes",
+        "all_corners_qualified": "four corner gaps pass",
+        "order": "eigenvalue difference of unit-trace mean tangent projector, [0,1]",
+        "anchor_angle_deg": "mean line vs original anchor eigenline",
+        "scale0_angle_deg": "mean line vs four-corner mean",
+        "corner_max_angle_deg": "maximum acute angle between mean line transported back and corner eigenline",
+        "corner_mean_alignment_sq": "mean squared cosine of corner angles",
+        "max_gap_normalized_eigen_residual": "max |sin(theta) cos(theta)|; eigen residual / local eigengap",
+        "mean_projection_crossings": "sign-changing edges of gradient projected onto transported mean direction",
+        "mean_projection_strict": "all four projections exceed roundoff zero tolerance",
+        "mean_direction_concavity_margin": "minimum negative directional curvature minus inherited strength floor",
+        "mean_direction_proxy": "order >= .5, qualified corners, strict two crossings, negative directional curvature; NOT an eigenridge",
+        "baseline_angle_deg": "mean line vs zero-amplitude mean after normal transport",
+        "previous_angle_deg": "mean line vs preceding sampled amplitude mean after normal transport"
+      }
+    },
+    "group_summary.csv": {
+      "keys": [
+        "mode",
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "sign",
+        "role",
+        "halo",
+        "cohort"
+      ],
+      "columns": {
+        "cohort": "all; incoherent_bracket (status 4 and bracket true); native_ridge (status 0 in either normalization)",
+        "samples": "repeated cell-amplitude observations",
+        "defined_order": "nonmissing order incl. isotropic means",
+        "full_coverage": "defined order and coverage 1",
+        "ordered": "order >= .5",
+        "ordered_full": "full coverage and order >= .5",
+        "mean_direction_proxy": "count passing averaged direction proxy",
+        "median_order": "median order",
+        "median_coverage": "median qualified coverage",
+        "median_anchor_angle_deg": "median anchor deviation",
+        "median_scale0_angle_deg": "median deviation from halo 0",
+        "median_corner_max_angle_deg": "median maximum corner deviation",
+        "median_previous_angle_deg": "median adjacent amplitude direction change"
+      }
+    },
+    "inherited_v40_root_replay.csv": {
+      "provenance": "byte-identical authenticated v40 table; not newly executed",
+      "columns": {
+        "mode": "normalization",
+        "witness": "direction",
+        "amplitude": "coefficient",
+        "sign": "polarity",
+        "W_lo": "root case lower winding",
+        "W_hi": "root case upper winding",
+        "q_stride": "root stencil stride",
+        "method": "root method",
+        "all_nine_roots_exact": "parent exact equality flag",
+        "beta_change_exact": "parent exact beta shift"
+      }
+    },
+    "inherited_v40_boundary_replay.csv": {
+      "provenance": "byte-identical authenticated v40 table",
+      "columns": {
+        "mode": "normalization",
+        "alpha": "scale",
+        "h": "normal radius",
+        "r": "Hessian radius",
+        "witness": "direction",
+        "sign": "polarity",
+        "amplitude": "coefficient",
+        "boundary_normal_max": "parent maximum absolute boundary normal component difference"
+      }
+    },
+    "inherited_v40_witness_norms.csv": {
+      "provenance": "byte-identical authenticated v40 table",
+      "columns": {
+        "mode": "normalization",
+        "witness": "direction",
+        "factor_exact": "exact rational factor",
+        "coordinate_l2": "Euclidean coordinate norm",
+        "coordinate_linf": "maximum absolute coordinate"
+      }
+    },
+    "scale_contrast.csv": {
+      "keys": [
+        "mode",
+        "role",
+        "halo",
+        "cohort",
+        "support"
+      ],
+      "columns": {
+        "support": "any defined order pair, or full_both (coverage 1 at both scales)",
+        "eligible_pairs": "matched observations with defined order at scale 0 and halo",
+        "median_order_delta": "median paired R_halo minus R_0",
+        "order_increases": "paired difference > 1e-12",
+        "median_corner_max_angle_delta_deg": "paired change in worst corner line deviation",
+        "median_previous_angle_delta_deg": "paired change in adjacent-amplitude mean-line angle",
+        "proxy_gains": "proxy false at scale 0 and true at halo",
+        "proxy_losses": "proxy true at scale 0 and false at halo",
+        "gate_0.25_gain": "number crossing descriptive order threshold 0.25 from below to at/above",
+        "gate_0.25_loss": "number crossing descriptive order threshold 0.25 from at/above to below",
+        "gate_0.5_gain": "number crossing descriptive order threshold 0.5 from below to at/above",
+        "gate_0.5_loss": "number crossing descriptive order threshold 0.5 from at/above to below",
+        "gate_0.75_gain": "number crossing descriptive order threshold 0.75 from below to at/above",
+        "gate_0.75_loss": "number crossing descriptive order threshold 0.75 from at/above to below",
+        "gate_0.9_gain": "number crossing descriptive order threshold 0.9 from below to at/above",
+        "gate_0.9_loss": "number crossing descriptive order threshold 0.9 from at/above to below"
+      }
+    }
+  }
+}
