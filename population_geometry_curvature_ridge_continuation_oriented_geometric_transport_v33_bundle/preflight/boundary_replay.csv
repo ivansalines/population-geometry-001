@@ -1,0 +1,13 @@
+witness,amplitude,sign,scale,stencil,boundary_normal_max,absolute_activity,signed_sum
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,0.5,1,0.0,8.563416271665767e-07,2.6432340745428246e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,0.5,2,8.056666445099836e-11,3.6021957499729196e-07,-3.569041085891775e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,1,0.0,8.173943857552369e-07,-7.734427247968467e-17
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,2,7.255768208480617e-11,3.4366134395421803e-07,-5.381556067744417e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,2.0,1,0.0,4.022364582015151e-07,1.7049926195281812e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,2.0,2,5.4148185935076754e-11,1.690556480110913e-07,-7.105966917588403e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,1,0.5,1,0.0,8.563418233588128e-07,-3.540733244794536e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,1,0.5,2,8.056666445099836e-11,3.602195554995676e-07,7.344825973549379e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,1,0.0,8.173945020281915e-07,-9.06257490926321e-17
+root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,2,7.255762657365494e-11,3.436613364487912e-07,1.1916347493175564e-15
+root_boundary_locked__interior_redistribution_strong,1e-06,1,2.0,1,0.0,4.0223648333584563e-07,2.389615469475942e-16
+root_boundary_locked__interior_redistribution_strong,1e-06,1,2.0,2,5.414821369065237e-11,1.690556488067784e-07,8.099057991102498e-16
