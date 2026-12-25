@@ -1,0 +1,376 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/boundary_replay.csv: OK
+./preflight/competition_summary.csv: OK
+./preflight/csv_dictionary.json: OK
+./preflight/exact_witnesses.csv: OK
+./preflight/extractor_checks.csv: OK
+./preflight/local_competition.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/ridge_attribution.csv: OK
+./preflight/root_replay.csv: OK
+./preflight/run_report.json: OK
+./preflight/scientific_summary.json: OK
+./preflight/smoke.log: OK
+./preflight/square_transitions.csv: OK
+./requirements.txt: OK
+./scripts/auth_v36.py: OK
+./scripts/energy_reference_v27.py: OK
+./scripts/inspect_population_geometry_v28.py: OK
+./scripts/inspect_population_geometry_v29.py: OK
+./scripts/inspect_population_geometry_v30.py: OK
+./scripts/inspect_population_geometry_v31.py: OK
+./scripts/inspect_population_geometry_v32.py: OK
+./scripts/inspect_population_geometry_v33.py: OK
+./scripts/inspect_population_geometry_v34.py: OK
+./scripts/inspect_population_geometry_v35.py: OK
+./scripts/inspect_population_geometry_v36.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: tensor covariance, tilted quadratic ridge, missing-slice separation, monotone field
+V35 SELF TEST PASS: planar intrinsic area, diagonal agreement, area-weight endpoints
+V36 SELF TEST PASS: metric contraction and log/raw Hessian distinction
+AUTHENTICATED {28: 11, 29: 11, 30: 15, 31: 16, 32: 18, 33: 14, 34: 12, 35: 15} points 15117
+AUDIT 0.5 1 1 nominal 0 0 metric cosine 0.7326254086391581
+AUDIT 0.5 1 2 nominal 0 0 metric cosine 0.7955778466813861
+AUDIT 0.5 2 1 nominal 0 0 metric cosine 0.7906235206722142
+AUDIT 0.5 2 2 nominal 0 0 metric cosine 0.8501188049651195
+AUDIT 0.625 1 1 nominal 0 0 metric cosine 0.6866735964156538
+AUDIT 0.625 1 2 nominal 0 0 metric cosine 0.7556166526906949
+AUDIT 0.625 2 1 nominal 0 0 metric cosine 0.7497900943278915
+AUDIT 0.625 2 2 nominal 0 0 metric cosine 0.8175329470348057
+AUDIT 0.75 1 1 nominal 0 0 metric cosine 0.6310552717504522
+AUDIT 0.75 1 2 nominal 0 0 metric cosine 0.7048019489686411
+AUDIT 0.75 2 1 nominal 0 0 metric cosine 0.6978873428929125
+AUDIT 0.75 2 2 nominal 0 0 metric cosine 0.7740485300666476
+AUDIT 0.875 1 1 nominal 0 0 metric cosine 0.5665830313796669
+AUDIT 0.875 1 2 nominal 0 0 metric cosine 0.642699087875344
+AUDIT 0.875 2 1 nominal 0 0 metric cosine 0.6345183254924281
+AUDIT 0.875 2 2 nominal 0 0 metric cosine 0.7177664846196795
+AUDIT 1.0 1 1 nominal 0 0 metric cosine 0.4946946612023016
+AUDIT 1.0 1 2 nominal 0 0 metric cosine 0.5695932715084716
+AUDIT 1.0 2 1 nominal 0 0 metric cosine 0.5600534511195797
+AUDIT 1.0 2 2 nominal 0 0 metric cosine 0.64705425816721
+AUDIT 1.125 1 1 nominal 0 0 metric cosine 0.4174489925029953
+AUDIT 1.125 1 2 nominal 0 0 metric cosine 0.4867758703672772
+AUDIT 1.125 2 1 nominal 0 0 metric cosine 0.47591594531377557
+AUDIT 1.125 2 2 nominal 0 0 metric cosine 0.5611648352502668
+AUDIT 1.25 1 1 nominal 0 0 metric cosine 0.33732909039519476
+AUDIT 1.25 1 2 nominal 0 0 metric cosine 0.3966143041284456
+AUDIT 1.25 2 1 nominal 0 0 metric cosine 0.38462839245845803
+AUDIT 1.25 2 2 nominal 0 0 metric cosine 0.4609525161126654
+AUDIT 1.275 1 1 nominal 0 0 metric cosine 0.32118959016529036
+AUDIT 1.275 1 2 nominal 0 0 metric cosine 0.37797299569867143
+AUDIT 1.275 2 1 nominal 0 0 metric cosine 0.365798086928124
+AUDIT 1.275 2 2 nominal 0 0 metric cosine 0.4394122603327881
+AUDIT 1.3 1 1 nominal 0 0 metric cosine 0.3050592082643256
+AUDIT 1.3 1 2 nominal 0 0 metric cosine 0.35919335180580697
+AUDIT 1.3 2 1 nominal 0 0 metric cosine 0.34684378531838794
+AUDIT 1.3 2 2 nominal 0 0 metric cosine 0.41744412283475096
+AUDIT 1.325 1 1 nominal 0 0 metric cosine 0.2889574854974022
+AUDIT 1.325 1 2 nominal 0 0 metric cosine 0.34030410294844116
+AUDIT 1.325 2 1 nominal 0 0 metric cosine 0.32779499327954575
+AUDIT 1.325 2 2 nominal 0 0 metric cosine 0.395085190209597
+AUDIT 1.35 1 1 nominal 0 0 metric cosine 0.27290335396551607
+AUDIT 1.35 1 2 nominal 0 0 metric cosine 0.32133412505821085
+AUDIT 1.35 2 1 nominal 0 0 metric cosine 0.30868124585246864
+AUDIT 1.35 2 2 nominal 0 0 metric cosine 0.3723753743192977
+AUDIT 1.375 1 1 nominal 0 0 metric cosine 0.2569150546050304
+AUDIT 1.375 1 2 nominal 0 0 metric cosine 0.3023122362167963
+AUDIT 1.375 2 1 nominal 0 0 metric cosine 0.2895318982512981
+AUDIT 1.375 2 2 nominal 0 0 metric cosine 0.34935708491278344
+AUDIT 1.4 1 1 nominal 0 0 metric cosine 0.2410100643487473
+AUDIT 1.4 1 2 nominal 0 0 metric cosine 0.2832669978594454
+AUDIT 1.4 2 1 nominal 0 0 metric cosine 0.27037592329236754
+AUDIT 1.4 2 2 nominal 0 0 metric cosine 0.32607485421246807
+AUDIT 1.425 1 1 nominal 0 0 metric cosine 0.22520503333022848
+AUDIT 1.425 1 2 nominal 0 0 metric cosine 0.2642265236041022
+AUDIT 1.425 2 1 nominal 0 0 metric cosine 0.25124171863417893
+AUDIT 1.425 2 2 nominal 0 0 metric cosine 0.30257492109081124
+AUDIT 1.45 1 1 nominal 0 0 metric cosine 0.20951573234910784
+AUDIT 1.45 1 2 nominal 0 0 metric cosine 0.24521829856126146
+AUDIT 1.45 2 1 nominal 0 0 metric cosine 0.23215692662935203
+AUDIT 1.45 2 2 nominal 0 0 metric cosine 0.2789047838963658
+AUDIT 1.475 1 1 nominal 0 0 metric cosine 0.1939570106259766
+AUDIT 1.475 1 2 nominal 0 0 metric cosine 0.2262690116272014
+AUDIT 1.475 2 1 nominal 0 0 metric cosine 0.21314826919216825
+AUDIT 1.475 2 2 nominal 0 0 metric cosine 0.2551127320934378
+AUDIT 1.5 1 1 nominal 0 0 metric cosine 0.1785427636793527
+AUDIT 1.5 1 2 nominal 0 0 metric cosine 0.20740440285910736
+AUDIT 1.5 2 1 nominal 0 0 metric cosine 0.1942413996156331
+AUDIT 1.5 2 2 nominal 0 0 metric cosine 0.23124736754725977
+AUDIT 1.55 1 1 nominal 0 0 metric cosine 0.14819838320834727
+AUDIT 1.55 1 2 nominal 0 0 metric cosine 0.17002663848956265
+AUDIT 1.55 2 1 nominal 0 0 metric cosine 0.1568295348504659
+AUDIT 1.55 2 2 nominal 0 0 metric cosine 0.18348981335639214
+AUDIT 1.6 1 1 nominal 0 0 metric cosine 0.11857406277921738
+AUDIT 1.6 1 2 nominal 0 0 metric cosine 0.13326723953493994
+AUDIT 1.6 2 1 nominal 0 0 metric cosine 0.1201007426659746
+AUDIT 1.6 2 2 nominal 0 0 metric cosine 0.1360093908481671
+AUDIT 1.625 1 1 nominal 0 0 metric cosine 0.10405618906886288
+AUDIT 1.625 1 2 nominal 0 0 metric cosine 0.1151704231483245
+AUDIT 1.625 2 1 nominal 0 0 metric cosine 0.10204222090118419
+AUDIT 1.625 2 2 nominal 0 0 metric cosine 0.11248489101110477
+AUDIT 1.65 1 1 nominal 0 0 metric cosine 0.08974550744741483
+AUDIT 1.65 1 2 nominal 0 0 metric cosine 0.09728647544818891
+AUDIT 1.65 2 1 nominal 0 0 metric cosine 0.08421106944328968
+AUDIT 1.65 2 2 nominal 0 0 metric cosine 0.08915983306618647
+AUDIT 1.7 1 1 nominal 0 0 metric cosine 0.061773113957187
+AUDIT 1.7 1 2 nominal 0 0 metric cosine 0.06222097024583849
+AUDIT 1.7 2 1 nominal 0 0 metric cosine 0.049291847343140655
+AUDIT 1.7 2 2 nominal 0 0 metric cosine 0.04326014358144476
+AUDIT 1.75 1 1 nominal 0 0 metric cosine 0.03470280349192609
+AUDIT 1.75 1 2 nominal 0 0 metric cosine 0.028183134150823953
+AUDIT 1.75 2 1 nominal 0 0 metric cosine 0.0154494660031348
+AUDIT 1.75 2 2 nominal 0 0 metric cosine -0.0014135140206155568
+AUDIT 1.8 1 1 nominal 0 0 metric cosine 0.008567128764759534
+AUDIT 1.8 1 2 nominal 0 0 metric cosine -0.004738438499591727
+AUDIT 1.8 2 1 nominal 0 0 metric cosine -0.01723390646777995
+AUDIT 1.8 2 2 nominal 0 0 metric cosine -0.04463259549977419
+AUDIT 1.85 1 1 nominal 0 0 metric cosine -0.016613438825037276
+AUDIT 1.85 1 2 nominal 0 0 metric cosine -0.036477792221132094
+AUDIT 1.85 2 1 nominal 0 0 metric cosine -0.0486988596551318
+AUDIT 1.85 2 2 nominal 0 0 metric cosine -0.0862177679505422
+AUDIT 1.875 1 1 nominal 0 0 metric cosine -0.028842123888697377
+AUDIT 1.875 1 2 nominal 0 0 metric cosine -0.051889293198052994
+AUDIT 1.875 2 1 nominal 0 0 metric cosine -0.0639616032175854
+AUDIT 1.875 2 2 nominal 0 0 metric cosine -0.1063548154707534
+AUDIT 1.9 1 1 nominal 0 0 metric cosine -0.04082912541153558
+AUDIT 1.9 1 2 nominal 0 0 metric cosine -0.06698985650423613
+AUDIT 1.9 2 1 nominal 0 0 metric cosine -0.07890674817156407
+AUDIT 1.9 2 2 nominal 0 0 metric cosine -0.12603775502403972
+AUDIT 1.95 1 1 nominal 0 0 metric cosine -0.06407944400074612
+AUDIT 1.95 1 2 nominal 0 0 metric cosine -0.0962483115573114
+AUDIT 1.95 2 1 nominal 0 0 metric cosine -0.10783737143727479
+AUDIT 1.95 2 2 nominal 0 0 metric cosine -0.1640060508559384
+AUDIT 2.0 1 1 nominal 0 0 metric cosine -0.08637181196028683
+AUDIT 2.0 1 2 nominal 0 0 metric cosine -0.12424324942764554
+AUDIT 2.0 2 1 nominal 0 0 metric cosine -0.13548650097738235
+AUDIT 2.0 2 2 nominal 0 0 metric cosine -0.2000761751194511
+AUDIT 1.0 1 1 high_W_support 1e-08 -1 metric cosine 0.4946946451912374
+AUDIT 1.0 2 2 high_W_support 1e-08 -1 metric cosine 0.6470542579131492
+AUDIT 2.0 1 1 high_W_support 1e-08 -1 metric cosine -0.08637180830328195
+AUDIT 2.0 2 2 high_W_support 1e-08 -1 metric cosine -0.20007617497891705
+AUDIT 1.0 1 1 high_W_support 1e-08 1 metric cosine 0.4946946451440027
+AUDIT 1.0 2 2 high_W_support 1e-08 1 metric cosine 0.6470542579181199
+AUDIT 2.0 1 1 high_W_support 1e-08 1 metric cosine -0.08637180829216451
+AUDIT 2.0 2 2 high_W_support 1e-08 1 metric cosine -0.20007617498131355
+AUDIT 1.0 1 1 high_W_support 1e-06 -1 metric cosine 0.49453440546194266
+AUDIT 1.0 2 2 high_W_support 1e-06 -1 metric cosine 0.6470517419455833
+AUDIT 2.0 1 1 high_W_support 1e-06 -1 metric cosine -0.08633521257835153
+AUDIT 2.0 2 2 high_W_support 1e-06 -1 metric cosine -0.2000747815912637
+AUDIT 1.0 1 1 high_W_support 1e-06 1 metric cosine 0.4945343788754091
+AUDIT 1.0 2 2 high_W_support 1e-06 1 metric cosine 0.6470517430240105
+AUDIT 2.0 1 1 high_W_support 1e-06 1 metric cosine -0.0863352064751706
+AUDIT 2.0 2 2 high_W_support 1e-06 1 metric cosine -0.2000747821526428
+AUDIT 1.0 1 1 left_support 1e-08 -1 metric cosine 0.4946946233804155
+AUDIT 1.0 2 2 left_support 1e-08 -1 metric cosine 0.6470542558999209
+AUDIT 2.0 1 1 left_support 1e-08 -1 metric cosine -0.08637180382847785
+AUDIT 2.0 2 2 left_support 1e-08 -1 metric cosine -0.20007617390961885
+AUDIT 1.0 1 1 left_support 1e-08 1 metric cosine 0.4946946229499609
+AUDIT 1.0 2 2 left_support 1e-08 1 metric cosine 0.647054255906464
+AUDIT 2.0 1 1 left_support 1e-08 1 metric cosine -0.08637180373529954
+AUDIT 2.0 2 2 left_support 1e-08 1 metric cosine -0.20007617391344415
+AUDIT 1.0 1 1 left_support 1e-06 -1 metric cosine 0.49431470849405484
+AUDIT 1.0 2 2 left_support 1e-06 -1 metric cosine 0.6470316247185501
+AUDIT 2.0 1 1 left_support 1e-06 -1 metric cosine -0.08629013974339614
+AUDIT 2.0 2 2 left_support 1e-06 -1 metric cosine -0.20006409989489504
+AUDIT 1.0 1 1 left_support 1e-06 1 metric cosine 0.4943147460171174
+AUDIT 1.0 2 2 left_support 1e-06 1 metric cosine 0.6470316139444672
+AUDIT 2.0 1 1 left_support 1e-06 1 metric cosine -0.08629014770300796
+AUDIT 2.0 2 2 left_support 1e-06 1 metric cosine -0.20006409418350213
+AUDIT 1.0 1 1 low_W_support 1e-08 -1 metric cosine 0.49469459169331653
+AUDIT 1.0 2 2 low_W_support 1e-08 -1 metric cosine 0.6470542509798717
+AUDIT 2.0 1 1 low_W_support 1e-08 -1 metric cosine -0.08637179678162842
+AUDIT 2.0 2 2 low_W_support 1e-08 -1 metric cosine -0.200076171223896
+AUDIT 1.0 1 1 low_W_support 1e-08 1 metric cosine 0.4946945918689678
+AUDIT 1.0 2 2 low_W_support 1e-08 1 metric cosine 0.6470542509716424
+AUDIT 2.0 1 1 low_W_support 1e-08 1 metric cosine -0.08637179681834709
+AUDIT 2.0 2 2 low_W_support 1e-08 1 metric cosine -0.20007617122034543
+AUDIT 1.0 1 1 low_W_support 1e-06 -1 metric cosine 0.4940020165957876
+AUDIT 1.0 2 2 low_W_support 1e-06 -1 metric cosine 0.6469823425756797
+AUDIT 2.0 1 1 low_W_support 1e-06 -1 metric cosine -0.08622063098092705
+AUDIT 2.0 2 2 low_W_support 1e-06 -1 metric cosine -0.20003720634228023
+AUDIT 1.0 1 1 low_W_support 1e-06 1 metric cosine 0.4940017949265076
+AUDIT 1.0 2 2 low_W_support 1e-06 1 metric cosine 0.6469823689116742
+AUDIT 2.0 1 1 low_W_support 1e-06 1 metric cosine -0.08622058210199854
+AUDIT 2.0 2 2 low_W_support 1e-06 1 metric cosine -0.20003722073568625
+AUDIT 1.0 1 1 right_support 1e-08 -1 metric cosine 0.4946946180957004
+AUDIT 1.0 2 2 right_support 1e-08 -1 metric cosine 0.6470542556225614
+AUDIT 2.0 1 1 right_support 1e-08 -1 metric cosine -0.08637180252360638
+AUDIT 2.0 2 2 right_support 1e-08 -1 metric cosine -0.20007617373626543
+AUDIT 1.0 1 1 right_support 1e-08 1 metric cosine 0.49469461822532734
+AUDIT 1.0 2 2 right_support 1e-08 1 metric cosine 0.6470542555783094
+AUDIT 2.0 1 1 right_support 1e-08 1 metric cosine -0.08637180255147917
+AUDIT 2.0 2 2 right_support 1e-08 1 metric cosine -0.20007617371251055
+AUDIT 1.0 1 1 right_support 1e-06 -1 metric cosine 0.49426484668518555
+AUDIT 1.0 2 2 right_support 1e-06 -1 metric cosine 0.647028587182694
+AUDIT 2.0 1 1 right_support 1e-06 -1 metric cosine -0.08627774774044472
+AUDIT 2.0 2 2 right_support 1e-06 -1 metric cosine -0.20006222329549705
+AUDIT 1.0 1 1 right_support 1e-06 1 metric cosine 0.4942647593765037
+AUDIT 1.0 2 2 right_support 1e-06 1 metric cosine 0.6470285967158521
+AUDIT 2.0 1 1 right_support 1e-06 1 metric cosine -0.08627772863867647
+AUDIT 2.0 2 2 right_support 1e-06 1 metric cosine -0.20006222850226282
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-08 -1 metric cosine 0.49469459198376897
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-08 -1 metric cosine 0.6470542510220938
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-08 -1 metric cosine -0.0863717968447502
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-08 -1 metric cosine -0.2000761712472193
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-08 1 metric cosine 0.49469459214035516
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-08 1 metric cosine 0.6470542510105654
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-08 1 metric cosine -0.08637179687725474
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-08 1 metric cosine -0.20007617124187838
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-06 -1 metric cosine 0.4940048184557916
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-06 -1 metric cosine 0.646982748054033
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-06 -1 metric cosine -0.08622123889846361
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-06 -1 metric cosine -0.20003743028213034
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-06 1 metric cosine 0.49400458807660663
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-06 1 metric cosine 0.6469827745696585
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_strong 1e-06 1 metric cosine -0.08622118811389311
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_strong 1e-06 1 metric cosine -0.20003744477777563
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-08 -1 metric cosine 0.4946946612076076
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-08 -1 metric cosine 0.6470542581543489
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-08 -1 metric cosine -0.08637181195207969
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-08 -1 metric cosine -0.20007617511564982
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-08 1 metric cosine 0.4946946611954552
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-08 1 metric cosine 0.6470542581779306
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-08 1 metric cosine -0.08637181196814896
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-08 1 metric cosine -0.20007617512205148
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-06 -1 metric cosine 0.4946946541089655
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-06 -1 metric cosine 0.647054246364685
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-06 -1 metric cosine -0.08637180944455695
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-06 -1 metric cosine -0.20007616898420105
+AUDIT 1.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-06 1 metric cosine 0.49469465289380504
+AUDIT 1.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-06 1 metric cosine 0.6470542487231251
+AUDIT 2.0 1 1 root_boundary_locked__interior_redistribution_weak 1e-06 1 metric cosine -0.08637181105020211
+AUDIT 2.0 2 2 root_boundary_locked__interior_redistribution_weak 1e-06 1 metric cosine -0.20007616962353847
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "full",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243",
+    "32": "07322443477702f46231a69415f30b09ad3db3554b015a3419da4493764080f4",
+    "33": "81404a7cdaf331cfd4daabd3ad2eff79be7b7f94198e4d1c1c12ee45e6a26bc2",
+    "34": "2459205c4df6bef449ff3bdd89813476615ff474f1d33ddc83aaf119e11a6867",
+    "35": "05cb7d41b3ae6a6a8852c136442047b7393d88c90df29ae9f90f043d9cdbb7af"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16,
+    "32": 18,
+    "33": 14,
+    "34": 12,
+    "35": 15
+  },
+  "points": 15117,
+  "locked_exact_nullity": 116,
+  "alphas": [
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0,
+    1.125,
+    1.25,
+    1.275,
+    1.3,
+    1.325,
+    1.35,
+    1.375,
+    1.4,
+    1.425,
+    1.45,
+    1.475,
+    1.5,
+    1.55,
+    1.6,
+    1.625,
+    1.65,
+    1.7,
+    1.75,
+    1.8,
+    1.85,
+    1.875,
+    1.9,
+    1.95,
+    2.0
+  ],
+  "resolutions": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "weights": [
+    0.0,
+    0.025,
+    0.05,
+    0.07500000000000001,
+    0.1,
+    0.125,
+    0.15000000000000002,
+    0.17500000000000002,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.30000000000000004,
+    0.325,
+    0.35000000000000003,
+    0.375,
+    0.4,
+    0.42500000000000004,
+    0.45,
+    0.47500000000000003,
+    0.5,
+    0.525,
+    0.55,
+    0.5750000000000001,
+    0.6000000000000001,
+    0.625,
+    0.65,
+    0.675,
+    0.7000000000000001,
+    0.7250000000000001,
+    0.75,
+    0.775,
+    0.8,
+    0.8250000000000001,
+    0.8500000000000001,
+    0.875,
+    0.9,
+    0.925,
+    0.9500000000000001,
+    0.9750000000000001,
+    1.0
+  ],
+  "root_replays": 384,
+  "exact_root_replays": 384,
+  "limitations": [
+    "W discrete, Q not time; metric is scaled energy graph, not physical kinetic metric.",
+    "Global metric cosine uses equal sample weights, not intrinsic area integration; local cosine and chart control are reported.",
+    "Covariant finite differences approximate smooth tensors; raw/log ridge criteria differ. Chain rule discrepancy is measured, not suppressed.",
+    "Square transitions are local extraction events, not tracked feature extinction or certified bifurcations. Exclusive failure priority is procedural; multiple causes can coexist.",
+    "Counts depend on stencil support; compare like resolutions. Threshold variants change only strength/gap.",
+    "Original h=1 boundary locked; h=2 not inherited. No solver-admissibility certificate.",
+    "Dense parameter grid remains sampled; no continuous interval certificate."
+  ]
+}

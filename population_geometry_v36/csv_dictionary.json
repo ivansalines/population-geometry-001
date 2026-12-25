@@ -1,0 +1,232 @@
+{
+  "version": "v36",
+  "missing": "Empty CSV fields denote nominal witness, undefined cosine, or no previous t, as appropriate; no missing-grid interpolation.",
+  "conventions": "Normalized W,Q chart and induced metric; no physical time or physical metric. All angles degrees when named deg; cosines and fractions dimensionless. Derivative units refer to normalized graph lengths; raw-field Hessian units depend on F.",
+  "files": {
+    "boundary_replay.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "witness",
+        "amplitude",
+        "sign"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "boundary_normal_max": "Maximum absolute component change of graph unit normal at boundary nodes; dimensionless."
+      }
+    },
+    "competition_summary.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "r": "Hessian derivative box radius in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "nodes": "Number of positive complete derivative boxes.",
+        "chart_cosine_global": "Euclidean normalized chart: Global summed inner product divided by product of summed norm square roots; equal sample weights.",
+        "chart_fraction_negative": "Euclidean normalized chart: Fraction of nodes with negative local cross term.",
+        "chart_median_local_cosine": "Euclidean normalized chart: Median of defined local normalized inner products.",
+        "chart_rms_density": "Euclidean normalized chart: Root mean square norm of log-density covector.",
+        "chart_rms_area": "Euclidean normalized chart: Root mean square norm of log-area covector.",
+        "chart_rms_combined": "Euclidean normalized chart: Root mean square norm of sum of log-density and log-area covectors.",
+        "metric_cosine_global": "Inverse induced graph metric: Global summed inner product divided by product of summed norm square roots; equal sample weights.",
+        "metric_fraction_negative": "Inverse induced graph metric: Fraction of nodes with negative local cross term.",
+        "metric_median_local_cosine": "Inverse induced graph metric: Median of defined local normalized inner products.",
+        "metric_rms_density": "Inverse induced graph metric: Root mean square norm of log-density covector.",
+        "metric_rms_area": "Inverse induced graph metric: Root mean square norm of log-area covector.",
+        "metric_rms_combined": "Inverse induced graph metric: Root mean square norm of sum of log-density and log-area covectors.",
+        "gradient_identity_max": "Maximum absolute whitened component of discrete log-gradient identity residual.",
+        "hessian_identity_max": "Maximum absolute whitened component of discrete covariant log-Hessian identity residual."
+      }
+    },
+    "exact_witnesses.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "witness",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "witness": "Exact direction name; empty means nominal.",
+        "W": "Raw winding coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "Q": "Raw population charge coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "direction_exact": "Exact rational raw-energy direction coordinate as string."
+      }
+    },
+    "extractor_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "r": "Hessian derivative box radius in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "t": "Dimensionless fixed-graph area weight.",
+        "inherited_segments": "Segment count from inherited v34 extractor.",
+        "classified_segments": "Segment count from v36 direct classification."
+      }
+    },
+    "local_competition.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "r": "Hessian derivative box radius in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "W": "Raw winding coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "Q": "Raw population charge coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "metric_dot": "Local inner product of log-density and log-area covectors using inverse graph metric.",
+        "metric_cosine": "Local normalized metric inner product; missing for zero denominator.",
+        "density_norm": "Metric norm of log-density covector per normalized chart length.",
+        "area_norm": "Metric norm of log-area covector per normalized chart length."
+      }
+    },
+    "ridge_attribution.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "r": "Hessian derivative box radius in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "t": "Dimensionless fixed-graph area weight.",
+        "squares": "Number of complete extraction squares.",
+        "ridge": "Squares with accepted direct raw-field ridge segment.",
+        "nonnegative_concavity": "Squares with any corner minimum eigenvalue >= 0 (first failure).",
+        "weak_concavity": "Remaining squares with insufficient negative eigenvalue strength.",
+        "small_eigengap": "Remaining squares with insufficient relative spectral gap.",
+        "incoherent_eigenline": "Remaining squares failing embedded eigenline orientation consistency.",
+        "ambiguous_zero": "Remaining squares with near-zero directional derivative at corner.",
+        "no_crossing": "Remaining squares without directional derivative sign crossing.",
+        "multiple_crossings": "Remaining squares with crossing count other than two or zero.",
+        "degenerate_tangent": "Remaining squares failing final tangent guard.",
+        "ridge_relaxed": "Accepted raw squares using strength=1e-8, gap=1e-5.",
+        "ridge_strict": "Accepted raw squares using strength=1e-4, gap=1e-2.",
+        "ridge_log": "Accepted squares using log field rather than raw field.",
+        "ridge_reconstructed": "Accepted squares using continuous chain-rule reconstruction from discrete log jets; normalized by F.",
+        "raw_reconstructed_square_agreement": "Fraction of all squares with identical exclusive raw/reconstructed status.",
+        "raw_log_square_agreement": "Fraction of all squares with identical exclusive raw/log status.",
+        "median_relative_chain_error": "Median Frobenius norm of raw H/F minus reconstructed H, divided by raw H/F norm.",
+        "max_relative_chain_error": "Maximum of same relative chain-rule discrepancy.",
+        "median_raw_reconstructed_eigenline_angle_deg": "Median acute principal angle between raw and reconstructed strong eigenlines (degrees).",
+        "p95_raw_reconstructed_eigenline_angle_deg": "95th percentile of same angle (degrees).",
+        "median_rayleigh_density": "Median Rayleigh contribution of log-density covariant Hessian along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "median_rayleigh_area": "Median Rayleigh contribution of area-weight t times log-area covariant Hessian along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "median_rayleigh_gradient_square": "Median Rayleigh contribution of nonnegative outer product of combined log-gradient along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "max_rayleigh_residual": "Maximum absolute residual of direct normalized minimum eigenvalue minus three Rayleigh terms.",
+        "lost_squares": "Previously accepted square now not accepted, relative to previous sampled t; missing at first sample.",
+        "gained_squares": "Previously nonaccepted square now accepted; missing at first sample.",
+        "median_eigenline_step_deg": "Median acute principal angle between direct minimum eigenlines at consecutive t, over all nodes or the four corners for event records; missing at initial t."
+      }
+    },
+    "root_replay.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "witness",
+        "amplitude",
+        "sign",
+        "W_lo",
+        "W_hi",
+        "q_stride",
+        "method"
+      ],
+      "columns": {
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "W_lo": "Lower winding of inherited affine root case.",
+        "W_hi": "Upper winding of inherited affine root case.",
+        "q_stride": "Inherited Q stencil stride.",
+        "method": "Inherited affine stencil method.",
+        "all_nine_roots_exact": "True if all nine affine roots equal nominal in rational arithmetic.",
+        "beta_change_exact": "Exact rational difference in inherited beta."
+      }
+    },
+    "square_transitions.csv": {
+      "generator": "scripts/inspect_population_geometry_v36.py",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t_from",
+        "t_to",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; old energy divisor factor is 1/alpha.",
+        "h": "Normal stencil half-width in raw grid units.",
+        "r": "Hessian derivative box radius in raw grid units.",
+        "witness": "Exact direction name; empty means nominal.",
+        "amplitude": "Positive rational energy perturbation amplitude (raw energy coordinates); zero nominal.",
+        "sign": "Perturbation sign -1 or +1; zero nominal.",
+        "t_from": "Previous sampled area weight.",
+        "t_to": "Current sampled area weight.",
+        "W": "Raw winding coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "Q": "Raw population charge coordinate; lower-left cell/square key unless exact_witnesses, where this is a raw energy node.",
+        "from_status": "Exclusive square status at previous sampled t.",
+        "to_status": "Exclusive square status at current sampled t.",
+        "concavity_margin": "Minimum over corners of -lambda_min-strength*reference, in raw-field Hessian units.",
+        "eigengap_margin": "Minimum over corners of gap minus relative threshold, in raw-field Hessian units.",
+        "coherence": "Minimum absolute anchor dot and aligned neighboring embedded-eigenline dot at current t.",
+        "crossings": "Number of sign-crossing edges after local sign alignment (0 to 4).",
+        "median_eigenline_step_deg": "Median acute principal angle between direct minimum eigenlines at consecutive t, over all nodes or the four corners for event records; missing at initial t.",
+        "mean_rayleigh_density": "Mean Rayleigh contribution of log-density covariant Hessian along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "mean_rayleigh_area": "Mean Rayleigh contribution of area-weight t times log-area covariant Hessian along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "mean_rayleigh_gradient_square": "Mean Rayleigh contribution of nonnegative outer product of combined log-gradient along direct raw-field minimum eigenline; units of normalized Hessian H(F)/F.",
+        "mean_chain_rayleigh_residual": "Mean over four corners of normalized minimum eigenvalue minus reconstructed Rayleigh contributions."
+      }
+    }
+  }
+}
