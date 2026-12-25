@@ -1,0 +1,69 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "smoke",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243",
+    "32": "07322443477702f46231a69415f30b09ad3db3554b015a3419da4493764080f4",
+    "33": "81404a7cdaf331cfd4daabd3ad2eff79be7b7f94198e4d1c1c12ee45e6a26bc2",
+    "34": "2459205c4df6bef449ff3bdd89813476615ff474f1d33ddc83aaf119e11a6867",
+    "35": "05cb7d41b3ae6a6a8852c136442047b7393d88c90df29ae9f90f043d9cdbb7af",
+    "36": "2f144ce95891b27586b187375f4463ebce7693b65968ad4e6e9a0574fd29047a",
+    "37": "6f320efd76114b0b364484784bf4989e70fc6fa80518594c9be89a9ebfcb75fa"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16,
+    "32": 18,
+    "33": 14,
+    "34": 12,
+    "35": 15,
+    "36": 12,
+    "37": 14
+  },
+  "points": 15117,
+  "locked_exact_nullity": 116,
+  "configs": [
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "weights": [
+    0.65,
+    0.675,
+    0.7
+  ],
+  "amplitudes": [
+    1e-08,
+    1e-06
+  ],
+  "witnesses": [
+    "root_boundary_locked__interior_redistribution_strong"
+  ],
+  "rows": {
+    "matched_cells": 333,
+    "challenge_thresholds": 666,
+    "challenge_summary": 6,
+    "static_return_controls": 3,
+    "parent_count_checks": 3,
+    "root_replay": 64,
+    "boundary_replay": 4,
+    "synthetic_relaxation": 60,
+    "synthetic_kernel_overlap": 50
+  },
+  "limitations": [
+    "Population calculations are static; t is not time. Recent means a prior sampled ridge loss along a prescribed homotopy. Never means not observed as ridge at sampled t up to the test. Neither is material history.",
+    "At fixed alpha and t energy perturbations alter the induced graph metric; no fixed-geometry or kinetic interpretation.",
+    "First hit is a sampled amplitude, not a continuous critical threshold. No hit is censored at the largest tested amplitude, not infinite resistance. Invalid support is distinct from no hit.",
+    "Matching uses W, Q proximity and current clearance; residual confounding including perturbation support and spectral posture remains. No scar inference.",
+    "Synthetic two-exponential responses and challenge law are assumed controls, not fitted population or Q550 dynamics. No physical relaxation time inferred.",
+    "Root and original h1 boundary constraints are algebraic; no solver admissibility."
+  ]
+}

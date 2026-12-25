@@ -1,0 +1,7 @@
+alpha,h,r,t,witness,sign,recent_total,recent_valid_total,recent_all_valid_ridge_hits,recent_all_valid_bracket_hits,valid_matched_pairs,recent_ridge_hits,control_ridge_hits,recent_only_hits,control_only_hits,recent_bracket_hits,control_bracket_hits
+1,1,1,0.65,root_boundary_locked__interior_redistribution_strong,-1,114,114,1,2,0,0,0,0,0,0,0
+1,1,1,0.65,root_boundary_locked__interior_redistribution_strong,1,114,114,2,2,0,0,0,0,0,0,0
+1,1,1,0.675,root_boundary_locked__interior_redistribution_strong,-1,128,128,15,35,0,0,0,0,0,0,0
+1,1,1,0.675,root_boundary_locked__interior_redistribution_strong,1,128,128,17,31,0,0,0,0,0,0,0
+1,1,1,0.7,root_boundary_locked__interior_redistribution_strong,-1,91,91,8,33,0,0,0,0,0,0,0
+1,1,1,0.7,root_boundary_locked__interior_redistribution_strong,1,91,91,6,29,0,0,0,0,0,0,0

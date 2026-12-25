@@ -1,0 +1,155 @@
+{
+  "matched_cells.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "t": "Dimensionless area weight, not time",
+      "pair": "Local pairing ID within alpha,h,r,t",
+      "W": "Integer winding coordinate of lower square anchor",
+      "Q": "Integer charge coordinate of lower square anchor",
+      "loss_t": "First sampled parameter after latest loss; blank for controls",
+      "age": "t minus loss_t; blank for controls",
+      "clearance": "Signed dimensionless bracket clearance, positive for same sign corners",
+      "control_W": "Matched control winding",
+      "control_Q": "Matched control Q",
+      "control_clearance": "Control baseline clearance",
+      "matched": "True if one-to-one control found"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "challenge_thresholds.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "t": "Dimensionless area weight, not time",
+      "pair": "Local pairing ID within alpha,h,r,t",
+      "role": "recent or control, sampled static homotopy",
+      "W": "Integer winding coordinate of lower square anchor",
+      "Q": "Integer charge coordinate of lower square anchor",
+      "loss_t": "First sampled parameter after latest loss; blank for controls",
+      "age": "t minus loss_t; blank for controls",
+      "clearance": "Signed dimensionless bracket clearance, positive for same sign corners",
+      "concavity_margin": "Minimum raw Hessian concavity margin under v36 criterion",
+      "eigengap_margin": "Minimum raw Hessian gap margin under v36 criterion",
+      "witness": "Exact v33 perturbation direction identifier",
+      "sign": "Perturbation multiplier (+1 or -1)",
+      "status_sequence": "Ascending amplitude statuses separated by semicolons: -1 invalid support, 0 ridge, 1 nonnegative concavity, 2 weak concavity, 3 small eigengap, 4 incoherent eigenline, 5 ambiguous zero, 6 no crossing, 7 multiple crossings, 8 degenerate tangent",
+      "bracket_sequence": "One character per ascending amplitude: 1 strict sign bracket, 0 no bracket or invalid (consult statuses)",
+      "first_ridge_amplitude": "Smallest tested amplitude with status 0; blank if undetected",
+      "first_bracket_amplitude": "Smallest tested amplitude with strict bracket; blank if undetected",
+      "all_samples_valid": "All sampled supports valid",
+      "ridge_detected": "Any tested amplitude has status 0",
+      "bracket_detected": "Any tested amplitude has strict bracket",
+      "ridge_nonmonotone": "Ridge hit followed by later non-hit (which may be invalid)"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "challenge_summary.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "t": "Dimensionless area weight, not time",
+      "witness": "Exact v33 perturbation direction identifier",
+      "sign": "Perturbation multiplier (+1 or -1)",
+      "recent_total": "All recent targets including unmatched",
+      "valid_matched_pairs": "Pairs with both roles valid at all amplitudes",
+      "recent_ridge_hits": "Valid pairs with recent role ridge hit",
+      "control_ridge_hits": "Valid pairs with control role ridge hit",
+      "recent_only_hits": "Valid pairs with only recent role ridge hit",
+      "control_only_hits": "Valid pairs with only control role ridge hit",
+      "recent_bracket_hits": "Valid pairs with recent role bracket hit",
+      "control_bracket_hits": "Valid pairs with control role bracket hit",
+      "recent_valid_total": "All recent targets valid at every sampled amplitude, including unmatched",
+      "recent_all_valid_ridge_hits": "Recent valid targets with at least one ridge hit, including unmatched",
+      "recent_all_valid_bracket_hits": "Recent valid targets with at least one bracket hit, including unmatched"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "static_return_controls.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "t": "Dimensionless area weight, not time",
+      "witness": "Exact v33 perturbation direction identifier",
+      "status_changes": "Number of different statuses after re-evaluating original field",
+      "max_clearance_difference": "Maximum absolute dimensionless clearance difference"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "parent_count_checks.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "t": "Dimensionless area weight, not time",
+      "parent_ridges": "Number of ridge segments in authenticated v37",
+      "recomputed_ridges": "Number of recomputed ridge squares"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "root_replay.csv": {
+    "columns": {
+      "witness": "Exact v33 perturbation direction identifier",
+      "amplitude": "Positive coefficient in inherited raw energy coordinates",
+      "sign": "Perturbation multiplier (+1 or -1)",
+      "W_lo": "Lower winding of root case",
+      "W_hi": "Upper winding of root case",
+      "q_stride": "Charge stencil stride",
+      "method": "Inherited exact derivative method",
+      "all_nine_roots_exact": "All nine rational roots unchanged",
+      "beta_change_exact": "Exact beta difference"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "boundary_replay.csv": {
+    "columns": {
+      "alpha": "Dimensionless graph height multiplier",
+      "h": "Normal stencil radius in grid steps",
+      "r": "Hessian stencil radius in grid steps",
+      "witness": "Exact v33 perturbation direction identifier",
+      "amplitude": "Positive coefficient in inherited raw energy coordinates",
+      "sign": "Perturbation multiplier (+1 or -1)",
+      "boundary_normal_max": "Max absolute component difference of unit normals; h1 locked, h2 not necessarily"
+    },
+    "provenance": "Authenticated population inputs v1 and v28-v37; v38 script",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "synthetic_relaxation.csv": {
+    "columns": {
+      "model": "Imposed synthetic control label",
+      "tau_aperture": "Opening exponential decay time in synthetic units",
+      "tau_memory": "Susceptibility exponential decay time in synthetic units",
+      "delay": "Elapsed synthetic time after release",
+      "aperture": "Normalized residual aperture A",
+      "memory": "Dimensionless imposed hidden susceptibility M",
+      "virgin_threshold": "Normalized challenge threshold at A=M=0",
+      "aperture_matched_threshold": "Threshold for same A but M=0",
+      "conditioned_threshold": "Threshold (1-A)/(1+M)",
+      "apparent_reduction": "1-conditioned_threshold/virgin_threshold",
+      "opening_matched_reduction": "1-conditioned_threshold/aperture_matched_threshold",
+      "geometrically_closed": "True when aperture <=0.01"
+    },
+    "provenance": "Synthetic prescribed control, not population inference",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  },
+  "synthetic_kernel_overlap.csv": {
+    "columns": {
+      "tau_ratio": "Second kernel decay time divided by first",
+      "delay_over_tau_a": "Delay between causal kernel onsets divided by first decay time",
+      "cosine_overlap": "Analytic normalized L2 kernel inner product",
+      "distinction": "sqrt(1-cosine_overlap^2); dimensionless angle proxy"
+    },
+    "provenance": "Synthetic prescribed control, not population inference",
+    "missing": "Blank means unavailable, unmatched or undetected as specified by column. Invalid support is explicit in status_sequence."
+  }
+}
