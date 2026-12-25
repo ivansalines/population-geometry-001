@@ -1,0 +1,13 @@
+stage,witness,amplitude,sign,scale,normal_stencil,hessian_radius,field,metric,gap_threshold,strength_threshold,derivative_nodes,eligible_nodes,squares,segments,tracks,longest,ambiguous_squares,line_field_rejections,hessian_reference
+nominal,,0.0,0,1.0,1,1,abs_holonomy,graph,0.001,1e-06,9009,9009,7832,10,3,4,0,6,4.567707739489088e-05
+control,,0.0,0,1.0,1,1,abs_holonomy,flat,0.001,1e-06,9009,9009,7832,621,23,571,0,0,5.9853703707450694e-05
+control,,0.0,0,1.0,1,1,abs_holonomy,graph,0.01,1e-05,9009,9009,7832,10,3,4,0,6,4.567707739489088e-05
+control,,0.0,0,1.0,1,1,abs_holonomy,graph,0.0001,1e-07,9009,9009,7832,10,3,4,0,6,4.567707739489088e-05
+nominal,,0.0,0,1.0,2,1,abs_holonomy,graph,0.001,1e-06,6710,6710,5582,0,0,0,0,0,4.547749697141433e-05
+control,,0.0,0,1.0,2,1,abs_holonomy,flat,0.001,1e-06,6710,6710,5582,209,19,112,0,0,5.992733839621509e-05
+control,,0.0,0,1.0,2,1,abs_holonomy,graph,0.01,1e-05,6710,6710,5582,0,0,0,0,0,4.547749697141433e-05
+control,,0.0,0,1.0,2,1,abs_holonomy,graph,0.0001,1e-07,6710,6710,5582,0,0,0,0,0,4.547749697141433e-05
+replay,root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,1,1,abs_holonomy,graph,0.001,1e-06,9009,9009,7832,33,18,4,0,263,4.944822743054226e-05
+replay,root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,2,1,abs_holonomy,graph,0.001,1e-06,6710,6698,5582,19,10,3,0,224,4.9423929211904325e-05
+replay,root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,1,1,abs_holonomy,graph,0.001,1e-06,9009,9009,7832,24,12,4,0,259,4.9479934062605445e-05
+replay,root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,2,1,abs_holonomy,graph,0.001,1e-06,6710,6696,5582,2,2,1,0,214,4.968811451070559e-05

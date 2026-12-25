@@ -1,0 +1,12 @@
+comparison,scale_a,normal_stencil_a,hessian_radius_a,field_a,metric_a,gap_threshold_a,strength_threshold_a,scale_b,normal_stencil_b,hessian_radius_b,field_b,metric_b,gap_threshold_b,strength_threshold_b,common_squares,segments_a,segments_b,matched,unmatched_a,unmatched_b,max_chart_distance,witness,amplitude,sign
+metric,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,1,1,abs_holonomy,flat,0.001,1e-06,7832,10,621,0,10,621,,,,
+threshold,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,1,1,abs_holonomy,graph,0.01,1e-05,7832,10,10,10,0,0,0.0,,,
+threshold,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,1,1,abs_holonomy,graph,0.0001,1e-07,7832,10,10,10,0,0,0.0,,,
+metric,1.0,2,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,flat,0.001,1e-06,5582,0,209,0,0,209,,,,
+threshold,1.0,2,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,graph,0.01,1e-05,5582,0,0,0,0,0,,,,
+threshold,1.0,2,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,graph,0.0001,1e-07,5582,0,0,0,0,0,,,,
+normal_stencil,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,graph,0.001,1e-06,5582,5,0,0,5,0,,,,
+perturbation,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,1,1,abs_holonomy,graph,0.001,1e-06,7832,10,33,10,0,23,0.0,root_boundary_locked__interior_redistribution_strong,1e-06,-1.0
+perturbation,1.0,2,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,graph,0.001,1e-06,5582,0,19,0,0,19,,root_boundary_locked__interior_redistribution_strong,1e-06,-1.0
+perturbation,1.0,1,1,abs_holonomy,graph,0.001,1e-06,1.0,1,1,abs_holonomy,graph,0.001,1e-06,7832,10,24,10,0,14,0.0,root_boundary_locked__interior_redistribution_strong,1e-06,1.0
+perturbation,1.0,2,1,abs_holonomy,graph,0.001,1e-06,1.0,2,1,abs_holonomy,graph,0.001,1e-06,5582,0,2,0,0,2,,root_boundary_locked__interior_redistribution_strong,1e-06,1.0

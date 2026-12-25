@@ -1,0 +1,114 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/boundary_replay.csv: OK
+./preflight/csv_dictionary.json: OK
+./preflight/exact_witnesses.csv: OK
+./preflight/matched_segments.csv: OK
+./preflight/nominal_segments.csv: OK
+./preflight/nominal_tracks.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/persistence_summary.csv: OK
+./preflight/ridge_summary.csv: OK
+./preflight/root_replay.csv: OK
+./preflight/run_report.json: OK
+./preflight/scientific_summary.json: OK
+./preflight/smoke.log: OK
+./requirements.txt: OK
+./scripts/energy_reference_v27.py: OK
+./scripts/inspect_population_geometry_v28.py: OK
+./scripts/inspect_population_geometry_v29.py: OK
+./scripts/inspect_population_geometry_v30.py: OK
+./scripts/inspect_population_geometry_v31.py: OK
+./scripts/inspect_population_geometry_v32.py: OK
+./scripts/inspect_population_geometry_v33.py: OK
+./scripts/inspect_population_geometry_v34.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: tensor covariance, tilted quadratic ridge, missing-slice separation, monotone field
+AUTHENTICATED {28: 11, 29: 11, 30: 15, 31: 16, 32: 18, 33: 14} points 15117 locked nullity 116
+NOMINAL 0.5 1 1 abs_holonomy {'derivative_nodes': 9009, 'eligible_nodes': 9009, 'squares': 7832, 'segments': 580, 'tracks': 57, 'longest': 434, 'ambiguous_squares': 2, 'line_field_rejections': 46, 'hessian_reference': 5.3498116593758074e-05}
+NOMINAL 0.5 1 1 abs_gaussian_proxy {'derivative_nodes': 9009, 'eligible_nodes': 8943, 'squares': 7832, 'segments': 994, 'tracks': 59, 'longest': 843, 'ambiguous_squares': 8, 'line_field_rejections': 147, 'hessian_reference': 0.6339166182766539}
+NOMINAL 0.5 1 2 abs_holonomy {'derivative_nodes': 6668, 'eligible_nodes': 6668, 'squares': 5554, 'segments': 358, 'tracks': 1, 'longest': 358, 'ambiguous_squares': 0, 'line_field_rejections': 28, 'hessian_reference': 5.264601029455936e-05}
+NOMINAL 0.5 1 2 abs_gaussian_proxy {'derivative_nodes': 6668, 'eligible_nodes': 6668, 'squares': 5554, 'segments': 699, 'tracks': 18, 'longest': 661, 'ambiguous_squares': 0, 'line_field_rejections': 28, 'hessian_reference': 0.6251890659246169}
+NOMINAL 0.5 2 1 abs_holonomy {'derivative_nodes': 6710, 'eligible_nodes': 6710, 'squares': 5582, 'segments': 368, 'tracks': 1, 'longest': 368, 'ambiguous_squares': 0, 'line_field_rejections': 40, 'hessian_reference': 5.3802219771071714e-05}
+NOMINAL 0.5 2 1 abs_gaussian_proxy {'derivative_nodes': 6710, 'eligible_nodes': 6708, 'squares': 5582, 'segments': 702, 'tracks': 34, 'longest': 648, 'ambiguous_squares': 0, 'line_field_rejections': 65, 'hessian_reference': 0.6443945048802301}
+NOMINAL 0.5 2 2 abs_holonomy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 202, 'tracks': 2, 'longest': 200, 'ambiguous_squares': 0, 'line_field_rejections': 28, 'hessian_reference': 5.25146117268884e-05}
+NOMINAL 0.5 2 2 abs_gaussian_proxy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 482, 'tracks': 1, 'longest': 482, 'ambiguous_squares': 0, 'line_field_rejections': 28, 'hessian_reference': 0.6268476153860615}
+NOMINAL 1.0 1 1 abs_holonomy {'derivative_nodes': 9009, 'eligible_nodes': 9009, 'squares': 7832, 'segments': 10, 'tracks': 3, 'longest': 4, 'ambiguous_squares': 0, 'line_field_rejections': 6, 'hessian_reference': 4.567707739489088e-05}
+NOMINAL 1.0 1 1 abs_gaussian_proxy {'derivative_nodes': 9009, 'eligible_nodes': 9009, 'squares': 7832, 'segments': 863, 'tracks': 17, 'longest': 770, 'ambiguous_squares': 0, 'line_field_rejections': 22, 'hessian_reference': 0.7941488626467293}
+NOMINAL 1.0 1 2 abs_holonomy {'derivative_nodes': 6668, 'eligible_nodes': 6668, 'squares': 5554, 'segments': 0, 'tracks': 0, 'longest': 0, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 4.470354978916015e-05}
+NOMINAL 1.0 1 2 abs_gaussian_proxy {'derivative_nodes': 6668, 'eligible_nodes': 6668, 'squares': 5554, 'segments': 561, 'tracks': 4, 'longest': 513, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 0.7783260834504087}
+NOMINAL 1.0 2 1 abs_holonomy {'derivative_nodes': 6710, 'eligible_nodes': 6710, 'squares': 5582, 'segments': 0, 'tracks': 0, 'longest': 0, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 4.547749697141433e-05}
+NOMINAL 1.0 2 1 abs_gaussian_proxy {'derivative_nodes': 6710, 'eligible_nodes': 6710, 'squares': 5582, 'segments': 601, 'tracks': 6, 'longest': 525, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 0.794135165296988}
+NOMINAL 1.0 2 2 abs_holonomy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 9, 'tracks': 1, 'longest': 9, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 4.431161965199732e-05}
+NOMINAL 1.0 2 2 abs_gaussian_proxy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 227, 'tracks': 4, 'longest': 195, 'ambiguous_squares': 0, 'line_field_rejections': 6, 'hessian_reference': 0.777949403217693}
+NOMINAL 2.0 1 1 abs_holonomy {'derivative_nodes': 9009, 'eligible_nodes': 8498, 'squares': 7832, 'segments': 1, 'tracks': 1, 'longest': 1, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 2.769960094824571e-05}
+NOMINAL 2.0 1 1 abs_gaussian_proxy {'derivative_nodes': 9009, 'eligible_nodes': 8745, 'squares': 7832, 'segments': 0, 'tracks': 0, 'longest': 0, 'ambiguous_squares': 0, 'line_field_rejections': 4, 'hessian_reference': 0.4518574661607418}
+NOMINAL 2.0 1 2 abs_holonomy {'derivative_nodes': 6668, 'eligible_nodes': 6637, 'squares': 5554, 'segments': 28, 'tracks': 4, 'longest': 15, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 2.32876657171653e-05}
+NOMINAL 2.0 1 2 abs_gaussian_proxy {'derivative_nodes': 6668, 'eligible_nodes': 6668, 'squares': 5554, 'segments': 24, 'tracks': 3, 'longest': 15, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 0.3708647399986123}
+NOMINAL 2.0 2 1 abs_holonomy {'derivative_nodes': 6710, 'eligible_nodes': 6563, 'squares': 5582, 'segments': 6, 'tracks': 2, 'longest': 5, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 2.344113380143669e-05}
+NOMINAL 2.0 2 1 abs_gaussian_proxy {'derivative_nodes': 6710, 'eligible_nodes': 6694, 'squares': 5582, 'segments': 1, 'tracks': 1, 'longest': 1, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 0.39789400131825114}
+NOMINAL 2.0 2 2 abs_holonomy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 28, 'tracks': 4, 'longest': 15, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 1.872658445711427e-05}
+NOMINAL 2.0 2 2 abs_gaussian_proxy {'derivative_nodes': 4524, 'eligible_nodes': 4524, 'squares': 3544, 'segments': 28, 'tracks': 4, 'longest': 15, 'ambiguous_squares': 0, 'line_field_rejections': 0, 'hessian_reference': 0.3614322088236408}
+REPLAY {'witness': 'high_W_support', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'high_W_support', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'high_W_support', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'high_W_support', 'amplitude': 1e-06, 'sign': 1}
+REPLAY {'witness': 'left_support', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'left_support', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'left_support', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'left_support', 'amplitude': 1e-06, 'sign': 1}
+REPLAY {'witness': 'low_W_support', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'low_W_support', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'low_W_support', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'low_W_support', 'amplitude': 1e-06, 'sign': 1}
+REPLAY {'witness': 'right_support', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'right_support', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'right_support', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'right_support', 'amplitude': 1e-06, 'sign': 1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_strong', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_strong', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_strong', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_strong', 'amplitude': 1e-06, 'sign': 1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_weak', 'amplitude': 1e-08, 'sign': -1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_weak', 'amplitude': 1e-08, 'sign': 1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_weak', 'amplitude': 1e-06, 'sign': -1}
+REPLAY {'witness': 'root_boundary_locked__interior_redistribution_weak', 'amplitude': 1e-06, 'sign': 1}
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243",
+    "32": "07322443477702f46231a69415f30b09ad3db3554b015a3419da4493764080f4",
+    "33": "81404a7cdaf331cfd4daabd3ad2eff79be7b7f94198e4d1c1c12ee45e6a26bc2"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16,
+    "32": 18,
+    "33": 14
+  },
+  "points": 15117,
+  "locked_exact_nullity": 116,
+  "smoke": false,
+  "baseline_only": false,
+  "configurations": 24,
+  "root_replays": 384,
+  "valid_root_replays": 384,
+  "exact_root_replays": 384,
+  "limitations": [
+    "Covariant continuum formula approximated on a discrete W,Q chart; no nonlinear reparametrization convergence certificate.",
+    "Normal stencil and Hessian radius are separate resolution controls, not physical length scales. Energy scaling changes the graph metric.",
+    "Absolute curvature fields can be nonsmooth at zero; inherited nominal negative holonomy region is not a universal guarantee.",
+    "Ridge extraction uses conservative local eigenline sign alignment and linear edge crossings, rejects ambiguous squares; no exhaustive topology certificate.",
+    "Mutual-nearest segment matches are geometric proxies, not feature identities or dynamical transport.",
+    "Frontier lock applies to original h=1 nodes; h=2 has distinct boundary.",
+    "No solver-admissibility or relocated equilibrium; Q not time."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "generator": "scripts/inspect_population_geometry_v34.py",
+  "missing": "Blank means not applicable or unresolved. Files absent when zero rows. IDs are local to configuration.",
+  "tables": {
+    "ridge_summary.csv": {
+      "description": "Extraction counts for each configuration and stage",
+      "columns": {
+        "scale": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric",
+        "normal_stencil": "Central difference radius in raw grid units for normals",
+        "hessian_radius": "Central derivative radius in raw grid units for scalar and height jets",
+        "field": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared)",
+        "metric": "graph or flat chart control",
+        "gap_threshold": "Relative eigengap cutoff (dimensionless)",
+        "strength_threshold": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude",
+        "witness": "Exact inherited direction label; blank for nominal",
+        "amplitude": "Positive multiplier of rational energy direction, inherited raw energy units",
+        "sign": "Perturbation sign +/-1; 0 nominal",
+        "stage": "nominal, control, or replay",
+        "derivative_nodes": "Number of valid cell-center derivative jets",
+        "eligible_nodes": "Jets meeting negative eigenvalue and eigengap criteria",
+        "squares": "Complete four-jet squares",
+        "segments": "Accepted linear two-crossing segments",
+        "tracks": "Connected chains of segments including singleton and closed tracks",
+        "longest": "Maximum number of segments in a track",
+        "ambiguous_squares": "Zero-corner or non-two-crossing ambiguous squares rejected",
+        "line_field_rejections": "Squares rejected for inconsistent eigenline orientation",
+        "hessian_reference": "95th percentile of max absolute generalized eigenvalues, in field units per normalized length squared"
+      }
+    },
+    "nominal_segments.csv": {
+      "description": "Accepted baseline segments in each graph configuration",
+      "columns": {
+        "scale": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric",
+        "normal_stencil": "Central difference radius in raw grid units for normals",
+        "hessian_radius": "Central derivative radius in raw grid units for scalar and height jets",
+        "field": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared)",
+        "metric": "graph or flat chart control",
+        "gap_threshold": "Relative eigengap cutoff (dimensionless)",
+        "strength_threshold": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude",
+        "track": "Track ID local to configuration",
+        "step": "Segment order in track",
+        "square_W": "Raw W index of lower-left cell-center anchor",
+        "square_Q": "Raw Q index of lower-left cell-center anchor",
+        "W0": "Raw fractional W of first crossing",
+        "Q0": "Raw fractional Q of first crossing",
+        "W1": "Raw fractional W of second crossing",
+        "Q1": "Raw fractional Q of second crossing",
+        "height0": "Interpolated normalized E at first crossing",
+        "height1": "Interpolated normalized E at second crossing",
+        "length": "3D normalized chord length",
+        "lambda_min": "Mean strong eigenvalue across four corners, field per normalized length squared",
+        "lambda_max": "Mean weak eigenvalue across four corners, same units",
+        "transverse_alignment": "Absolute dot of projected segment tangent with average strong eigenline; 0 ideal perpendicular",
+        "component": "Inherited geometry component index local to stencil"
+      }
+    },
+    "nominal_tracks.csv": {
+      "description": "Connected baseline segment tracks",
+      "columns": {
+        "scale": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric",
+        "normal_stencil": "Central difference radius in raw grid units for normals",
+        "hessian_radius": "Central derivative radius in raw grid units for scalar and height jets",
+        "field": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared)",
+        "metric": "graph or flat chart control",
+        "gap_threshold": "Relative eigengap cutoff (dimensionless)",
+        "strength_threshold": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude",
+        "track": "Local track ID; joins nominal_segments",
+        "segments": "Number of segments",
+        "W_start": "First midpoint raw W",
+        "Q_start": "First midpoint raw Q",
+        "W_end": "Last midpoint raw W",
+        "Q_end": "Last midpoint raw Q",
+        "height_change": "Last minus first midpoint normalized E",
+        "median_oriented_angle_deg": "Median atan2(normalized delta W, normalized delta Q), degrees; overall direction increasing Q",
+        "total_length": "Sum of 3D normalized segment chord lengths",
+        "closed": "Whether first and last segment share a crossing edge"
+      }
+    },
+    "root_replay.csv": {
+      "description": "Exact rational affine-root replay",
+      "columns": {
+        "witness": "Exact inherited direction label; blank for nominal",
+        "amplitude": "Positive multiplier of rational energy direction, inherited raw energy units",
+        "sign": "Perturbation sign +/-1; 0 nominal",
+        "W_lo": "Inherited lower winding",
+        "W_hi": "Inherited upper winding",
+        "q_stride": "Inherited Q separation",
+        "method": "Inherited profile method",
+        "valid": "Exact case calculation completed within inherited cell",
+        "all_nine_roots_exact": "All 9 root differences exactly zero",
+        "beta_change_exact": "Exact rational beta difference as string",
+        "reason": "Exception when invalid; otherwise blank"
+      }
+    },
+    "boundary_replay.csv": {
+      "description": "Boundary normal preservation by stencil",
+      "columns": {
+        "witness": "Exact inherited direction label; blank for nominal",
+        "amplitude": "Positive multiplier of rational energy direction, inherited raw energy units",
+        "sign": "Perturbation sign +/-1; 0 nominal",
+        "scale": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric",
+        "normal_stencil": "Central difference radius in raw grid units for normals",
+        "boundary_normal_max": "Maximum absolute component change of unit boundary normal; dimensionless; only stencil 1 constrained exactly"
+      }
+    },
+    "exact_witnesses.csv": {
+      "description": "Exact rational perturbation vectors",
+      "columns": {
+        "witness": "Exact inherited direction label; blank for nominal",
+        "W": "Raw winding coordinate",
+        "Q": "Raw charge coordinate",
+        "direction_exact": "Exact rational energy direction coefficient as string, multiply by sign and amplitude"
+      }
+    },
+    "persistence_summary.csv": {
+      "description": "Conservative common-support segment matching",
+      "columns": {
+        "scale_a": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric; configuration a",
+        "scale_b": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric; configuration b",
+        "normal_stencil_a": "Central difference radius in raw grid units for normals; configuration a",
+        "normal_stencil_b": "Central difference radius in raw grid units for normals; configuration b",
+        "hessian_radius_a": "Central derivative radius in raw grid units for scalar and height jets; configuration a",
+        "hessian_radius_b": "Central derivative radius in raw grid units for scalar and height jets; configuration b",
+        "field_a": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared); configuration a",
+        "field_b": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared); configuration b",
+        "metric_a": "graph or flat chart control; configuration a",
+        "metric_b": "graph or flat chart control; configuration b",
+        "gap_threshold_a": "Relative eigengap cutoff (dimensionless); configuration a",
+        "gap_threshold_b": "Relative eigengap cutoff (dimensionless); configuration b",
+        "strength_threshold_a": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude; configuration a",
+        "strength_threshold_b": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude; configuration b",
+        "witness": "Exact inherited direction label; blank for nominal",
+        "amplitude": "Positive multiplier of rational energy direction, inherited raw energy units",
+        "sign": "Perturbation sign +/-1; 0 nominal",
+        "comparison": "metric, threshold, normal_stencil, hessian_radius, energy_scale, or perturbation",
+        "common_squares": "Number of complete squares common to both configurations",
+        "segments_a": "Segments of A on common squares",
+        "segments_b": "Segments of B on common squares",
+        "matched": "Mutual nearest matched segment pairs",
+        "unmatched_a": "A segments without match (not proof of physical loss)",
+        "unmatched_b": "B segments without match (not proof of physical birth)",
+        "max_chart_distance": "Maximum normalized chart distance among matched midpoints, blank if none"
+      }
+    },
+    "matched_segments.csv": {
+      "description": "Individual matched midpoint displacements",
+      "columns": {
+        "scale_a": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric; configuration a",
+        "scale_b": "Multiplier of inherited energy divisor se (dimensionless); changes graph metric; configuration b",
+        "normal_stencil_a": "Central difference radius in raw grid units for normals; configuration a",
+        "normal_stencil_b": "Central difference radius in raw grid units for normals; configuration b",
+        "hessian_radius_a": "Central derivative radius in raw grid units for scalar and height jets; configuration a",
+        "hessian_radius_b": "Central derivative radius in raw grid units for scalar and height jets; configuration b",
+        "field_a": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared); configuration a",
+        "field_b": "abs_holonomy (radians per cell) or abs_gaussian_proxy (inverse normalized length squared); configuration b",
+        "metric_a": "graph or flat chart control; configuration a",
+        "metric_b": "graph or flat chart control; configuration b",
+        "gap_threshold_a": "Relative eigengap cutoff (dimensionless); configuration a",
+        "gap_threshold_b": "Relative eigengap cutoff (dimensionless); configuration b",
+        "strength_threshold_a": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude; configuration a",
+        "strength_threshold_b": "Negative eigenvalue cutoff relative to 95th percentile spectral magnitude; configuration b",
+        "witness": "Exact inherited direction label; blank for nominal",
+        "amplitude": "Positive multiplier of rational energy direction, inherited raw energy units",
+        "sign": "Perturbation sign +/-1; 0 nominal",
+        "comparison": "metric, threshold, normal_stencil, hessian_radius, energy_scale, or perturbation",
+        "W_a": "Raw fractional midpoint W in A",
+        "Q_a": "Raw fractional midpoint Q in A",
+        "W_b": "Raw fractional midpoint W in B",
+        "Q_b": "Raw fractional midpoint Q in B",
+        "delta_W": "W_b-W_a raw winding units",
+        "delta_Q": "Q_b-Q_a raw Q units",
+        "chart_distance": "Euclidean distance in normalized W,Q chart, not surface distance"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+witness,amplitude,sign,scale,normal_stencil,boundary_normal_max
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,1,0.0
+root_boundary_locked__interior_redistribution_strong,1e-06,-1,1.0,2,7.255768208480617e-11
+root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,1,0.0
+root_boundary_locked__interior_redistribution_strong,1e-06,1,1.0,2,7.255762657365494e-11
