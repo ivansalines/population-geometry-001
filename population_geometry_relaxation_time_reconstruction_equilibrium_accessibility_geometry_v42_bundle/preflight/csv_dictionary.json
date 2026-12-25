@@ -1,0 +1,13 @@
+{
+ "common":{"Winding":"integer winding index", "Numberline_Q":"nominal charge grid index", "Type":"archived terminal class", "Step":"archived iteration counter; semantics unverified", "dt":"archived reported step size in solver units; not assumed mean", "||F||":"archived terminal force norm", "terminal_product_proxy":"Step times reported dt; NOT elapsed relaxation time", "rho":"Spearman rank correlation; descriptive; blank for undefined", "missing":"blank numeric fields mean unavailable or undefined; not zero"},
+ "population_clock.csv.gz":"One row per archived (Winding,Numberline_Q). Original Q,E, geometric component, branch, status and curvature/normal turn fields retained; log_step/log_dt_reported base 10; interval labels only for converged cases.",
+ "clock_summary.csv":"Per terminal class and winding, winding 0 denotes pooled class. n count, min/median/max as named; absolute Gaussian curvature association uses archived v1 geometry.",
+ "converged_intervals.csv":"Contiguous same-winding runs of Converged, no bridging gaps. run_id unique; Q_low/high inclusive endpoints; n number of grid points.",
+ "mirrored_flanks.csv":"One pair per equal integer distance from low/high Q endpoints within a run, center excluded. Ratios low/high. Opposite flags true for strictly opposite changes in step and reported dt or product.",
+ "flank_summary.csv":"Pooled mirrored pairs by minimum run length and inclusive distance bins. n pairs, intervals distinct runs; medians of values or pairwise ratios as named. Overlapping minimum-run strata not independent.",
+ "neighbor_clock_edges.csv.gz":"Same-type adjacent grid points, positive W or Q direction. from/to archived fields, natural log ratios; not trajectories.",
+ "neighbor_summary.csv":"Counts of edges and strictly opposite signs, Spearman correlation of log increments; ties excluded from nonzero_step only.",
+ "v41_cell_anchor_clock_join.csv":"Aggregated v41 valid samples at halos 0/1 by mode, alpha,h,r,W,Q,role,halo,parent_status,parent_bracket,full. full means coverage exactly 1; parent_status retained unchanged; n finite order count, order_sum, angle_sum, angle_n, proxy_hits, mean_order, mean_corner_max_angle_deg. Joined to nominal v1 lower-left anchor (W,Q), NOT a perturbed clock or whole-cell estimate.",
+ "v41_anchor_summary.csv":"Per v41 strata descriptive rank correlations across distinct cell anchors; anchors count. No independent observations or causal interpretation implied.",
+ "ledger_clock.csv":"Optional per case, attempts count, accepted_steps count, valid flag, reason, T_rel sum accepted dt_used only if contract valid, mean_accepted_dt, terminal_type, terminal_dt. No physical time inference."
+}
