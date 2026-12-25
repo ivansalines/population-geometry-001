@@ -1,0 +1,181 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/boundary_replay.csv: OK
+./preflight/csv_dictionary.json: OK
+./preflight/density_cells.csv: OK
+./preflight/density_summary.csv: OK
+./preflight/exact_witnesses.csv: OK
+./preflight/log_gradient_attribution.csv: OK
+./preflight/matched_segments.csv: OK
+./preflight/nominal_segments.csv: OK
+./preflight/nominal_tracks.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/persistence_summary.csv: OK
+./preflight/ridge_summary.csv: OK
+./preflight/root_replay.csv: OK
+./preflight/run_report.json: OK
+./preflight/scientific_summary.json: OK
+./preflight/smoke.log: OK
+./requirements.txt: OK
+./scripts/energy_reference_v27.py: OK
+./scripts/inspect_population_geometry_v28.py: OK
+./scripts/inspect_population_geometry_v29.py: OK
+./scripts/inspect_population_geometry_v30.py: OK
+./scripts/inspect_population_geometry_v31.py: OK
+./scripts/inspect_population_geometry_v32.py: OK
+./scripts/inspect_population_geometry_v33.py: OK
+./scripts/inspect_population_geometry_v34.py: OK
+./scripts/inspect_population_geometry_v35.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+SELF TEST PASS: tensor covariance, tilted quadratic ridge, missing-slice separation, monotone field
+V35 SELF TEST PASS: planar intrinsic area, diagonal agreement, area-weight endpoints
+AUTHENTICATED {28: 11, 29: 11, 30: 15, 31: 16, 32: 18, 33: 14, 34: 12} points 15117 locked nullity 116
+NOMINAL 0.5 1 1 {'abs_holonomy': 1, 'density': 0, 'abs_gaussian_proxy': 0, 'area_ratio': 0}
+NOMINAL 0.5 1 2 {'abs_holonomy': 28, 'density': 25, 'abs_gaussian_proxy': 24, 'area_ratio': 0}
+NOMINAL 0.5 2 1 {'abs_holonomy': 6, 'density': 1, 'abs_gaussian_proxy': 1, 'area_ratio': 0}
+NOMINAL 0.5 2 2 {'abs_holonomy': 28, 'density': 28, 'abs_gaussian_proxy': 28, 'area_ratio': 0}
+NOMINAL 0.625 1 1 {'abs_holonomy': 1, 'density': 0, 'abs_gaussian_proxy': 0, 'area_ratio': 0}
+NOMINAL 0.625 1 2 {'abs_holonomy': 22, 'density': 16, 'abs_gaussian_proxy': 15, 'area_ratio': 0}
+NOMINAL 0.625 2 1 {'abs_holonomy': 1, 'density': 0, 'abs_gaussian_proxy': 0, 'area_ratio': 0}
+NOMINAL 0.625 2 2 {'abs_holonomy': 28, 'density': 20, 'abs_gaussian_proxy': 20, 'area_ratio': 0}
+NOMINAL 0.75 1 1 {'abs_holonomy': 2, 'density': 53, 'abs_gaussian_proxy': 55, 'area_ratio': 0}
+NOMINAL 0.75 1 2 {'abs_holonomy': 18, 'density': 4, 'abs_gaussian_proxy': 3, 'area_ratio': 0}
+NOMINAL 0.75 2 1 {'abs_holonomy': 0, 'density': 0, 'abs_gaussian_proxy': 0, 'area_ratio': 0}
+NOMINAL 0.75 2 2 {'abs_holonomy': 21, 'density': 15, 'abs_gaussian_proxy': 15, 'area_ratio': 0}
+NOMINAL 0.875 1 1 {'abs_holonomy': 2, 'density': 595, 'abs_gaussian_proxy': 593, 'area_ratio': 0}
+NOMINAL 0.875 1 2 {'abs_holonomy': 10, 'density': 170, 'abs_gaussian_proxy': 175, 'area_ratio': 0}
+NOMINAL 0.875 2 1 {'abs_holonomy': 0, 'density': 253, 'abs_gaussian_proxy': 258, 'area_ratio': 0}
+NOMINAL 0.875 2 2 {'abs_holonomy': 17, 'density': 0, 'abs_gaussian_proxy': 0, 'area_ratio': 0}
+NOMINAL 1.0 1 1 {'abs_holonomy': 10, 'density': 862, 'abs_gaussian_proxy': 863, 'area_ratio': 0}
+NOMINAL 1.0 1 2 {'abs_holonomy': 0, 'density': 558, 'abs_gaussian_proxy': 561, 'area_ratio': 0}
+NOMINAL 1.0 2 1 {'abs_holonomy': 0, 'density': 597, 'abs_gaussian_proxy': 601, 'area_ratio': 0}
+NOMINAL 1.0 2 2 {'abs_holonomy': 9, 'density': 222, 'abs_gaussian_proxy': 227, 'area_ratio': 0}
+NOMINAL 1.125 1 1 {'abs_holonomy': 8, 'density': 998, 'abs_gaussian_proxy': 988, 'area_ratio': 0}
+NOMINAL 1.125 1 2 {'abs_holonomy': 0, 'density': 748, 'abs_gaussian_proxy': 751, 'area_ratio': 0}
+NOMINAL 1.125 2 1 {'abs_holonomy': 0, 'density': 797, 'abs_gaussian_proxy': 798, 'area_ratio': 0}
+NOMINAL 1.125 2 2 {'abs_holonomy': 0, 'density': 532, 'abs_gaussian_proxy': 535, 'area_ratio': 0}
+NOMINAL 1.25 1 1 {'abs_holonomy': 110, 'density': 1099, 'abs_gaussian_proxy': 1094, 'area_ratio': 0}
+NOMINAL 1.25 1 2 {'abs_holonomy': 0, 'density': 871, 'abs_gaussian_proxy': 873, 'area_ratio': 0}
+NOMINAL 1.25 2 1 {'abs_holonomy': 0, 'density': 907, 'abs_gaussian_proxy': 910, 'area_ratio': 0}
+NOMINAL 1.25 2 2 {'abs_holonomy': 0, 'density': 726, 'abs_gaussian_proxy': 730, 'area_ratio': 0}
+NOMINAL 1.375 1 1 {'abs_holonomy': 192, 'density': 1190, 'abs_gaussian_proxy': 1197, 'area_ratio': 0}
+NOMINAL 1.375 1 2 {'abs_holonomy': 0, 'density': 916, 'abs_gaussian_proxy': 912, 'area_ratio': 0}
+NOMINAL 1.375 2 1 {'abs_holonomy': 0, 'density': 922, 'abs_gaussian_proxy': 920, 'area_ratio': 0}
+NOMINAL 1.375 2 2 {'abs_holonomy': 0, 'density': 731, 'abs_gaussian_proxy': 728, 'area_ratio': 0}
+NOMINAL 1.5 1 1 {'abs_holonomy': 336, 'density': 1242, 'abs_gaussian_proxy': 1240, 'area_ratio': 0}
+NOMINAL 1.5 1 2 {'abs_holonomy': 108, 'density': 875, 'abs_gaussian_proxy': 871, 'area_ratio': 0}
+NOMINAL 1.5 2 1 {'abs_holonomy': 136, 'density': 878, 'abs_gaussian_proxy': 871, 'area_ratio': 0}
+NOMINAL 1.5 2 2 {'abs_holonomy': 0, 'density': 677, 'abs_gaussian_proxy': 678, 'area_ratio': 0}
+NOMINAL 1.625 1 1 {'abs_holonomy': 370, 'density': 1270, 'abs_gaussian_proxy': 1258, 'area_ratio': 0}
+NOMINAL 1.625 1 2 {'abs_holonomy': 179, 'density': 831, 'abs_gaussian_proxy': 832, 'area_ratio': 0}
+NOMINAL 1.625 2 1 {'abs_holonomy': 204, 'density': 843, 'abs_gaussian_proxy': 842, 'area_ratio': 0}
+NOMINAL 1.625 2 2 {'abs_holonomy': 0, 'density': 633, 'abs_gaussian_proxy': 630, 'area_ratio': 0}
+NOMINAL 1.75 1 1 {'abs_holonomy': 459, 'density': 1199, 'abs_gaussian_proxy': 1200, 'area_ratio': 0}
+NOMINAL 1.75 1 2 {'abs_holonomy': 307, 'density': 766, 'abs_gaussian_proxy': 766, 'area_ratio': 0}
+NOMINAL 1.75 2 1 {'abs_holonomy': 339, 'density': 784, 'abs_gaussian_proxy': 782, 'area_ratio': 0}
+NOMINAL 1.75 2 2 {'abs_holonomy': 55, 'density': 575, 'abs_gaussian_proxy': 571, 'area_ratio': 0}
+NOMINAL 1.875 1 1 {'abs_holonomy': 523, 'density': 1109, 'abs_gaussian_proxy': 1114, 'area_ratio': 0}
+NOMINAL 1.875 1 2 {'abs_holonomy': 342, 'density': 714, 'abs_gaussian_proxy': 710, 'area_ratio': 0}
+NOMINAL 1.875 2 1 {'abs_holonomy': 365, 'density': 737, 'abs_gaussian_proxy': 733, 'area_ratio': 0}
+NOMINAL 1.875 2 2 {'abs_holonomy': 151, 'density': 521, 'abs_gaussian_proxy': 521, 'area_ratio': 0}
+NOMINAL 2.0 1 1 {'abs_holonomy': 580, 'density': 993, 'abs_gaussian_proxy': 994, 'area_ratio': 0}
+NOMINAL 2.0 1 2 {'abs_holonomy': 358, 'density': 700, 'abs_gaussian_proxy': 699, 'area_ratio': 0}
+NOMINAL 2.0 2 1 {'abs_holonomy': 368, 'density': 699, 'abs_gaussian_proxy': 702, 'area_ratio': 0}
+NOMINAL 2.0 2 2 {'abs_holonomy': 202, 'density': 485, 'abs_gaussian_proxy': 482, 'area_ratio': 0}
+REPLAY high_W_support 1e-08 -1
+REPLAY high_W_support 1e-08 1
+REPLAY high_W_support 1e-06 -1
+REPLAY high_W_support 1e-06 1
+REPLAY left_support 1e-08 -1
+REPLAY left_support 1e-08 1
+REPLAY left_support 1e-06 -1
+REPLAY left_support 1e-06 1
+REPLAY low_W_support 1e-08 -1
+REPLAY low_W_support 1e-08 1
+REPLAY low_W_support 1e-06 -1
+REPLAY low_W_support 1e-06 1
+REPLAY right_support 1e-08 -1
+REPLAY right_support 1e-08 1
+REPLAY right_support 1e-06 -1
+REPLAY right_support 1e-06 1
+REPLAY root_boundary_locked__interior_redistribution_strong 1e-08 -1
+REPLAY root_boundary_locked__interior_redistribution_strong 1e-08 1
+REPLAY root_boundary_locked__interior_redistribution_strong 1e-06 -1
+REPLAY root_boundary_locked__interior_redistribution_strong 1e-06 1
+REPLAY root_boundary_locked__interior_redistribution_weak 1e-08 -1
+REPLAY root_boundary_locked__interior_redistribution_weak 1e-08 1
+REPLAY root_boundary_locked__interior_redistribution_weak 1e-06 -1
+REPLAY root_boundary_locked__interior_redistribution_weak 1e-06 1
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243",
+    "32": "07322443477702f46231a69415f30b09ad3db3554b015a3419da4493764080f4",
+    "33": "81404a7cdaf331cfd4daabd3ad2eff79be7b7f94198e4d1c1c12ee45e6a26bc2",
+    "34": "2459205c4df6bef449ff3bdd89813476615ff474f1d33ddc83aaf119e11a6867"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16,
+    "32": 18,
+    "33": 14,
+    "34": 12
+  },
+  "points": 15117,
+  "locked_exact_nullity": 116,
+  "scope": "full",
+  "alphas": [
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0,
+    1.125,
+    1.25,
+    1.375,
+    1.5,
+    1.625,
+    1.75,
+    1.875,
+    2.0
+  ],
+  "resolutions": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "root_replays": 384,
+  "valid_root_replays": 384,
+  "exact_root_replays": 384,
+  "limitations": [
+    "Alpha scales graph height; not a physical time or proof of a smooth population manifold.",
+    "Area is midpoint quadrature from averaged corner slopes; triangulated area is an independent quadrature control, not exact smooth area.",
+    "Omega/A is a cell-average density proxy, K is a discrete center approximation; agreement is not assumed.",
+    "Absolute values may be nonsmooth at zero; log tests require positive complete stencil.",
+    "Area-weight homotopy holds graph metric fixed; its endpoints are algebraically equivalent up to a constant chart area.",
+    "Adjacent nearest segment matches are proxies, not certified track identity, births or bifurcations; no topology certificate.",
+    "Resolution changes domain; h=2 boundary is not exactly locked by h=1 constraints.",
+    "No solver-admissibility or relocated equilibrium; Q not time."
+  ]
+}
