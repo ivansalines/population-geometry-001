@@ -1,0 +1,28 @@
+{
+  "initialization": "gaussian_ring_then_floor_and_normalize; no continuation",
+  "grid": [
+    400,
+    400
+  ],
+  "domain": [
+    0.2,
+    20.0,
+    20.0
+  ],
+  "potential": [
+    1.0,
+    1.0,
+    0.5
+  ],
+  "dt_init": 0.0001,
+  "dt_min": 1e-07,
+  "dt_max": 0.005,
+  "max_steps": 3,
+  "report_every": 500,
+  "tol_rel_E": 1e-11,
+  "tol_force": 5e-08,
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "original_solver_sha256": "8cf16e62cbfb6049fb72e985df4ca556ffa3b4ab6696fca2724b47ef35e36d28",
+  "instrumented_solver_sha256": "86aa2c86284168ef6ec96251880e00d8d833304803528fbf1945fb7f7f7db491"
+}

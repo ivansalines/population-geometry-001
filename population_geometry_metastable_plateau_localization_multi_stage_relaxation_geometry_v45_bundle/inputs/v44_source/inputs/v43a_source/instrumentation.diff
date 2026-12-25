@@ -1,0 +1,76 @@
+--- toroid_solver_rigorous_par.py	2026-12-08 18:43:56.980557525 +0000
++++ toroid_solver_rigorous_par_instrumented.py	2026-12-08 18:45:08.288624121 +0000
+@@ -209,7 +209,7 @@
+                                  max_steps=1000000,
+                                  report_every=500,
+                                  tol_rel_E=1e-11,
+-                                 tol_force=5e-8):
++                                 tol_force=5e-8, observer=None):
+     """
+     Constrained gradient flow con line search sul passo temporale.
+ 
+@@ -240,6 +240,8 @@
+     print(f"Initial: E={E_prev:.12e}, Q={compute_Q(rho):.12e}, dt={dt:.3e}")
+ 
+     accepted_steps = 0
++    if observer is not None:
++        observer.start(rho, E_prev)
+ 
+     for k in range(1, max_steps + 1):
+         # calcolo derivata funzionale
+@@ -251,6 +253,8 @@
+         F2 = integrate_axisym(F**2)
+         rho2 = integrate_axisym(rho**2)
+         fnorm = np.sqrt(F2 / (rho2 + 1e-30))
++        if observer is not None:
++            observer.pre_state(fnorm, E_prev, lam)
+ 
+         # prova uno step esplicito con dt attuale
+         attempt_ok = False
+@@ -259,6 +263,8 @@
+         while not attempt_ok:
+             if dt < dt_min:
+                 print("  !! dt è sceso sotto dt_min, mi fermo (stiffness).")
++                if observer is not None:
++                    observer.stop("Stiffness", accepted_steps, dt, fnorm, E_prev, "dt_below_min")
+                 return rho
+ 
+             rho_trial = rho + dt * F
+@@ -271,10 +277,14 @@
+                 attempt_ok = True
+             else:
+                 # energia sale ⇒ backtracking
++                if observer is not None:
++                    observer.reject(dt, E_trial)
+                 dt *= 0.5
+                 n_backtrack += 1
+                 if n_backtrack > 20:
+                     print("  !! Troppi backtracking, qualcosa è rigido/instabile.")
++                    if observer is not None:
++                        observer.stop("Stiffness", accepted_steps, dt, fnorm, E_prev, "backtrack_limit")
+                     return rho
+ 
+         # step accettato
+@@ -284,6 +294,8 @@
+ 
+         relE = abs(E_now - E_prev) / (abs(E_prev) + 1e-30)
+         E_prev = E_now
++        if observer is not None:
++            observer.accept(dt, E_now, relE, fnorm, lam, n_backtrack)
+ 
+         # piccola strategia di aumento dt, solo se si va lisci
+         if (accepted_steps % 50) == 0 and n_backtrack == 0:
+@@ -300,9 +312,13 @@
+             Q_now = compute_Q(rho)
+             print(f" Converged (aggressive): step={k}, "
+                   f"E={E_now:.12e}, Q={Q_now:.12e}, dt={dt:.3e}, ||F||={fnorm:.3e}")
++            if observer is not None:
++                observer.stop("Converged", accepted_steps, dt, fnorm, E_now, "original_gate")
+             return rho
+ 
+     print(" Warning: reached max_steps in aggressive mode without full convergence.")
++    if observer is not None:
++        observer.stop("Other", accepted_steps, dt, fnorm, E_prev, "max_steps")
+     return rho
+ 
+ 

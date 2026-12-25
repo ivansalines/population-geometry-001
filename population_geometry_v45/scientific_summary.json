@@ -1,0 +1,160 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "historical_logs_only",
+  "parent_manifest_sha256": "bab26791f74ee502ae1170d289ee1ef5e925f226d073c760ea14849e16b08230",
+  "parent_verified_files": 20,
+  "requested": 863,
+  "authenticated_logs": 863,
+  "missing_or_changed": 0,
+  "converged_historical": 719,
+  "exact_controls": 2,
+  "parent_stage_rows": 4314,
+  "dominant_window_rows": 4326,
+  "widths": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "stride": 0.005,
+  "access_endpoint": 0.999,
+  "limitations": [
+    "Equal energy progress is not state-space distance.",
+    "Sampled residence estimates assume linear interpolation; step bounds use monotonic energy and printed precision.",
+    "Time bounds conditional on v44 adaptive rule; W4 calibration not validated for W1/W2.",
+    "Last stage ends at numerical termination, not first equality of printed energy.",
+    "Stiffness histories retained but excluded from equilibrium-normalized stages.",
+    "Slow numerical passage is not proof of metastability or physical gates."
+  ],
+  "parent_peak_stage_findings": [
+    {
+      "Winding": 1,
+      "Q": 200,
+      "p_start": 0.9,
+      "p_end": 0.99,
+      "step_share_lower": 0.9460721747628436,
+      "step_share_upper": 0.9463354479435204
+    },
+    {
+      "Winding": 2,
+      "Q": 789,
+      "p_start": 0.5,
+      "p_end": 0.9,
+      "step_share_lower": 0.9804444751378324,
+      "step_share_upper": 0.980653748238182
+    }
+  ],
+  "reference_tests": 12,
+  "reference_center_exact_matches": 11,
+  "reference_max_center_error": 0.0049999999999998,
+  "reference_center_inside_possible": 12,
+  "fine_peak_findings": [
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.01,
+      "criterion": "step",
+      "p_center": 0.935,
+      "share_total": 0.9258450022300136,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.01,
+      "criterion": "T",
+      "p_center": 0.935,
+      "share_total": 0.9250587791721272,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.02,
+      "criterion": "step",
+      "p_center": 0.935,
+      "share_total": 0.9338940904182598,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.02,
+      "criterion": "T",
+      "p_center": 0.935,
+      "share_total": 0.9333651685164336,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.05,
+      "criterion": "step",
+      "p_center": 0.95,
+      "share_total": 0.9409603915930784,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 1,
+      "Numberline_Q": 200,
+      "width": 0.05,
+      "criterion": "T",
+      "p_center": 0.95,
+      "share_total": 0.9406459165585068,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.01,
+      "criterion": "step",
+      "p_center": 0.82,
+      "share_total": 0.964936926642781,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.01,
+      "criterion": "T",
+      "p_center": 0.82,
+      "share_total": 0.9644814908405512,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.02,
+      "criterion": "step",
+      "p_center": 0.8200000000000001,
+      "share_total": 0.9707191403730048,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.02,
+      "criterion": "T",
+      "p_center": 0.8200000000000001,
+      "share_total": 0.9703946333257714,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.05,
+      "criterion": "step",
+      "p_center": 0.8200000000000001,
+      "share_total": 0.9763309020396562,
+      "dominates_disjoint_bounds": true
+    },
+    {
+      "Winding": 2,
+      "Numberline_Q": 789,
+      "width": 0.05,
+      "criterion": "T",
+      "p_center": 0.8200000000000001,
+      "share_total": 0.9761142042075772,
+      "dominates_disjoint_bounds": true
+    }
+  ]
+}

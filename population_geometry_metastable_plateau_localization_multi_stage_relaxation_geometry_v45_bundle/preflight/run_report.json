@@ -1,0 +1,28 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "preflight",
+  "parent_manifest_sha256": "bab26791f74ee502ae1170d289ee1ef5e925f226d073c760ea14849e16b08230",
+  "parent_verified_files": 20,
+  "requested": 3,
+  "authenticated_logs": 3,
+  "missing_or_changed": 0,
+  "converged_historical": 3,
+  "exact_controls": 2,
+  "parent_stage_rows": 4314,
+  "dominant_window_rows": 30,
+  "widths": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "stride": 0.005,
+  "access_endpoint": 0.999,
+  "limitations": [
+    "Equal energy progress is not state-space distance.",
+    "Sampled residence estimates assume linear interpolation; step bounds use monotonic energy and printed precision.",
+    "Time bounds conditional on v44 adaptive rule; W4 calibration not validated for W1/W2.",
+    "Last stage ends at numerical termination, not first equality of printed energy.",
+    "Stiffness histories retained but excluded from equilibrium-normalized stages.",
+    "Slow numerical passage is not proof of metastability or physical gates."
+  ]
+}

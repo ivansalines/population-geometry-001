@@ -1,0 +1,219 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_v44/SCIENTIFIC_REPORT.md: OK
+./inputs/parent_v44/adjacent_profiles.csv: OK
+./inputs/parent_v44/calibration_blocks.csv: OK
+./inputs/parent_v44/calibration_intervals.png: OK
+./inputs/parent_v44/clock_calibration.csv: OK
+./inputs/parent_v44/csv_dictionary.json: OK
+./inputs/parent_v44/duplicate_logs.csv: OK
+./inputs/parent_v44/energy_crossings.csv: OK
+./inputs/parent_v44/feature_access_settling.png: OK
+./inputs/parent_v44/feature_extrema.csv: OK
+./inputs/parent_v44/feature_profiles.csv: OK
+./inputs/parent_v44/force_crossings.csv: OK
+./inputs/parent_v44/historical_cases.csv: OK
+./inputs/parent_v44/output_sha256.txt: OK
+./inputs/parent_v44/pair_comparison.csv: OK
+./inputs/parent_v44/peak_target_windows.png: OK
+./inputs/parent_v44/population_feature_targets.csv: OK
+./inputs/parent_v44/reference_access_crossings.png: OK
+./inputs/parent_v44/rejected_logs.csv: OK
+./inputs/parent_v44/run_report.json: OK
+./inputs/parent_v44/scientific_summary.json: OK
+./inputs/v44_source/README.md: OK
+./inputs/v44_source/SOURCE_SHA256.txt: OK
+./inputs/v44_source/csv_dictionary.json: OK
+./inputs/v44_source/inputs/historical_logs/historical_W2_Q216.log: OK
+./inputs/v44_source/inputs/historical_logs/historical_W4_Q1269.log: OK
+./inputs/v44_source/inputs/historical_logs/historical_W4_Q216.log: OK
+./inputs/v44_source/inputs/reference_v42/output_sha256.txt: OK
+./inputs/v44_source/inputs/reference_v42/population_clock.csv.gz: OK
+./inputs/v44_source/inputs/reference_v43a/SCIENTIFIC_REPORT.md: OK
+./inputs/v44_source/inputs/reference_v43a/force_crossings.csv: OK
+./inputs/v44_source/inputs/reference_v43a/joint_gate_crossings.csv: OK
+./inputs/v44_source/inputs/reference_v43a/ledger_clock.csv: OK
+./inputs/v44_source/inputs/reference_v43a/ledgers/W4_Q1269.csv.gz: OK
+./inputs/v44_source/inputs/reference_v43a/ledgers/W4_Q1269.json: OK
+./inputs/v44_source/inputs/reference_v43a/ledgers/W4_Q216.csv.gz: OK
+./inputs/v44_source/inputs/reference_v43a/ledgers/W4_Q216.json: OK
+./inputs/v44_source/inputs/reference_v43a/missing_cases.csv: OK
+./inputs/v44_source/inputs/reference_v43a/output_sha256.txt: OK
+./inputs/v44_source/inputs/reference_v43a/pair_clock_comparison.csv: OK
+./inputs/v44_source/inputs/reference_v43a/protocol.json: OK
+./inputs/v44_source/inputs/reference_v43a/relaxation_rates.csv: OK
+./inputs/v44_source/inputs/reference_v43a/scientific_summary.json: OK
+./inputs/v44_source/inputs/v43a_source/README.md: OK
+./inputs/v44_source/inputs/v43a_source/SOURCE_SHA256.txt: OK
+./inputs/v44_source/inputs/v43a_source/csv_dictionary.json: OK
+./inputs/v44_source/inputs/v43a_source/inputs/SCIENTIFIC_REPORT.md: OK
+./inputs/v44_source/inputs/v43a_source/inputs/csv_dictionary.json: OK
+./inputs/v44_source/inputs/v43a_source/inputs/force_crossings.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/ledger_clock.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/ledger_rejections.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/output_sha256.txt: OK
+./inputs/v44_source/inputs/v43a_source/inputs/pair_clock_comparison.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/relaxation_rates.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/run_report.json: OK
+./inputs/v44_source/inputs/v43a_source/inputs/scientific_summary.json: OK
+./inputs/v44_source/inputs/v43a_source/inputs/selected_cases.csv: OK
+./inputs/v44_source/inputs/v43a_source/inputs/selected_pairs.csv: OK
+./inputs/v44_source/inputs/v43a_source/instrumentation.diff: OK
+./inputs/v44_source/inputs/v43a_source/preflight/SCIENTIFIC_REPORT.md: OK
+./inputs/v44_source/inputs/v43a_source/preflight/parity.log: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay.log: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/SCIENTIFIC_REPORT.md: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/force_crossings.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/joint_gate_crossings.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/ledger_clock.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/ledgers/W4_Q1269.csv.gz: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/ledgers/W4_Q1269.json: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/ledgers/W4_Q216.csv.gz: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/ledgers/W4_Q216.json: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/missing_cases.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/output_sha256.txt: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/pair_clock_comparison.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/protocol.json: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/relaxation_rates.csv: OK
+./inputs/v44_source/inputs/v43a_source/preflight/short_replay/scientific_summary.json: OK
+./inputs/v44_source/inputs/v43a_source/provenance.json: OK
+./inputs/v44_source/inputs/v43a_source/requirements.txt: OK
+./inputs/v44_source/inputs/v43a_source/scripts/accepted_step_recorder.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/auth_v36.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/energy_reference_v27.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v1.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v28.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v29.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v30.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v31.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v32.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v33.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v34.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v35.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v36.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v37.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v38.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v39.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v40.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v41.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v42.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/inspect_population_geometry_v43.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/parent_reference.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/replay_v43a.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/run_on_server.sh: OK
+./inputs/v44_source/inputs/v43a_source/scripts/summarize_v37_sendback.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/summarize_v39_windows.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/summarize_v41_scales.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/test_recorder_v43.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/toroid_solver_rigorous_par.py: OK
+./inputs/v44_source/inputs/v43a_source/scripts/toroid_solver_rigorous_par_instrumented.py: OK
+./inputs/v44_source/preflight.log: OK
+./inputs/v44_source/preflight/SCIENTIFIC_REPORT.md: OK
+./inputs/v44_source/preflight/adjacent_profiles.csv: OK
+./inputs/v44_source/preflight/calibration_blocks.csv: OK
+./inputs/v44_source/preflight/calibration_intervals.png: OK
+./inputs/v44_source/preflight/clock_calibration.csv: OK
+./inputs/v44_source/preflight/csv_dictionary.json: OK
+./inputs/v44_source/preflight/duplicate_logs.csv: OK
+./inputs/v44_source/preflight/energy_crossings.csv: OK
+./inputs/v44_source/preflight/feature_access_settling.png: OK
+./inputs/v44_source/preflight/feature_extrema.csv: OK
+./inputs/v44_source/preflight/feature_profiles.csv: OK
+./inputs/v44_source/preflight/force_crossings.csv: OK
+./inputs/v44_source/preflight/historical_cases.csv: OK
+./inputs/v44_source/preflight/output_sha256.txt: OK
+./inputs/v44_source/preflight/pair_comparison.csv: OK
+./inputs/v44_source/preflight/peak_target_windows.png: OK
+./inputs/v44_source/preflight/population_feature_targets.csv: OK
+./inputs/v44_source/preflight/reference_access_crossings.png: OK
+./inputs/v44_source/preflight/rejected_logs.csv: OK
+./inputs/v44_source/preflight/run_report.json: OK
+./inputs/v44_source/preflight/scientific_summary.json: OK
+./inputs/v44_source/requirements.txt: OK
+./inputs/v44_source/scripts/inspect_population_geometry_v44.py: OK
+./inputs/v44_source/scripts/plot_v44.py: OK
+./inputs/v44_source/scripts/run_on_server.sh: OK
+./inputs/v44_source/scripts/test_v44.py: OK
+./preflight.log: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/adjacent_localization.csv: OK
+./preflight/csv_dictionary.json: OK
+./preflight/dominant_windows.csv: OK
+./preflight/fine_localization.png: OK
+./preflight/historical_samples.csv.gz: OK
+./preflight/log_inventory.csv: OK
+./preflight/missing_logs.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/parent_stage_bounds.csv: OK
+./preflight/parent_stage_geometry.png: OK
+./preflight/reference_localization.csv: OK
+./preflight/run_report.json: OK
+./preflight/scale_persistence.csv: OK
+./preflight/scientific_summary.json: OK
+./preflight/stage_residence.csv: OK
+./preflight/window_residence.csv.gz: OK
+./requirements.txt: OK
+./scripts/finalize_v45.py: OK
+./scripts/inspect_population_geometry_v45.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/test_v45.py: OK
+V45 SELF TEST PASS: localized residence, stage partition, rounding and sparse crossing bounds, terminal plateau convention, invalid energy rejection
+processed 51/863: W1 Q167
+processed 201/863: W2 Q139
+processed 251/863: W2 Q189
+processed 301/863: W2 Q239
+processed 351/863: W2 Q289
+processed 401/863: W2 Q339
+processed 451/863: W2 Q389
+processed 501/863: W2 Q439
+processed 551/863: W2 Q489
+processed 601/863: W2 Q539
+processed 651/863: W2 Q589
+processed 701/863: W2 Q639
+processed 751/863: W2 Q689
+processed 801/863: W2 Q739
+processed 851/863: W2 Q789
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "historical_logs_only",
+  "parent_manifest_sha256": "bab26791f74ee502ae1170d289ee1ef5e925f226d073c760ea14849e16b08230",
+  "parent_verified_files": 20,
+  "requested": 863,
+  "authenticated_logs": 863,
+  "missing_or_changed": 0,
+  "converged_historical": 719,
+  "exact_controls": 2,
+  "parent_stage_rows": 4314,
+  "dominant_window_rows": 4326,
+  "widths": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "stride": 0.005,
+  "access_endpoint": 0.999,
+  "limitations": [
+    "Equal energy progress is not state-space distance.",
+    "Sampled residence estimates assume linear interpolation; step bounds use monotonic energy and printed precision.",
+    "Time bounds conditional on v44 adaptive rule; W4 calibration not validated for W1/W2.",
+    "Last stage ends at numerical termination, not first equality of printed energy.",
+    "Stiffness histories retained but excluded from equilibrium-normalized stages.",
+    "Slow numerical passage is not proof of metastability or physical gates."
+  ]
+}
+SCIENTIFIC_REPORT.md: OK
+adjacent_localization.csv: OK
+csv_dictionary.json: OK
+dominant_windows.csv: OK
+fine_localization.png: OK
+historical_samples.csv.gz: OK
+log_inventory.csv: OK
+missing_logs.csv: OK
+parent_stage_bounds.csv: OK
+parent_stage_geometry.png: OK
+reference_localization.csv: OK
+run_report.json: OK
+scale_persistence.csv: OK
+scientific_summary.json: OK
+stage_residence.csv: OK
+window_residence.csv.gz: OK

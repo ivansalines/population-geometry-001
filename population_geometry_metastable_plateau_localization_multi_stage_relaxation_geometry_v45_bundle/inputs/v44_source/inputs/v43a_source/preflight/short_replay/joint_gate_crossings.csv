@@ -1,0 +1,5 @@
+Winding,Numberline_Q,gate,first_sampled_T,sustained_to_stop_T,terminal_satisfies
+4,216,original_joint_gate,,,False
+4,216,post_force_and_step_energy_gate,,,False
+4,1269,original_joint_gate,,,False
+4,1269,post_force_and_step_energy_gate,,,False

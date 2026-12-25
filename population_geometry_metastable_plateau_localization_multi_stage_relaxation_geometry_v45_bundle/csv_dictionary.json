@@ -1,0 +1,616 @@
+{
+  "parent_stage_bounds.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "p_start",
+      "p_end"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "p_start": {
+        "meaning": "Lower energy-progress endpoint.",
+        "units": "dimensionless or identifier"
+      },
+      "p_end": {
+        "meaning": "Upper energy-progress endpoint; 1 denotes termination for stages.",
+        "units": "dimensionless or identifier"
+      },
+      "step_lo": {
+        "meaning": "Lower interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "step_hi": {
+        "meaning": "Upper interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "step_share_lo": {
+        "meaning": "Conservative lower stage fraction of total updates.",
+        "units": "dimensionless or identifier"
+      },
+      "step_share_hi": {
+        "meaning": "Conservative upper stage fraction of total updates.",
+        "units": "dimensionless or identifier"
+      },
+      "T_est": {
+        "meaning": "Estimated interval duration in numerical relaxation time; historical linear interpolation, exact ledger node difference.",
+        "units": "numerical time"
+      },
+      "T_lo": {
+        "meaning": "Lower interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "T_hi": {
+        "meaning": "Upper interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "T_share_est": {
+        "meaning": "Estimated stage time / estimated total time.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "window_residence.csv.gz": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "width",
+      "p_start"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "mode": {
+        "meaning": "historical = sparse printed samples; exact = accepted-state ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "width": {
+        "meaning": "Window width in normalized energy progress p.",
+        "units": "dimensionless or identifier"
+      },
+      "p_start": {
+        "meaning": "Lower energy-progress endpoint.",
+        "units": "dimensionless or identifier"
+      },
+      "p_end": {
+        "meaning": "Upper energy-progress endpoint; 1 denotes termination for stages.",
+        "units": "dimensionless or identifier"
+      },
+      "p_center": {
+        "meaning": "Midpoint of energy-progress window.",
+        "units": "dimensionless or identifier"
+      },
+      "step_est": {
+        "meaning": "Estimated interval duration in accepted-update count; historical linear interpolation, exact ledger node difference.",
+        "units": "accepted updates"
+      },
+      "step_lo": {
+        "meaning": "Lower interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "step_hi": {
+        "meaning": "Upper interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "T_est": {
+        "meaning": "Estimated interval duration in numerical relaxation time; historical linear interpolation, exact ledger node difference.",
+        "units": "numerical time"
+      },
+      "T_lo": {
+        "meaning": "Lower interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "T_hi": {
+        "meaning": "Upper interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "step_share_access": {
+        "meaning": "Estimated updates in window / updates to p=.999.",
+        "units": "dimensionless or identifier"
+      },
+      "T_share_access": {
+        "meaning": "Estimated numerical time in window / time to p=.999.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "dominant_windows.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "width",
+      "criterion"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "mode": {
+        "meaning": "historical = sparse printed samples; exact = accepted-state ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "width": {
+        "meaning": "Window width in normalized energy progress p.",
+        "units": "dimensionless or identifier"
+      },
+      "p_start": {
+        "meaning": "Lower energy-progress endpoint.",
+        "units": "dimensionless or identifier"
+      },
+      "p_end": {
+        "meaning": "Upper energy-progress endpoint; 1 denotes termination for stages.",
+        "units": "dimensionless or identifier"
+      },
+      "p_center": {
+        "meaning": "Midpoint of energy-progress window.",
+        "units": "dimensionless or identifier"
+      },
+      "step_est": {
+        "meaning": "Estimated interval duration in accepted-update count; historical linear interpolation, exact ledger node difference.",
+        "units": "accepted updates"
+      },
+      "step_lo": {
+        "meaning": "Lower interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "step_hi": {
+        "meaning": "Upper interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "T_est": {
+        "meaning": "Estimated interval duration in numerical relaxation time; historical linear interpolation, exact ledger node difference.",
+        "units": "numerical time"
+      },
+      "T_lo": {
+        "meaning": "Lower interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "T_hi": {
+        "meaning": "Upper interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "step_share_access": {
+        "meaning": "Estimated updates in window / updates to p=.999.",
+        "units": "dimensionless or identifier"
+      },
+      "T_share_access": {
+        "meaning": "Estimated numerical time in window / time to p=.999.",
+        "units": "dimensionless or identifier"
+      },
+      "criterion": {
+        "meaning": "Selection metric: step or T; maximize residence.",
+        "units": "dimensionless or identifier"
+      },
+      "tie_count": {
+        "meaning": "Number of grid windows tied within 1e-10 relative tolerance; first maximum chosen.",
+        "units": "dimensionless or identifier"
+      },
+      "possible_center_min": {
+        "meaning": "Smallest center whose upper duration bound is not below winning lower bound.",
+        "units": "dimensionless or identifier"
+      },
+      "possible_center_max": {
+        "meaning": "Largest such center; range not a confidence interval.",
+        "units": "dimensionless or identifier"
+      },
+      "dominates_disjoint_bounds": {
+        "meaning": "Winning lower duration exceeds all nonoverlapping alternatives upper durations.",
+        "units": "dimensionless or identifier"
+      },
+      "share_total": {
+        "meaning": "Winning estimated duration divided by total duration in same selection metric.",
+        "units": "dimensionless or identifier"
+      },
+      "before_speed_ratio": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "before_speed_ratio_lo": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "before_speed_ratio_hi": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "after_speed_ratio": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "after_speed_ratio_lo": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "after_speed_ratio_hi": {
+        "meaning": "Neighbor speed / winning-window speed for equal energy widths = winner duration / neighbor duration; _lo/_hi conservative bounds; empty if unavailable or denominator zero.",
+        "units": "dimensionless or identifier"
+      },
+      "sample_count_inside": {
+        "meaning": "Count of sampled post-energy nodes within window; not time-weighted.",
+        "units": "dimensionless or identifier"
+      },
+      "energy_drop_window": {
+        "meaning": "Absolute diagnostic-energy change corresponding to window.",
+        "units": "model energy"
+      },
+      "force_median": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      },
+      "force_min": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      },
+      "force_max": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      },
+      "lambda_median": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      },
+      "lambda_min": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      },
+      "lambda_max": {
+        "meaning": "Unweighted sample statistic inside energy window; force is pre-update for historical mode, post-state for exact; lambda only historical. Suffix median/min/max.",
+        "units": "model-dependent"
+      }
+    }
+  },
+  "stage_residence.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "p_start",
+      "p_end"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "mode": {
+        "meaning": "historical = sparse printed samples; exact = accepted-state ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "p_start": {
+        "meaning": "Lower energy-progress endpoint.",
+        "units": "dimensionless or identifier"
+      },
+      "p_end": {
+        "meaning": "Upper energy-progress endpoint; 1 denotes termination for stages.",
+        "units": "dimensionless or identifier"
+      },
+      "step_est": {
+        "meaning": "Estimated interval duration in accepted-update count; historical linear interpolation, exact ledger node difference.",
+        "units": "accepted updates"
+      },
+      "step_lo": {
+        "meaning": "Lower interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "step_hi": {
+        "meaning": "Upper interval bound in accepted-update count.",
+        "units": "accepted updates"
+      },
+      "T_est": {
+        "meaning": "Estimated interval duration in numerical relaxation time; historical linear interpolation, exact ledger node difference.",
+        "units": "numerical time"
+      },
+      "T_lo": {
+        "meaning": "Lower interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      },
+      "T_hi": {
+        "meaning": "Upper interval bound in numerical relaxation time.",
+        "units": "numerical time"
+      }
+    }
+  },
+  "reference_localization.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "width",
+      "criterion"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "width": {
+        "meaning": "Window width in normalized energy progress p.",
+        "units": "dimensionless or identifier"
+      },
+      "criterion": {
+        "meaning": "Selection metric: step or T; maximize residence.",
+        "units": "dimensionless or identifier"
+      },
+      "historical_center": {
+        "meaning": "Winning center from sparse historical log.",
+        "units": "dimensionless or identifier"
+      },
+      "exact_center": {
+        "meaning": "Winning center from dense accepted ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "center_error": {
+        "meaning": "Historical minus exact center.",
+        "units": "dimensionless or identifier"
+      },
+      "historical_share": {
+        "meaning": "Historical winning share of total in criterion units.",
+        "units": "dimensionless or identifier"
+      },
+      "exact_share": {
+        "meaning": "Exact winning share of total in criterion units.",
+        "units": "dimensionless or identifier"
+      },
+      "exact_center_in_possible": {
+        "meaning": "Exact center inside historical possible-center range.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "adjacent_localization.csv": {
+    "key": [
+      "Winding",
+      "mode",
+      "width",
+      "criterion",
+      "Q_left",
+      "Q_right"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "mode": {
+        "meaning": "historical = sparse printed samples; exact = accepted-state ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "width": {
+        "meaning": "Window width in normalized energy progress p.",
+        "units": "dimensionless or identifier"
+      },
+      "criterion": {
+        "meaning": "Selection metric: step or T; maximize residence.",
+        "units": "dimensionless or identifier"
+      },
+      "Q_left": {
+        "meaning": "Lower Q of adjacent pair.",
+        "units": "dimensionless or identifier"
+      },
+      "Q_right": {
+        "meaning": "Higher Q of adjacent pair, exactly Q_left+1.",
+        "units": "dimensionless or identifier"
+      },
+      "delta_center": {
+        "meaning": "Right minus left dominant center.",
+        "units": "dimensionless or identifier"
+      },
+      "delta_share_total": {
+        "meaning": "Right minus left estimated residence share.",
+        "units": "dimensionless or identifier"
+      },
+      "possible_center_disjoint": {
+        "meaning": "Candidate center intervals do not overlap.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "scale_persistence.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "mode",
+      "criterion"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "mode": {
+        "meaning": "historical = sparse printed samples; exact = accepted-state ledger.",
+        "units": "dimensionless or identifier"
+      },
+      "criterion": {
+        "meaning": "Selection metric: step or T; maximize residence.",
+        "units": "dimensionless or identifier"
+      },
+      "center_span": {
+        "meaning": "Max minus min winning center across widths.",
+        "units": "dimensionless or identifier"
+      },
+      "common_window_intersection": {
+        "meaning": "Length of intersection of winning windows across widths.",
+        "units": "dimensionless or identifier"
+      },
+      "all_disjoint_dominance": {
+        "meaning": "All widths satisfy disjoint dominance.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "historical_samples.csv.gz": {
+    "key": [
+      "Winding",
+      "Numberline_Q",
+      "k"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "k": {
+        "meaning": "Printed accepted-step index, 0 initial.",
+        "units": "accepted updates"
+      },
+      "E": {
+        "meaning": "Original printed diagnostic energy token.",
+        "units": "model energy"
+      },
+      "Q": {
+        "meaning": "Original printed charge token.",
+        "units": "model-dependent"
+      },
+      "dt": {
+        "meaning": "Original printed next-proposal step token.",
+        "units": "model-dependent"
+      },
+      "F": {
+        "meaning": "Original printed pre-update normalized residual force token.",
+        "units": "model-dependent"
+      },
+      "lam": {
+        "meaning": "Original printed pre-update Lagrange multiplier token.",
+        "units": "model-dependent"
+      },
+      "relE": {
+        "meaning": "Original printed relative energy decrement token.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "log_inventory.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "sha256": {
+        "meaning": "SHA256 of original log bytes.",
+        "units": "dimensionless or identifier"
+      },
+      "path": {
+        "meaning": "Source path, may be server-local.",
+        "units": "dimensionless or identifier"
+      },
+      "status": {
+        "meaning": "Parsed relaxation termination status.",
+        "units": "dimensionless or identifier"
+      },
+      "archive_match": {
+        "meaning": "v44 archive identity classification.",
+        "units": "dimensionless or identifier"
+      },
+      "samples": {
+        "meaning": "Number of printed samples, including initial and final when available.",
+        "units": "dimensionless or identifier"
+      },
+      "last_step": {
+        "meaning": "Last observed accepted-update count.",
+        "units": "accepted updates"
+      },
+      "source_max_steps_exceeded": {
+        "meaning": "Historical step count exceeds default supplied solver cap.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  },
+  "missing_logs.csv": {
+    "key": [
+      "Winding",
+      "Numberline_Q"
+    ],
+    "generator": "scripts/inspect_population_geometry_v45.py",
+    "missing": "Empty = unavailable/not applicable; no imputation.",
+    "filter": "All authenticated logs for inventory and samples; only archive-matched converged cases for normalized windows/stages; W4 exact controls separate; parent stage bounds directly from v44.",
+    "columns": {
+      "Winding": {
+        "meaning": "Integer winding n.",
+        "units": "dimensionless or identifier"
+      },
+      "Numberline_Q": {
+        "meaning": "Integer charge Q, independent population coordinate.",
+        "units": "dimensionless or identifier"
+      },
+      "reason": {
+        "meaning": "Missing or changed input reason.",
+        "units": "dimensionless or identifier"
+      },
+      "path": {
+        "meaning": "Source path, may be server-local.",
+        "units": "dimensionless or identifier"
+      }
+    }
+  }
+}
