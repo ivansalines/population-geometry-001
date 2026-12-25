@@ -1,0 +1,42 @@
+{
+  "coordinates": 272,
+  "profile_rank": 96,
+  "profile_nullity": 176,
+  "frame_gradient_joint_rank": 272,
+  "exact_profile_and_frame_nullity": 0,
+  "endpoint_gradient_joint_rank": 96,
+  "endpoint_roll_rank_upper_bound": 0,
+  "nonzero_endpoint_gradient_rows": 0,
+  "edges": 12595,
+  "local_edges": 366,
+  "components": 50,
+  "affected_components": 10,
+  "parent_v28_manifest": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+  "parent_v29_manifest": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+  "parent_v28_hashes": 11,
+  "parent_v29_hashes": 11,
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "root_only_exact_rank": 88,
+  "root_only_exact_nullity": 184,
+  "resolved_spaces": [
+    "profile",
+    "root_only"
+  ],
+  "witnesses": 9,
+  "root_replays": 864,
+  "valid_root_replays": 864,
+  "mixed_cells": 350,
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Q is not time; energy graph proxy is metric-dependent, not a physical torsion.",
+    "Ranks of roll operators are numerical tolerance sweeps; exact ranks only for rational constraints.",
+    "Exact root preservation is conditional on valid inherited affine cells and nonzero slopes. Root-only may change profiles and beta.",
+    "Exact frame-gradient silence is sufficient, not necessary, for finite roll invariance.",
+    "Endpoint cancellation is telescopic on contiguous fixed-W components. No bridge across gaps.",
+    "Energy perturbations are not certified solver-admissible; Euclidean coordinate norm.",
+    "Stacked scales are a sensitivity control, not three independent physical observables."
+  ]
+}

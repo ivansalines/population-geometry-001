@@ -1,0 +1,3 @@
+space,exact_rank,dimension,status,smallest_retained,largest_discarded
+profile,96,176,resolved,0.0038595186268838696,4.886081255721801e-16
+root_only,88,184,resolved,0.00035062569371950163,1.1018405906587149e-15

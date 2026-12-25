@@ -1,0 +1,18 @@
+{
+  "coordinates": 272,
+  "profile_rank": 96,
+  "profile_nullity": 176,
+  "frame_gradient_joint_rank": 272,
+  "exact_profile_and_frame_nullity": 0,
+  "endpoint_gradient_joint_rank": 96,
+  "endpoint_roll_rank_upper_bound": 0,
+  "nonzero_endpoint_gradient_rows": 0,
+  "edges": 12595,
+  "local_edges": 366,
+  "components": 50,
+  "affected_components": 10,
+  "parent_v28_manifest": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+  "parent_v29_manifest": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+  "parent_v28_hashes": 11,
+  "parent_v29_hashes": 11
+}
