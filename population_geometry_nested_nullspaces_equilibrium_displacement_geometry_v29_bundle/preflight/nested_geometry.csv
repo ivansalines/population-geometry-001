@@ -1,0 +1,4 @@
+stratum,dimension,projector_idempotence_error,trace,kernel_dimension,exact_rank
+numerator_null_slope_active,36,2.332003105542987e-14,35.99999999999999,260,12
+slope_null_profile_active,48,9.49997699094178e-14,47.999999999999964,224,48
+profile_null,176,1.829514891253436e-14,176.00000000000006,176,96

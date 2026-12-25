@@ -1,0 +1,9 @@
+README.md: OK
+requirements.txt: OK
+scripts/energy_reference_v27.py: OK
+scripts/inspect_population_geometry_v28.py: OK
+scripts/inspect_population_geometry_v29.py: OK
+scripts/parent_reference.py: OK
+scripts/run_on_server.sh: OK
+SELF TEST PASS: exact kernel, planar zero roll, mixed energy surface nonzero roll
+STRUCTURE PASS 272 [12, 48, 96] [36, 48, 176]

@@ -1,0 +1,47 @@
+README.md: OK
+requirements.txt: OK
+scripts/energy_reference_v27.py: OK
+scripts/inspect_population_geometry_v28.py: OK
+scripts/inspect_population_geometry_v29.py: OK
+scripts/parent_reference.py: OK
+scripts/run_on_server.sh: OK
+SELF TEST PASS: exact kernel, planar zero roll, mixed energy surface nonzero roll
+STRUCTURE PASS 272 [12, 48, 96] [36, 48, 176]
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "parent_manifest": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+  "parent_hashes_verified": 11,
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "coordinates": 272,
+  "exact_ranks": [
+    12,
+    48,
+    96
+  ],
+  "stratum_dimensions": [
+    36,
+    48,
+    176
+  ],
+  "witnesses": 4,
+  "root_replays": 192,
+  "valid_root_replays": 163,
+  "energy_flag_edges": 12595,
+  "local_flag_edges": 366,
+  "full_root_jacobian_spectral_norm": 1610177582.7702203,
+  "energy_graph_scales": [
+    16,
+    1195,
+    686.78418432831
+  ],
+  "python": "3.13.18 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "limitations": [
+    "Raw fixed-cell local root geometry; no global or solver-admissibility certificate",
+    "Orthogonal strata and sensitivities use Euclidean coordinate metric; witnesses are exact kernel but approximately in the selected orthogonal stratum",
+    "Energy flag is explicitly a graph-frame proxy in scaled W,Q,E space, not assumed identical to historical plotted flag or physical torsion; Q is not time",
+    "Signed roll is metric and orientation dependent; three energy scales tested; small differences may reach floating resolution",
+    "No bridge across missing nodes; branch/component/eligibility restricted; kappa unchanged"
+  ]
+}
