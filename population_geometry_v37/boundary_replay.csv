@@ -1,0 +1,17 @@
+h,witness,amplitude,sign,boundary_normal_max
+1,root_boundary_locked__interior_redistribution_strong,1e-08,-1,0.0
+2,root_boundary_locked__interior_redistribution_strong,1e-08,-1,7.255307465925398e-13
+1,root_boundary_locked__interior_redistribution_strong,1e-08,1,0.0
+2,root_boundary_locked__interior_redistribution_strong,1e-08,1,7.255307465925398e-13
+1,root_boundary_locked__interior_redistribution_strong,1e-06,-1,0.0
+2,root_boundary_locked__interior_redistribution_strong,1e-06,-1,7.255768208480617e-11
+1,root_boundary_locked__interior_redistribution_strong,1e-06,1,0.0
+2,root_boundary_locked__interior_redistribution_strong,1e-06,1,7.255762657365494e-11
+1,root_boundary_locked__interior_redistribution_weak,1e-08,-1,0.0
+2,root_boundary_locked__interior_redistribution_weak,1e-08,-1,3.0607072432076166e-11
+1,root_boundary_locked__interior_redistribution_weak,1e-08,1,0.0
+2,root_boundary_locked__interior_redistribution_weak,1e-08,1,3.0607072432076166e-11
+1,root_boundary_locked__interior_redistribution_weak,1e-06,-1,0.0
+2,root_boundary_locked__interior_redistribution_weak,1e-06,-1,3.060712128188925e-09
+1,root_boundary_locked__interior_redistribution_weak,1e-06,1,0.0
+2,root_boundary_locked__interior_redistribution_weak,1e-06,1,3.060712128188925e-09

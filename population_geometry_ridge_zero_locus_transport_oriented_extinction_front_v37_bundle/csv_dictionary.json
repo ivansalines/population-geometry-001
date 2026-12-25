@@ -1,0 +1,281 @@
+{
+  "generator": "scripts/inspect_population_geometry_v37.py",
+  "missing": "Blank numeric fields indicate undefined/not applicable; blank witness means nominal. IDs are local to the stated configuration. All measures are discrete diagnostic only.",
+  "tables": {
+    "boundary_replay.csv": {
+      "key_columns": [
+        "h",
+        "witness",
+        "amplitude",
+        "sign"
+      ],
+      "columns": {
+        "h": "Normal stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "boundary_normal_max": "Maximum absolute componentwise change of original boundary node unit normals for given h; h2 boundary differs."
+      }
+    },
+    "edge_prediction.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t_to",
+        "W",
+        "Q",
+        "edge"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t_from": "Previous sampled area weight.",
+        "t_to": "Current sampled area weight.",
+        "W": "Lower-left derivative square winding key.",
+        "Q": "Lower-left derivative square charge key.",
+        "edge": "Crossed edge ID (pair of local derivative-node indices), within fixed support.",
+        "actual_dW": "Actual interpolated crossing displacement in raw winding units.",
+        "actual_dQ": "Actual interpolated crossing displacement in raw Q units.",
+        "predicted_dW": "First-order crossing displacement predicted from analytic t derivative, raw winding units.",
+        "predicted_dQ": "First-order crossing displacement predicted from analytic t derivative, raw Q units.",
+        "normalized_chart_error": "Euclidean norm of actual minus predicted displacement in normalized chart coordinates."
+      }
+    },
+    "front_summary.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "squares": "Count of complete derivative squares.",
+        "ridge": "Count of eligible two-crossing ridge squares.",
+        "tracks": "Connected components of crossed-edge segment graph.",
+        "boundary_endpoints": "Count of crossed edges with only one incident complete derivative square.",
+        "lost": "Count of previous ridge squares now not ridge; zero first sample.",
+        "gained": "Count of previous nonridge squares now ridge; zero first sample.",
+        "vacated_no_crossing": "Previously lost, not yet regained squares currently with no-crossing exclusive status.",
+        "median_metric_speed": "Median absolute local normal speed at chord midpoint in normalized intrinsic length per unit t.",
+        "median_abs_field_term": "Median absolute field part of S_t.",
+        "median_abs_eigenline_term": "Median absolute eigenline part of S_t.",
+        "median_edge_prediction_error": "Median first-order edge displacement error in normalized chart units; missing at first sample or no matches."
+      }
+    },
+    "parent_count_checks.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "parent_count": "v36 nominal ridge count at identical parameters.",
+        "count": "v37 current ridge count; asserted equal."
+      }
+    },
+    "reopening_probe.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "W",
+        "Q",
+        "loss_t",
+        "kind",
+        "t",
+        "return_t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "W": "Lower-left derivative square winding key.",
+        "Q": "Lower-left derivative square charge key.",
+        "loss_t": "First sampled weight of most recent ridge loss in this square.",
+        "return_t": "Sampled forward reappearance weight, only for forward_reappearance.",
+        "kind": "vacated_no_crossing (clearance probe) or forward_reappearance (extractor regains eligibility).",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "elapsed_t": "Current weight minus most recent loss weight; not physical time.",
+        "clearance": "Signed bracket clearance max(min S,-max S)/max abs S, dimensionless; positive=no bracket.",
+        "backward_corner_zero_estimate": "Minimum positive S_i/S_ti at aligned corners, dimensionless local first-order decrement in t; not an actual reopening threshold."
+      }
+    },
+    "reverse_controls.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "status_changes": "Count of square status discrepancies on identical-state reverse reevaluation.",
+        "max_gauge_aligned_S_difference": "Maximum absolute difference of directional derivatives after aligning local eigenvectors to forward evaluation."
+      }
+    },
+    "root_replay.csv": {
+      "key_columns": [
+        "witness",
+        "amplitude",
+        "sign",
+        "W_lo",
+        "W_hi",
+        "q_stride",
+        "method"
+      ],
+      "columns": {
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "W_lo": "Lower inherited winding of affine case.",
+        "W_hi": "Upper inherited winding of affine case.",
+        "q_stride": "Inherited Q stencil stride.",
+        "method": "Inherited affine profile method.",
+        "all_nine_roots_exact": "Boolean: all nine rational root differences exactly zero.",
+        "beta_change_exact": "Exact rational difference of beta, serialized as string."
+      }
+    },
+    "square_events.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t_to",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t_from": "Previous sampled area weight.",
+        "t_to": "Current sampled area weight.",
+        "W": "Lower-left derivative square winding key.",
+        "Q": "Lower-left derivative square charge key.",
+        "from_status": "Previous exclusive v36 extraction status.",
+        "to_status": "Current exclusive v36 extraction status.",
+        "clearance": "Signed bracket clearance max(min S,-max S)/max abs S, dimensionless; positive=no bracket.",
+        "concavity_margin": "Minimum over corners of -lambda_min minus strength threshold (raw whitened Hessian units).",
+        "eigengap_margin": "Minimum over corners of eigenvalue gap minus relative threshold (raw whitened Hessian units)."
+      }
+    },
+    "track_overlap.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t",
+        "track"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "track": "Component index local to current t, not persistent ID.",
+        "segments": "Number of segments in current component.",
+        "boundary_endpoints": "Count of crossed edges with only one incident complete derivative square.",
+        "W_min": "Minimum raw lower-left square winding key.",
+        "W_max": "Maximum raw lower-left square winding key.",
+        "Q_min": "Minimum raw lower-left square Q key.",
+        "Q_max": "Maximum raw lower-left square Q key.",
+        "previous_overlap_tracks": "Count of previous components sharing at least one square.",
+        "previous_adjacent_tracks": "Count of previous components with square overlap or axial one-cell adjacency.",
+        "max_overlap": "Maximum shared square count with a single previous component."
+      }
+    },
+    "zero_segments.csv": {
+      "key_columns": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "amplitude",
+        "sign",
+        "t",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": "Graph height multiplier, dimensionless; inverse old energy divisor factor.",
+        "h": "Normal stencil radius in grid units.",
+        "r": "Hessian stencil radius in grid units.",
+        "witness": "Exact v33 witness identifier; blank nominal.",
+        "amplitude": "Positive energy perturbation magnitude in original energy units.",
+        "sign": "Perturbation sign -1/+1; zero nominal.",
+        "t": "Dimensionless area-weight parameter, not time.",
+        "W": "Lower-left derivative square winding key.",
+        "Q": "Lower-left derivative square charge key.",
+        "W_mid": "Raw winding coordinate of segment chord midpoint (cell centers +0.5).",
+        "Q_mid": "Raw Q coordinate of segment chord midpoint (cell centers +0.5).",
+        "edge0": "First crossed edge: pair of derivative-node indices local to this support.",
+        "edge1": "Second crossed edge, same convention.",
+        "boundary_endpoints": "Count of crossed edges with only one incident complete derivative square.",
+        "S_mid": "Bilinear directional derivative at chord midpoint; local eigenline sign gauge.",
+        "S_mid_relative": "Absolute S_mid divided by maximum absolute corner S; interpolation residual.",
+        "grad_metric_norm": "Norm of bilinear S gradient in interpolated inverse graph metric.",
+        "S_t_field": "Bilinear field derivative contribution to S_t, local gauge.",
+        "S_t_eigenline": "Bilinear eigenline derivative contribution to S_t, local gauge.",
+        "S_t_total": "Sum of field and eigenline contributions to S_t.",
+        "velocity_W": "Gauge-invariant approximate normal velocity winding component, raw grid units per t.",
+        "velocity_Q": "Gauge-invariant approximate normal velocity Q component, raw grid units per t.",
+        "metric_speed": "Magnitude of normal velocity in normalized metric length per t.",
+        "concavity_margin": "Minimum over corners of -lambda_min minus strength threshold (raw whitened Hessian units).",
+        "eigengap_margin": "Minimum over corners of eigenvalue gap minus relative threshold (raw whitened Hessian units)."
+      }
+    }
+  }
+}
