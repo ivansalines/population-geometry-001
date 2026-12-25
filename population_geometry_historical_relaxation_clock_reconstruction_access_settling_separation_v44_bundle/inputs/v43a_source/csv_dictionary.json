@@ -1,0 +1,92 @@
+{
+  "scope": "v43a",
+  "keys": [
+    "Winding",
+    "Numberline_Q"
+  ],
+  "units": "Numerical solver flow time; force and energy use original solver normalization; no SI calibration. Blank means undefined/not applicable. Ratios low-Q/high-Q.",
+  "files": {
+    "ledgers/Wn_Qq.csv.gz": {
+      "attempt_index": "0 initial state then consecutive attempted updates",
+      "accepted": "1 applied update; 0 initial/rejected",
+      "dt_used": "attempted dt before adaptation, zero initial; sum accepted only",
+      "force_norm": "post-update normalized force norm, retained on rejection",
+      "energy": "post-update diagnostic energy, retained on rejection",
+      "force_pre": "force of state before attempted update",
+      "lambda_pre": "Lagrange multiplier of state before update",
+      "relE": "absolute relative energy change of accepted update; blank otherwise",
+      "trial_energy": "energy of trial state, including rejected trials; blank initial",
+      "backtracks_before_accept": "number of failed trials before this accepted update; blank otherwise"
+    },
+    "ledger_clock.csv": {
+      "attempts": "all attempts",
+      "accepted_steps": "applied updates",
+      "rejected_steps": "failed trials",
+      "T_termination": "sum accepted dt",
+      "T_equilibrium": "T_termination only for original Converged status",
+      "mean_dt": "T_termination/accepted_steps",
+      "min_dt": "minimum accepted dt",
+      "max_dt": "maximum accepted dt",
+      "force_initial": "initial projected residual norm",
+      "force_final": "final state projected residual norm",
+      "energy_initial": "initial energy",
+      "energy_final": "final energy",
+      "force_increase_count": "accepted transitions where post residual grows",
+      "energy_increase_count": "accepted transitions with energy increase",
+      "terminal_type": "Converged/Stiffness/Other",
+      "termination_reason": "branch label",
+      "archive_terminal_match": "same class, Step and rounded numeric outputs under stated tolerances; not identity proof",
+      "historical_force_pre": "force evaluated before last update as in historical print (current force at stiffness)",
+      "force_post": "force evaluated on actual final state",
+      "reported_dt": "dt reported by original branch",
+      "archived_steps": "v43 reference Step",
+      "archived_dt": "v43 reference dt",
+      "archived_energy": "v43 reference E",
+      "archived_force": "v43 reference force",
+      "terminal_Q": "charge of final state",
+      "wall_seconds": "elapsed computational seconds, not numerical flow clock"
+    },
+    "force_crossings.csv": {
+      "level": "relative fraction or absolute force gate",
+      "threshold": "force threshold",
+      "first_sampled_T": "first accepted-state time satisfying <= threshold, including initial state",
+      "sustained_to_stop_T": "first sample of final contiguous below-threshold suffix",
+      "first_sampled_lower_T": "preceding time sample (zero for initial)",
+      "force_gate_not_full_admissibility": "always true"
+    },
+    "joint_gate_crossings.csv": {
+      "gate": "original pre-force and relE or post-force and relE, strict inequalities",
+      "first_sampled_T": "first accepted update end time satisfying gate",
+      "sustained_to_stop_T": "start of final contiguous satisfying suffix",
+      "terminal_satisfies": "last accepted update meets gate"
+    },
+    "relaxation_rates.csv": {
+      "fraction_start": "lower clock fraction",
+      "fraction_end": "upper clock fraction",
+      "T_start": "window lower time",
+      "T_end": "window upper time",
+      "gamma_secant": "negative log-force secant per flow time",
+      "gamma_fit": "negative fitted log-force slope",
+      "fit_r2": "fit goodness; blank if undefined",
+      "positive_force_interval": "true if log is defined throughout interpolation support"
+    },
+    "pair_clock_comparison.csv": {
+      "pair_id": "v43 pair key",
+      "Winding": "fixed winding",
+      "Q_low_side": "low Q endpoint",
+      "Q_high_side": "high Q endpoint",
+      "stratum": "selection stratum",
+      "status": "missing_ledger/nonconverged_endpoint/archive_terminal_match/new_protocol_only",
+      "accepted_ratio": "N_low/N_high",
+      "mean_dt_ratio": "mean dt_low/mean dt_high",
+      "time_ratio": "T_low/T_high",
+      "identity_residual": "abs(time_ratio-accepted_ratio*mean_dt_ratio)",
+      "more_steps_less_time": "opposite ordering of accepted count and flow time in either direction",
+      "low_more_steps_less_time": "low side has more accepted steps and shorter duration",
+      "archived_proxy_ratio": "archived Step*dt low/high"
+    },
+    "missing_cases.csv": {
+      "reason": "missing complete ledger or zero accepted updates"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "terminal_type": "Converged",
+  "terminal_step": 115260,
+  "terminal_dt_reported": 0.001267541773281964,
+  "historical_terminal_force_pre": 4.999301276460237e-08,
+  "terminal_energy": 541.6716003615796,
+  "termination_reason": "original_gate",
+  "terminal_force": 4.998007634309242e-08,
+  "terminal_Q": 1268.9999999999998,
+  "attempt_count": 115860,
+  "accepted_count": 115260,
+  "complete": true,
+  "step_semantics": "accepted_count",
+  "dt_semantics": "accepted_update_size",
+  "initial_state_sha256": "a73dd4232f5b6e935498c4e258e227a4f4561a7eb9555a50775382a0ba007e74",
+  "ledger_sha256": "a9fba5e6b0118253ce83c46d5095788ea20ba5b1ccc8abe95f3dc96a6f6ec5ab",
+  "Winding": 4,
+  "Numberline_Q": 1269,
+  "force_gate": 5e-08,
+  "protocol_sha256": "ea74899ac4384821858e7a8c40ddd4dfae7ab8aba3191eccb8d264f719159746",
+  "solver_sha256": "8cf16e62cbfb6049fb72e985df4ca556ffa3b4ab6696fca2724b47ef35e36d28",
+  "wall_seconds": 4613.411031006835
+}

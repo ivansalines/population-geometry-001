@@ -1,0 +1,32 @@
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=5.000e-03
+ step=     1  E=1.540907839868e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=5.000e-03  relΔE=8.190e-04  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=5.000e-03
+ step=     1  E=1.540907839868e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=5.000e-03  relΔE=8.190e-04  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+PARITY PASS short accepted 60 attempts 63 terminal Other
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Converged (aggressive): step=1, E=1.542145499845e+02, Q=2.160000000000e+02, dt=1.000e-04, ||F||=3.428e-01
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Converged (aggressive): step=1, E=1.542145499845e+02, Q=2.160000000000e+02, dt=1.000e-04, ||F||=3.428e-01
+PARITY PASS convergence_branch accepted 1 attempts 1 terminal Converged
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-08
+  !! dt è sceso sotto dt_min, mi fermo (stiffness).
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-08
+  !! dt è sceso sotto dt_min, mi fermo (stiffness).
+PARITY PASS stiffness_branch accepted 0 attempts 0 terminal Stiffness
+V43A SELF TEST PASS

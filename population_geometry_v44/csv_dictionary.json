@@ -1,0 +1,307 @@
+{
+  "schema_version": "v44",
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "global_units": "Q, energy and force in supplied model units; T is numerical accepted-flow time, never physical soliton time. Steps and winding are integers.",
+  "files": {
+    "adjacent_profiles.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Q_left",
+        "Q_right",
+        "fraction"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Q_left": "Lower Q of adjacent pair.",
+        "Q_right": "Higher Q of adjacent pair.",
+        "fraction": "Fraction p of each case’s own total diagnostic energy decrease.",
+        "delta_access": "Right minus left access estimate (numerical flow time).",
+        "delta_settling": "Right minus left settling estimate (numerical flow time).",
+        "delta_chi": "Right minus left settling/access ratio."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "calibration_blocks.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Numberline_Q",
+        "step_start",
+        "step_end"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "step_start": "Accepted-step index at beginning of interval.",
+        "step_end": "Accepted-step index at end of interval.",
+        "T_exact": "Sum of actual accepted step sizes (numerical flow-time units).",
+        "T_trapezoid": "Trapezoid of reported proposals against step count (numerical flow-time units).",
+        "T_geometric": "Geometric mean of endpoint proposals times step gap (numerical flow-time units).",
+        "T_envelope_geometric": "Geometric mean of conditional interval bounds (numerical flow-time units).",
+        "T_lower": "Conditional lower bound (numerical flow-time units).",
+        "T_upper": "Conditional upper bound (numerical flow-time units)."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "clock_calibration.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Numberline_Q",
+        "method"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "method": "Uncorrected trapezoid, endpoint geometric, envelope geometric, or raw leave-one-case-out scaled trapezoid.",
+        "training_key": "Other reference winding:Q used for scaling, blank for uncorrected.",
+        "T_exact": "Sum of actual accepted step sizes (numerical flow-time units).",
+        "T_est": "Method-specific estimate (numerical flow-time units).",
+        "relative_error": "T_est/T_exact - 1; signed dimensionless.",
+        "block_median_abs_relative_error": "Median of absolute interval-relative errors.",
+        "block_p95_abs_relative_error": "95th percentile of absolute interval-relative errors.",
+        "T_lower": "Conditional lower bound (numerical flow-time units).",
+        "T_upper": "Conditional upper bound (numerical flow-time units).",
+        "blocks": "Number of reference sample intervals.",
+        "contained_blocks": "Count of exact intervals inside conditional envelope."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "duplicate_logs.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "path",
+        "reason"
+      ],
+      "columns": {
+        "path": "Input path as seen by executing machine.",
+        "sha256": "SHA256 of duplicate log bytes.",
+        "reason": "Human-readable rejection/duplication reason."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "energy_crossings.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "log_id",
+        "fraction"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "log_id": "SHA256 of original log bytes.",
+        "log_status": "Relaxation-phase status; Converged, Stiffness, MaxSteps or Unknown.",
+        "archive_match": "Archive endpoint comparison: MATCH_PRINTED only for converged matching step, status and printed E,Q,dt,F; STATUS_ONLY for nonconverged; other codes indicate mismatch.",
+        "estimate_method": "Holdout scale for exact W4 reference or exploratory mean two-case scale for unseen logs; per-block clipping to bounds.",
+        "fraction": "Fraction p of each case’s own total diagnostic energy decrease.",
+        "step_lower": "Lower accepted step bracket for energy threshold crossing.",
+        "step_upper": "Upper accepted step bracket for energy threshold crossing.",
+        "T_access_est": "Time from initialization to specified own energy-drop fraction; exploratory estimate (numerical flow-time units).",
+        "T_access_lo": "Time from initialization to specified own energy-drop fraction; conditional lower bound (numerical flow-time units).",
+        "T_access_hi": "Time from initialization to specified own energy-drop fraction; conditional upper bound (numerical flow-time units).",
+        "T_settling_est": "Remaining time from energy access to converged termination; exploratory estimate (numerical flow-time units).",
+        "T_settling_lo": "Remaining time from energy access to converged termination; conditional lower bound (numerical flow-time units).",
+        "T_settling_hi": "Remaining time from energy access to converged termination; conditional upper bound (numerical flow-time units).",
+        "chi_est": "T_settling/T_access (dimensionless); exploratory estimate.",
+        "chi_lo": "T_settling/T_access (dimensionless); conditional lower bound.",
+        "chi_hi": "T_settling/T_access (dimensionless); conditional upper bound.",
+        "T_access_exact": "Time from initialization to specified own energy-drop fraction; dense accepted-ledger measurement (numerical flow-time units).",
+        "T_settling_exact": "Remaining time from energy access to converged termination; dense accepted-ledger measurement (numerical flow-time units).",
+        "chi_exact": "T_settling/T_access (dimensionless); dense accepted-ledger measurement.",
+        "exact_inside_bounds": "Dense reference access inside conditional bracket (boolean)."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "feature_extrema.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Numberline_Q",
+        "fraction",
+        "observable"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "fraction": "Fraction p of each case’s own total diagnostic energy decrease.",
+        "observable": "T_access, T_settling or chi.",
+        "kind": "Comparison stratum or local extremum kind, per file.",
+        "conditional_order_resolved": "Boolean: extremum remains strict under disjoint conditional bounds."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "feature_profiles.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Numberline_Q",
+        "fraction"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "Type": "Archived v42 status, not a new convergence classification.",
+        "Step": "Archived v42 step field.",
+        "peak_Q": "Q of maximum Step among converged cases for given winding.",
+        "peak_run_low": "Low-Q endpoint of contiguous converged run containing peak.",
+        "peak_run_high": "High-Q endpoint of contiguous converged run containing peak.",
+        "run_minimum_step_Q": "Min Step Q within peak-bearing converged run.",
+        "prepeak_minimum_step_Q": "Min Step Q among converged cases at/before peak.",
+        "first_postpeak_control_Q": "First later converged Q for W1, blank if not selected.",
+        "offset_from_peak": "Q minus peak_Q (signed).",
+        "offset_from_minimum": "Q minus run_minimum_step_Q (signed).",
+        "priority": "1 for priority target, 0 otherwise.",
+        "region": "Peak-bearing run, earlier fragmented/exterior, or postpeak/exterior.",
+        "fraction": "Fraction p of each case’s own total diagnostic energy decrease.",
+        "log_count": "Number of distinct parsed logs for this key.",
+        "coverage": "MATCHED_CONVERGED, OBSERVED_NO_MATCHED_ACCESS, or MISSING_LOG.",
+        "T_access_est": "Time from initialization to specified own energy-drop fraction; exploratory estimate (numerical flow-time units).",
+        "T_access_lo": "Time from initialization to specified own energy-drop fraction; conditional lower bound (numerical flow-time units).",
+        "T_access_hi": "Time from initialization to specified own energy-drop fraction; conditional upper bound (numerical flow-time units).",
+        "T_settling_est": "Remaining time from energy access to converged termination; exploratory estimate (numerical flow-time units).",
+        "T_settling_lo": "Remaining time from energy access to converged termination; conditional lower bound (numerical flow-time units).",
+        "T_settling_hi": "Remaining time from energy access to converged termination; conditional upper bound (numerical flow-time units).",
+        "chi_est": "T_settling/T_access (dimensionless); exploratory estimate.",
+        "chi_lo": "T_settling/T_access (dimensionless); conditional lower bound.",
+        "chi_hi": "T_settling/T_access (dimensionless); conditional upper bound."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "force_crossings.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "log_id",
+        "threshold"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "log_id": "SHA256 of original log bytes.",
+        "log_status": "Relaxation-phase status; Converged, Stiffness, MaxSteps or Unknown.",
+        "archive_match": "Archive endpoint comparison: MATCH_PRINTED only for converged matching step, status and printed E,Q,dt,F; STATUS_ONLY for nonconverged; other codes indicate mismatch.",
+        "estimate_method": "Holdout scale for exact W4 reference or exploratory mean two-case scale for unseen logs; per-block clipping to bounds.",
+        "threshold": "Strict force residual threshold (normalized model force units).",
+        "first_sample_step": "First observed report index k with printed pre-force below threshold.",
+        "first_sample_T_est": "Time of first sampled pre-force below threshold; exploratory estimate (numerical flow-time units).",
+        "first_sample_T_lo": "Time of first sampled pre-force below threshold; conditional lower bound (numerical flow-time units).",
+        "first_sample_T_hi": "Time of first sampled pre-force below threshold; conditional upper bound (numerical flow-time units).",
+        "persistent_sample_step": "First index k of terminal all-below observed sample suffix, not continuous residence.",
+        "persistent_sample_T_est": "Time of first sampled pre-force in terminal all-below sample suffix; exploratory estimate (numerical flow-time units).",
+        "persistent_sample_T_lo": "Time of first sampled pre-force in terminal all-below sample suffix; conditional lower bound (numerical flow-time units).",
+        "persistent_sample_T_hi": "Time of first sampled pre-force in terminal all-below sample suffix; conditional upper bound (numerical flow-time units).",
+        "sampled_delay_est": "Estimated time between first below-threshold sample and terminal all-below observed suffix.",
+        "certain_below_samples": "Count where entire force rounding interval below threshold.",
+        "certain_above_samples": "Count where entire force rounding interval at or above threshold.",
+        "rounding_ambiguous_samples": "Count of remaining finite force observations overlapping threshold.",
+        "first_exact_T": "First accepted state below force threshold (dense, includes initial).",
+        "persistent_exact_T": "First accepted state of terminal all-below dense suffix (through observed end only).",
+        "exact_delay": "Dense accepted-state persistent minus first below-threshold time through end of run."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "historical_cases.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "log_id"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "log_id": "SHA256 of original log bytes.",
+        "log_status": "Relaxation-phase status; Converged, Stiffness, MaxSteps or Unknown.",
+        "archive_match": "Archive endpoint comparison: MATCH_PRINTED only for converged matching step, status and printed E,Q,dt,F; STATUS_ONLY for nonconverged; other codes indicate mismatch.",
+        "estimate_method": "Holdout scale for exact W4 reference or exploratory mean two-case scale for unseen logs; per-block clipping to bounds.",
+        "path": "Input path as seen by executing machine.",
+        "sample_count": "Number of retained samples including initial and terminal if present.",
+        "last_observed_step": "Accepted step index of last log sample, not necessarily actual termination.",
+        "archive_step": "Step as archived in v42; nonconverged may be last report.",
+        "archive_type": "v42 Type label.",
+        "initial_energy": "Initial diagnostic energy (model units).",
+        "last_energy": "Diagnostic energy of last observed state (model units).",
+        "last_force_pre": "Last reported normalized projected force, evaluated before last reported update.",
+        "last_dt_proposed": "Last reported proposed next step, not necessarily used size.",
+        "T_observed_trap": "Total clock to last recorded sample; uncorrected trapezoid estimate (numerical flow-time units).",
+        "T_observed_est": "Total clock to last recorded sample; exploratory estimate (numerical flow-time units).",
+        "T_observed_lo": "Total clock to last recorded sample; conditional lower bound (numerical flow-time units).",
+        "T_observed_hi": "Total clock to last recorded sample; conditional upper bound (numerical flow-time units).",
+        "T_observed_exact": "Total clock to last recorded sample; dense accepted-ledger measurement (numerical flow-time units).",
+        "exact_printed_replay_match": "Boolean: all retained printed samples match dense reference at printed precision.",
+        "sampled_energy_monotone": "Boolean: no energy increase forced by adjacent printed rounding intervals.",
+        "source_max_steps_exceeded": "Last observed step exceeds original supplied max_steps 1e6.",
+        "max_sample_gap": "Largest gap in accepted step indices.",
+        "clock_scope": "Termination for converged logs, otherwise last_observed_sample_only."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "pair_comparison.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "kind",
+        "Winding_a",
+        "Q_a",
+        "Winding_b",
+        "Q_b",
+        "fraction"
+      ],
+      "columns": {
+        "kind": "Comparison stratum or local extremum kind, per file.",
+        "Winding_a": "First population winding.",
+        "Q_a": "First Q.",
+        "Winding_b": "Second population winding.",
+        "Q_b": "Second Q.",
+        "fraction": "Fraction p of each case’s own total diagnostic energy decrease.",
+        "step_a": "First case total accepted steps.",
+        "step_b": "Second case total accepted steps.",
+        "T_access_a": "Estimated access time for case a.",
+        "T_access_b": "Estimated access time for case b.",
+        "T_total_a": "Estimated total duration for case a.",
+        "T_total_b": "Estimated total duration for case b.",
+        "chi_a": "Estimated settling/access ratio for case a.",
+        "chi_b": "Estimated settling/access ratio for case b.",
+        "access_order_bound": "a_first/b_first if access envelopes disjoint, otherwise unresolved.",
+        "total_order_bound": "a_first/b_first if total-time envelopes disjoint, otherwise unresolved.",
+        "more_steps_faster_access_est": "True if step-order and estimated access-time order strictly oppose.",
+        "T_access_exact_a": "Dense measured access time for case a.",
+        "T_access_exact_b": "Dense measured access time for case b.",
+        "more_steps_faster_access_exact": "True if step-order and dense measured access-time order strictly oppose."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "population_feature_targets.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "Winding",
+        "Numberline_Q"
+      ],
+      "columns": {
+        "Winding": "Inferred winding n from initial energy fingerprint (dimensionless integer).",
+        "Numberline_Q": "Population Q coordinate / charge target (model units; integer).",
+        "Type": "Archived v42 status, not a new convergence classification.",
+        "Step": "Archived v42 step field.",
+        "peak_Q": "Q of maximum Step among converged cases for given winding.",
+        "peak_run_low": "Low-Q endpoint of contiguous converged run containing peak.",
+        "peak_run_high": "High-Q endpoint of contiguous converged run containing peak.",
+        "run_minimum_step_Q": "Min Step Q within peak-bearing converged run.",
+        "prepeak_minimum_step_Q": "Min Step Q among converged cases at/before peak.",
+        "first_postpeak_control_Q": "First later converged Q for W1, blank if not selected.",
+        "offset_from_peak": "Q minus peak_Q (signed).",
+        "offset_from_minimum": "Q minus run_minimum_step_Q (signed).",
+        "priority": "1 for priority target, 0 otherwise.",
+        "region": "Peak-bearing run, earlier fragmented/exterior, or postpeak/exterior."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    },
+    "rejected_logs.csv": {
+      "generator": "scripts/inspect_population_geometry_v44.py",
+      "keys": [
+        "path"
+      ],
+      "columns": {
+        "path": "Input path as seen by executing machine.",
+        "reason": "Human-readable rejection/duplication reason."
+      },
+      "missing": "Empty cells mean unavailable/not applicable, never zero. Empty tables retain headers. Keys describe intended row identity within run; repeated source paths may appear in duplicate/rejection catalog."
+    }
+  }
+}

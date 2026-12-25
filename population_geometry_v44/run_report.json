@@ -1,0 +1,41 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "historical_logs_only_no_solver",
+  "parent_v43a_verified_files": 13,
+  "parent_v42_verified_subset": 1,
+  "population_rows": 144000,
+  "logs_parsed": 863,
+  "archive_matched": 719,
+  "exact_reference_cases": 2,
+  "rejected_logs": 0,
+  "duplicate_entries": 1,
+  "unique_matched_keys": 719,
+  "calibration_scale": 0.9049192532316388,
+  "calibration_scales": {
+    "4:1269": 0.9047645459174759,
+    "4:216": 0.9050739605458018
+  },
+  "calibration_blocks": 586,
+  "target_rows": 861,
+  "priority_targets": 67,
+  "target_logs_present": 861,
+  "energy_rows": 3595,
+  "feature_profile_rows": 4305,
+  "feature_extrema_rows": 4176,
+  "force_rows": 6041,
+  "pair_rows": 5230,
+  "growth_rule": {
+    "period": 50,
+    "growth": 1.2,
+    "cap": null,
+    "floor": null,
+    "max_gap": 5000
+  },
+  "limitations": [
+    "Clock bounds conditional on growth only at specified accepted-step multiples, no unmodeled increase and printed rounding. Not statistical confidence intervals. Historical protocol may differ; exceeding source max_steps is flagged.",
+    "Calibration uses only two W4 references; transfer to W1/W2 not validated. Calibrated point estimates are exploratory.",
+    "Energy fraction is relative to each matched terminal energy, not equal absolute energy or state distance.",
+    "Force observations are pre-update; sparse first and persistent crossings cannot certify true crossings or uninterrupted residence. Nonconverged clocks end at last observed sample.",
+    "No physical time, gate dynamics or causal mechanism established."
+  ]
+}

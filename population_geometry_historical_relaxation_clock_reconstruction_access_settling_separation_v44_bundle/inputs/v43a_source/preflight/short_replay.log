@@ -1,0 +1,29 @@
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+CASE W4_Q216 Other accepted 3 attempts 3
+
+=== Aggressive relaxation to Q = 1269 ===
+Initial: E=8.280133259132e+02, Q=1.269000000000e+03, dt=1.000e-04
+ step=     1  E=8.279841325548e+02  Q=1.269000000000e+03  λ=1.331926e+00  dt=1.000e-04  relΔE=3.526e-05  ||F||=4.801e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+CASE W4_Q1269 Other accepted 3 attempts 3
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "completed": 2,
+  "archive_terminal_matches": 0,
+  "converged": 0,
+  "paired_converged": 0,
+  "paired_archive_terminal_matches": 0,
+  "inversions_new_replays": 0,
+  "inversions_archive_terminal_matches": 0,
+  "limitations": [
+    "Supplied source has n=1 CLI; external historical launch protocol not established. Set n explicitly and use fresh Gaussian initial conditions.",
+    "Terminal agreement is diagnostic, not proof of trajectory identity.",
+    "Flow clock, not physical soliton time. Q is normalized each update. Force is projected stationarity residual.",
+    "Energy diagnostic central differences and conservative functional derivative are distinct discrete stencils. No exact discrete energy-gradient identity asserted.",
+    "Original stop gate preserved; logged force refers to pre-update state; post-update force separately measured."
+  ]
+}
