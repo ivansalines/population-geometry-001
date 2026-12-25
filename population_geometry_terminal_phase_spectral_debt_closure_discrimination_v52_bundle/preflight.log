@@ -1,0 +1,77 @@
+V52 SELF TEST PASS: direct reflected recurrence and zero factor
+Q216: 176032 accepted states, 515 sampled modes
+Q1269: 115260 accepted states, 515 sampled modes
+{
+  "parent_source": 20,
+  "parent_output": 9,
+  "parent_manifest_sha256": "5cfa2e1be848aa444f140e4c08bc1690785eed4443dc22305b3851a408480967",
+  "reference_source": 63,
+  "reference_output": 13,
+  "reference_manifest_sha256": "08da6d7b9bcf2eae1a9ecb7acb3d4f5ea3e9d35d5e3f9f0fad3631f1a1d38241",
+  "classification": "LINEAR_DIFFUSION_SURROGATE_ONLY",
+  "spectral_samples": 515,
+  "parent_terminal_max_error": 1.7763568394002505e-15,
+  "terminal": [
+    {
+      "Q": 216,
+      "step": 176032,
+      "cycle": 920,
+      "age": 10,
+      "hold_age": 10,
+      "dt": 0.0006610207981497,
+      "dt_ratio": 1.0,
+      "force_pre": 4.993818813434884e-08,
+      "force_post": 4.991204989682453e-08,
+      "relE": 1.060806226083314e-15,
+      "time": 172.3957441825455,
+      "positive_modes": 31,
+      "sum_debt": 174.36648541740578,
+      "max_debt": 10.71491081318527,
+      "lowest_positive_lambda": 1903.8126656281809,
+      "joint_debt": 10.71491081318527
+    },
+    {
+      "Q": 1269,
+      "step": 115260,
+      "cycle": 600,
+      "age": 211,
+      "hold_age": 10,
+      "dt": 0.0012675417732819,
+      "dt_ratio": 2.0736000000002144,
+      "force_pre": 4.9993012764602375e-08,
+      "force_post": 4.998007634309242e-08,
+      "relE": 3.358103696652416e-15,
+      "time": 113.79940303715043,
+      "positive_modes": 114,
+      "sum_debt": 382.4209919652458,
+      "max_debt": 10.8500788483434,
+      "lowest_positive_lambda": 1579.9338262645456,
+      "joint_debt": 10.8500788483434
+    }
+  ],
+  "rows": {
+    "cohorts": 36,
+    "matched_sections": 778,
+    "suffix_controls": 84,
+    "state_summary": 291292,
+    "terminal_spectrum": 1030
+  },
+  "suffix_horizon": 200,
+  "limitations": [
+    "Frozen diffusion eigenmodes; no spatial fields, nonlinear tangent or physical memory.",
+    "Exact age/hold age/relative dt matched within completed cycles; dt within factor 1.05; force within stated multiplicative bands. Cohorts descriptive, not independent samples.",
+    "Matching may be sparse near convergence; no extrapolation to missing support.",
+    "Suffix transplant freezes observed subsequent dt and does not replay feedback or solver state; simultaneous zero distinct from each initial mode closing at least once.",
+    "515 sampled positions, not all eigenmodes. Pre-update force is used for stopping criterion; energy and debt are post-update."
+  ]
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

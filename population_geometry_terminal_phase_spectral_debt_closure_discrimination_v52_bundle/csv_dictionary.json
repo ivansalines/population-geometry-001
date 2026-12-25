@@ -1,0 +1,159 @@
+{
+  "version": "v52",
+  "missing": "Blank CSV cell = undefined or censored; not zero.",
+  "units": "Numerical time for dt and time, natural logarithms for debt, dimensionless counts, ratios and relative force/energy, inverse numerical time for eigenvalues.",
+  "sign": "Positive debt means amplification relative to running minimum in frozen scalar diffusion surrogate; zero means diagnostic closure at EPS=1e-9.",
+  "generator": "scripts/inspect_population_geometry_v52.py; authenticated v51 and embedded v43a.",
+  "tables": {
+    "terminal_states.csv": {
+      "key": [
+        "Q"
+      ],
+      "filter": "Terminal accepted state only.",
+      "columns": {
+        "Q": "Charge target; all cases winding 4.",
+        "step": "One-based accepted-update index, after update.",
+        "cycle": "One-based rejection cycle; zero before first rejection.",
+        "age": "Accepted updates since and including first accepted update after rejection; -1 before first rejection.",
+        "hold_age": "Accepted updates since and including last change in actual dt.",
+        "dt": "Actual accepted step size (numerical time units).",
+        "dt_ratio": "Current dt divided by first accepted dt in current rejection cycle; missing before first rejection.",
+        "force_pre": "Relative constrained force norm before update.",
+        "force_post": "Relative constrained force norm after update.",
+        "relE": "Relative energy change on accepted update.",
+        "time": "Cumulative actual accepted dt (numerical time).",
+        "positive_modes": "Number of sampled eigenvalues with reflected log gain > 1e-9.",
+        "sum_debt": "Sum of reflected log gains over sampled eigenvalues; not spectral quadrature or energy.",
+        "max_debt": "Largest reflected log gain over sampled eigenvalues.",
+        "lowest_positive_lambda": "Lowest sampled eigenvalue with positive debt; absent if none.",
+        "joint_debt": "Reflected log gain at maximum sampled diffusion eigenvalue."
+      }
+    },
+    "state_summary.csv.gz": {
+      "key": [
+        "Q",
+        "step"
+      ],
+      "filter": "All accepted updates, including before first rejection.",
+      "columns": {
+        "Q": "Charge target; all cases winding 4.",
+        "step": "One-based accepted-update index, after update.",
+        "cycle": "One-based rejection cycle; zero before first rejection.",
+        "age": "Accepted updates since and including first accepted update after rejection; -1 before first rejection.",
+        "hold_age": "Accepted updates since and including last change in actual dt.",
+        "dt": "Actual accepted step size (numerical time units).",
+        "dt_ratio": "Current dt divided by first accepted dt in current rejection cycle; missing before first rejection.",
+        "force_pre": "Relative constrained force norm before update.",
+        "force_post": "Relative constrained force norm after update.",
+        "relE": "Relative energy change on accepted update.",
+        "time": "Cumulative actual accepted dt (numerical time).",
+        "positive_modes": "Number of sampled eigenvalues with reflected log gain > 1e-9.",
+        "sum_debt": "Sum of reflected log gains over sampled eigenvalues; not spectral quadrature or energy.",
+        "max_debt": "Largest reflected log gain over sampled eigenvalues.",
+        "lowest_positive_lambda": "Lowest sampled eigenvalue with positive debt; absent if none.",
+        "joint_debt": "Reflected log gain at maximum sampled diffusion eigenvalue."
+      }
+    },
+    "cohort_summary.csv": {
+      "key": [
+        "target_Q",
+        "source_Q",
+        "cohort"
+      ],
+      "filter": "Controls restricted to completed rejection cycles.",
+      "columns": {
+        "target_Q": "Q of terminal target.",
+        "source_Q": "Q of observed control trajectory.",
+        "cohort": "Matching rule; exact age, exact phase = age+hold age+dt ratio, dt within multiplicative factor 1.05, force bands multiplicative.",
+        "n": "Number of matched accepted states.",
+        "distinct_cycles": "Number of distinct completed rejection cycles represented.",
+        "positive_modes_p05": "5th percentile of positive_modes in cohort; missing for empty cohort.",
+        "positive_modes_median": "median of positive_modes in cohort; missing for empty cohort.",
+        "positive_modes_p95": "95th percentile of positive_modes in cohort; missing for empty cohort.",
+        "positive_modes_empirical_le": "fraction at or below terminal target value of positive_modes in cohort; missing for empty cohort.",
+        "joint_debt_p05": "5th percentile of joint_debt in cohort; missing for empty cohort.",
+        "joint_debt_median": "median of joint_debt in cohort; missing for empty cohort.",
+        "joint_debt_p95": "95th percentile of joint_debt in cohort; missing for empty cohort.",
+        "joint_debt_empirical_le": "fraction at or below terminal target value of joint_debt in cohort; missing for empty cohort."
+      }
+    },
+    "matched_sections.csv": {
+      "key": [
+        "target_Q",
+        "cohort",
+        "Q",
+        "step"
+      ],
+      "filter": "Phase+dt matches, with and without force factor 10; rows can repeat across cohorts.",
+      "columns": {
+        "Q": "Charge target; all cases winding 4.",
+        "step": "One-based accepted-update index, after update.",
+        "cycle": "One-based rejection cycle; zero before first rejection.",
+        "age": "Accepted updates since and including first accepted update after rejection; -1 before first rejection.",
+        "hold_age": "Accepted updates since and including last change in actual dt.",
+        "dt": "Actual accepted step size (numerical time units).",
+        "dt_ratio": "Current dt divided by first accepted dt in current rejection cycle; missing before first rejection.",
+        "force_pre": "Relative constrained force norm before update.",
+        "force_post": "Relative constrained force norm after update.",
+        "relE": "Relative energy change on accepted update.",
+        "time": "Cumulative actual accepted dt (numerical time).",
+        "positive_modes": "Number of sampled eigenvalues with reflected log gain > 1e-9.",
+        "sum_debt": "Sum of reflected log gains over sampled eigenvalues; not spectral quadrature or energy.",
+        "max_debt": "Largest reflected log gain over sampled eigenvalues.",
+        "lowest_positive_lambda": "Lowest sampled eigenvalue with positive debt; absent if none.",
+        "joint_debt": "Reflected log gain at maximum sampled diffusion eigenvalue.",
+        "target_Q": "Q of terminal target.",
+        "cohort": "Matching rule; exact age, exact phase = age+hold age+dt ratio, dt within multiplicative factor 1.05, force bands multiplicative."
+      }
+    },
+    "suffix_controls.csv": {
+      "key": [
+        "target_Q",
+        "source_Q",
+        "source_step"
+      ],
+      "filter": "Up to 32 phase/dt matches per target/source, sorted by absolute log dt difference, then force difference, then step.",
+      "columns": {
+        "target_Q": "Q of terminal target.",
+        "source_Q": "Q of observed control trajectory.",
+        "source_step": "One-based source accepted step, excluded from replay suffix.",
+        "horizon_observed": "Number of subsequent observed dt factors applied.",
+        "initial_positive_modes": "Count of initially positive modes of terminal target.",
+        "initial_modes_ever_closed": "Initially positive modes reaching debt <=1e-9 at least once within suffix.",
+        "first_all_initial_modes_ever_closed": "First suffix step by which every initially positive mode has closed at least once; absent if censored.",
+        "first_simultaneous_all_modes_zero": "First suffix step when all sampled modes simultaneously have debt <=1e-9; absent if censored.",
+        "final_positive_modes": "Positive mode count at end of suffix.",
+        "final_joint_debt": "Joint extreme debt at end of suffix."
+      }
+    },
+    "terminal_spectrum.csv": {
+      "key": [
+        "Q",
+        "lambda_value"
+      ],
+      "filter": "All 515 parent spectral samples per ledger.",
+      "columns": {
+        "Q": "Charge target; all cases winding 4.",
+        "lambda_value": "Eigenvalue of negative discrete diffusion operator, inverse numerical time.",
+        "terminal_debt": "Reflected natural-log gain at terminal accepted state.",
+        "positive": "Terminal debt greater than 1e-9."
+      }
+    },
+    "stop_threshold_controls.csv": {
+      "key": [
+        "Q",
+        "force_multiplier"
+      ],
+      "filter": "Diagnostic threshold sensitivity on observed states; no hypothetical stopping trajectory.",
+      "columns": {
+        "Q": "Charge target; all cases winding 4.",
+        "force_multiplier": "Multiplier of nominal 5e-8 force threshold.",
+        "eligible_states": "Count satisfying pre-update force <= multiplier times 5e-8 and relE <1e-11.",
+        "eligible_internal": "Eligible states excluding terminal.",
+        "positive_debt_states": "Eligible states with any positive sampled mode.",
+        "median_positive_modes": "Median positive sampled mode count among eligible states.",
+        "first_eligible_step": "First eligible accepted state; missing if no eligibility."
+      }
+    }
+  }
+}
