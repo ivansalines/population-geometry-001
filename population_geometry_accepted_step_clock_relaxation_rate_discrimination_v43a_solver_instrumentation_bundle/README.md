@@ -1,0 +1,30 @@
+# Population Geometry v43a — Accepted-Step Clock & Relaxation-Rate Discrimination: Solver Instrumentation
+
+## Purpose and provenance
+The supplied `toroid_solver_rigorous_par.py` is retained byte-for-byte. `instrumentation.diff` identifies the only changes to the copied solver: optional observer hooks in `relax_constrained_aggressive`. No change to floating-point update expressions, acceptance condition, normalization, timestep policy, stopping criteria, potential, or grid. The external runner explicitly sets global `n` for each case. This source is not authenticated as the exact historical scan executable: its CLI accepts Q only and defaults to n=1; scan driver, warm-start history and command-line overrides are unknown. The replay uses fresh Gaussian seeds and the relaxation function defaults, not historical initial states unless independently established. The original inertial stability test is retained but not executed here.
+
+The 11 files of the v43 output manifest are included in `inputs` and verified against the pinned manifest digest in `provenance.json`. v43 selected 33 mirror pairs (66 configurations). Default run is the historical W=4, Q=216/1269 pair. `--all` runs all 66; `--pair-id P...` selects individual pairs (repeatable). All runs use same explicit protocol apart from W,Q. If historical terminal agreement fails, comparison is still a new-protocol experiment, not evidence about the original trajectory. Do not equate spatial low/high Q with temporal entry/exit.
+
+## Exact clock semantics
+The outer counter k advances per accepted update; internal backtracking does not advance k. Rejected trials consume computational effort but zero numerical flow time. dt is captured before adaptation; the displayed dt can be the next proposal (growth by 1.2 every 50 accepted steps when no backtracking, capped by dt_max). The force in the historical log is evaluated at the pre-update state; the logged energy is evaluated after the accepted update. The observer defers writing an accepted ledger row until the next force evaluation, then flushes the last row with one extra force evaluation at termination. This aligns post-state force with accumulated accepted dt without doubling force work. The original mixed-time stopping gate is unchanged. The post-state force is separately recorded and used for rates; historical endpoint comparison uses the pre-update force. Stiffness is termination, not equilibrium. A zero-accepted trajectory is retained in ledger metadata and explicitly excluded from rate calculations. The flow enforces Q via normalization after flooring; F is the projected stationarity residual, not an unconstrained charge error. The central-difference energy diagnostic and conservative Laplacian use distinct discretizations; no exact discrete gradient/dissipation identity is assumed.
+
+## Execution
+Dependencies in requirements.txt; Python 3.13 or compatible Python with NumPy/Pandas/SciPy. From the directory containing the extracted bundle:
+```
+B=population_geometry_accepted_step_clock_relaxation_rate_discrimination_v43a_solver_instrumentation_bundle
+PYTHON_BIN=python3.13 OPENBLAS_NUM_THREADS=1 bash "$B/scripts/run_on_server.sh" --self-test
+set -o pipefail
+PYTHON_BIN=python3.13 OPENBLAS_NUM_THREADS=1 bash "$B/scripts/run_on_server.sh" --out-dir population_geometry_v43a 2>&1 | tee population_geometry_v43a.log
+zip -qr "${B%_bundle}_sendback.zip" population_geometry_v43a population_geometry_v43a.log "$B"
+```
+To extend, use `--all` or `--pair-id` with the same output directory and unchanged protocol. Completed cases are resumed only after protocol and ledger hashes agree. An interrupted `.partial` or orphan ledger is intentionally not overwritten; preserve it and use a new output directory or move the incomplete file aside after inspection. The protocol is saved and includes versions, grid, tolerances, solver hashes and initialization. Changes require new output directory. Default max_steps=1000000, not 5000000. Raw ledgers gzip-compressed; full campaign is computationally substantial. Run the two-case pilot first and compare historical endpoints. The server commands do not execute the stability test.
+
+## Outputs
+- `ledgers/Wn_Qq.csv.gz` one row per attempt plus initial state, and JSON metadata with completeness, clock semantics, historical and post-state force, terminal charge, hashes and wall seconds. No rejected step contributes to flow time.
+- `protocol.json` shared run parameters and provenance; `ledger_clock.csv` duration, counts, mean dt, state-residual diagnostics, archived terminal values and match. Clock equality is tested by sum of accepted dt; wall seconds are distinct and machine-dependent.
+- `force_crossings.csv` first and last sustained-to-stop sampled threshold crossings (relative levels and force gate); `joint_gate_crossings.csv` original mixed-time gate vs post-state force and step energy gate. No interpolation claimed for crossing times.
+- `relaxation_rates.csv` log-force secants and fits over fixed fractions of accumulated flow time, uniform-clock interpolation, with fit R²; negative rate indicates growth, no global exponential law assumed. Undefined quantities blank.
+- `pair_clock_comparison.csv` compares low/high Q for paired converged runs, separately marks archive-terminal agreement and new-protocol-only; no inference for nonconvergence. `missing_cases.csv` marks unrun or zero-accepted cases. `scientific_summary.json`, `SCIENTIFIC_REPORT.md`, and `output_sha256.txt` provide summary, limitations and hashes.
+- `preflight` holds actual small-horizon replay and parity tests, not converged population results. Three branch tests use original grid, same initial states and deliberately modified numerical settings; arrays match bitwise. The 60-step test has 63 attempts, the relaxed tolerance test stops after one accepted step, and forced stiffness stops before any attempt. The two-case 3-step replay tests end-to-end file generation, not physical results.
+
+Classification: NUMERICAL_DIAGNOSTIC_ONLY. No physical relaxation clock, historical trajectory identity, causal scar or new stability result has been established.

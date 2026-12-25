@@ -1,0 +1,68 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/csv_dictionary.json: OK
+./preflight/force_crossings.csv: OK
+./preflight/ledger_clock.csv: OK
+./preflight/ledger_rejections.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/pair_clock_comparison.csv: OK
+./preflight/relaxation_rates.csv: OK
+./preflight/run_report.json: OK
+./preflight/scientific_summary.json: OK
+./preflight/selected_cases.csv: OK
+./preflight/selected_pairs.csv: OK
+./requirements.txt: OK
+./scripts/accepted_step_recorder.py: OK
+./scripts/auth_v36.py: OK
+./scripts/energy_reference_v27.py: OK
+./scripts/inspect_population_geometry_v1.py: OK
+./scripts/inspect_population_geometry_v28.py: OK
+./scripts/inspect_population_geometry_v29.py: OK
+./scripts/inspect_population_geometry_v30.py: OK
+./scripts/inspect_population_geometry_v31.py: OK
+./scripts/inspect_population_geometry_v32.py: OK
+./scripts/inspect_population_geometry_v33.py: OK
+./scripts/inspect_population_geometry_v34.py: OK
+./scripts/inspect_population_geometry_v35.py: OK
+./scripts/inspect_population_geometry_v36.py: OK
+./scripts/inspect_population_geometry_v37.py: OK
+./scripts/inspect_population_geometry_v38.py: OK
+./scripts/inspect_population_geometry_v39.py: OK
+./scripts/inspect_population_geometry_v40.py: OK
+./scripts/inspect_population_geometry_v41.py: OK
+./scripts/inspect_population_geometry_v42.py: OK
+./scripts/inspect_population_geometry_v43.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/run_v42_on_server.sh: OK
+./scripts/summarize_v37_sendback.py: OK
+./scripts/summarize_v39_windows.py: OK
+./scripts/summarize_v41_scales.py: OK
+./scripts/test_recorder_v43.py: OK
+V43 SELF TEST PASS: clock inversion, exact exponential rates, rejected steps, malformed ledger, stiffness separation
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "selection_only",
+  "parent_v42_manifest_sha256": "e2d0ad7d1e8073cdad555f4454487e43aa18112d2e265b5cbc606aca42bd5616",
+  "parent_verified_files": 13,
+  "selected_pairs": 33,
+  "selected_cases": 66,
+  "selected_strata": {
+    "inversion": 15,
+    "concordant": 15,
+    "opposite_order": 2,
+    "historical_example": 1
+  },
+  "valid_ledgers": 0,
+  "comparable_pairs": 0,
+  "measured_inversions": 0,
+  "clock_status": "NO_ACCEPTED_STEP_HISTORY",
+  "limitations": [
+    "Source of original solver not authenticated by this bundle; instrumentation integration requires review.",
+    "Ledger completeness and same-protocol metadata are declared by operator, not proof of historical identity.",
+    "Terminal agreement is a diagnostic only; printed rounding may reject otherwise valid replays.",
+    "Force-only gate is not full convergence; stiffness is time to termination only.",
+    "Clock is numerical flow time, not physical soliton time. No causal inference."
+  ]
+}
