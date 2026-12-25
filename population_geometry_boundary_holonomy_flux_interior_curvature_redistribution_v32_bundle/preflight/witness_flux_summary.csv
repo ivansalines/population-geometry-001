@@ -1,0 +1,7 @@
+witness,scale,amplitude,sign,boundary_gradient_exact,absolute_cell_activity,signed_cell_flux,signed_boundary_flux,component_flux_l2,predicted_flux_l2,flux_vs_boundary_max,flux_vs_transport_max,linear_flux_error_l2,interior_l2
+root_boundary_locked__interior_redistribution_strong,0.5,1e-06,-1,True,8.563416269666566e-07,4.225169085749411e-17,0.0,0.0,0.0,4.225169085749411e-17,4.225169085749411e-17,0.0,1.076583796312703e-07
+root_boundary_locked__interior_redistribution_strong,0.5,1e-06,1,True,8.563418234532265e-07,-3.0930593253372443e-16,0.0,0.0,0.0,3.0930593253372443e-16,3.0930593253372443e-16,0.0,1.076584347713048e-07
+root_boundary_locked__interior_redistribution_strong,1.0,1e-06,-1,True,8.173943857560399e-07,-1.2929449720068542e-16,0.0,0.0,0.0,1.2929449720068542e-16,1.2929449720068542e-16,0.0,1.0145057583077443e-07
+root_boundary_locked__interior_redistribution_strong,1.0,1e-06,1,True,8.173945019295901e-07,-5.127259836319731e-17,0.0,0.0,0.0,5.127259836319731e-17,5.127259836319731e-17,0.0,1.0145060874203786e-07
+root_boundary_locked__interior_redistribution_strong,2.0,1e-06,-1,True,4.0223645814253706e-07,2.078712026186251e-16,0.0,0.0,0.0,2.078712026186251e-16,2.078712026186251e-16,0.0,4.9221764790840556e-08
+root_boundary_locked__interior_redistribution_strong,2.0,1e-06,1,True,4.022364834106861e-07,2.5565317820618744e-16,0.0,0.0,0.0,2.5565317820618744e-16,2.5565317820618744e-16,0.0,4.922177211229545e-08

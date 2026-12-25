@@ -1,0 +1,59 @@
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16
+  },
+  "nodes": 12681,
+  "cells": 11412,
+  "affected_cells": 368,
+  "components": 4,
+  "boundary_edges": 2436,
+  "affected_boundary_nodes": 36,
+  "affected_boundary_edges": 37,
+  "exact_spaces": [
+    {
+      "space": "profile",
+      "exact_rank": 96,
+      "exact_nullity": 176
+    },
+    {
+      "space": "root_only",
+      "exact_rank": 88,
+      "exact_nullity": 184
+    },
+    {
+      "space": "profile_boundary_locked",
+      "exact_rank": 164,
+      "exact_nullity": 108
+    },
+    {
+      "space": "root_boundary_locked",
+      "exact_rank": 156,
+      "exact_nullity": 116
+    }
+  ],
+  "matrix_only": false,
+  "smoke": true,
+  "limitations": [
+    "W is discrete; Q is not time. Normal connection on scaled energy graph.",
+    "Boundary sums are discrete Stokes identities, not independent physics. Component flux includes all oriented boundaries, including holes; not separate hole flux.",
+    "Exact boundary locking fixes both gradient components at every boundary node; stronger than zero flux. Numerical flux kernel is first order only.",
+    "Redistribution subtracts uniform component mean on affected cells, not a physical projector.",
+    "Directional measurements are matched-cell scalar differences and normalized graph slopes; no tracked curvature ridge or dynamical trajectory.",
+    "Perturbations not solver-admissible certified; inherited affine roots only."
+  ],
+  "witnesses": 1,
+  "root_replays": 32,
+  "valid_root_replays": 32,
+  "exact_root_replays": 32
+}
