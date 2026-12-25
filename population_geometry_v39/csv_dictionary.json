@@ -1,0 +1,680 @@
+{
+  "version": "v39",
+  "missing_values": "Blank denotes unavailable/censored/not applicable; invalid samples use status -1; no output table if zero rows. Preserve binary bracket sequence as text.",
+  "provenance": "v37 sampled geometry history; v38 target cells and anchor responses; inherited v27\u2013v38 exact and differential operators.",
+  "tables": {
+    "support_coverage.csv": {
+      "description": "Per-stratum eligibility and matching counts",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "control_class",
+        "max_delta_W"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_class": {
+          "meaning": "never observed ridge up to t, or older loss >=0.15 in t",
+          "units": "dimensionless or count unless stated"
+        },
+        "max_delta_W": {
+          "meaning": "Maximum allowed W difference, 0 or 1; overlapping strata",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_total": {
+          "meaning": "All v38 recent cells",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_in_support": {
+          "meaning": "Recent in conservative dependency support",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_pilot_eligible": {
+          "meaning": "In-support recent passing pilot conditions",
+          "units": "dimensionless or count unless stated"
+        },
+        "controls_in_support": {
+          "meaning": "Control-class cells in support",
+          "units": "dimensionless or count unless stated"
+        },
+        "controls_pilot_eligible": {
+          "meaning": "Control-class cells passing pilot",
+          "units": "dimensionless or count unless stated"
+        },
+        "matched": {
+          "meaning": "One-to-one successful pairs",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "matched_controls.csv": {
+      "description": "Successful one-to-one pairs with baseline/pilot covariates",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "control_class",
+        "max_delta_W",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_class": {
+          "meaning": "never observed ridge up to t, or older loss >=0.15 in t",
+          "units": "dimensionless or count unless stated"
+        },
+        "max_delta_W": {
+          "meaning": "Maximum allowed W difference, 0 or 1; overlapping strata",
+          "units": "dimensionless or count unless stated"
+        },
+        "W": {
+          "meaning": "Lower winding index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "Q": {
+          "meaning": "Lower charge index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_W": {
+          "meaning": "Matched control winding",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_Q": {
+          "meaning": "Matched control charge index",
+          "units": "dimensionless or count unless stated"
+        },
+        "score": {
+          "meaning": "Sum of absolute log covariate ratios plus spatial penalty",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_clearance": {
+          "meaning": "Signed same-sign clearance normalized by largest absolute corner S; positive indicates no bracket",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_concavity_margin": {
+          "meaning": "Minimum over corners of -lambda_min minus strength threshold (in F per normalized chart length squared)",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_eigengap_margin": {
+          "meaning": "Minimum corner eigenvalue gap minus gap threshold (same units)",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_pilot_delta": {
+          "meaning": "Sign-specific change in normalized clearance at amplitude 1e-9",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_pilot_opposite_delta": {
+          "meaning": "Change at opposite sign of the pilot",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_clearance": {
+          "meaning": "Signed same-sign clearance normalized by largest absolute corner S; positive indicates no bracket",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_concavity_margin": {
+          "meaning": "Minimum over corners of -lambda_min minus strength threshold (in F per normalized chart length squared)",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_eigengap_margin": {
+          "meaning": "Minimum corner eigenvalue gap minus gap threshold (same units)",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_pilot_delta": {
+          "meaning": "Sign-specific change in normalized clearance at amplitude 1e-9",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_pilot_opposite_delta": {
+          "meaning": "Change at opposite sign of the pilot",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "response_sequences.csv": {
+      "description": "One localized challenge sequence per selected square",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "W": {
+          "meaning": "Lower winding index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "Q": {
+          "meaning": "Lower charge index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "role": {
+          "meaning": "recent, never, or older_loss",
+          "units": "dimensionless or count unless stated"
+        },
+        "clearance": {
+          "meaning": "Signed same-sign clearance normalized by largest absolute corner S; positive indicates no bracket",
+          "units": "dimensionless or count unless stated"
+        },
+        "concavity_margin": {
+          "meaning": "Minimum over corners of -lambda_min minus strength threshold (in F per normalized chart length squared)",
+          "units": "dimensionless or count unless stated"
+        },
+        "eigengap_margin": {
+          "meaning": "Minimum corner eigenvalue gap minus gap threshold (same units)",
+          "units": "dimensionless or count unless stated"
+        },
+        "status_sequence": {
+          "meaning": "Semicolon-separated codes in exact run_report amplitude order; -1 invalid support, 0 ridge, 1 nonnegative concavity, 2 weak concavity, 3 small eigengap, 4 incoherent eigenline, 5 ambiguous zero, 6 no crossing, 7 multiple crossings, 8 degenerate tangent",
+          "units": "dimensionless or count unless stated"
+        },
+        "bracket_sequence": {
+          "meaning": "One binary digit per amplitude, strict corner sign bracket; invalid recorded zero but distinguish using status",
+          "units": "dimensionless or count unless stated"
+        },
+        "valid_all": {
+          "meaning": "All samples valid",
+          "units": "dimensionless or count unless stated"
+        },
+        "ridge_detected": {
+          "meaning": "At least one code 0",
+          "units": "dimensionless or count unless stated"
+        },
+        "bracket_detected": {
+          "meaning": "At least one valid bracket",
+          "units": "dimensionless or count unless stated"
+        },
+        "first_ridge_amplitude": {
+          "meaning": "First sampled positive amplitude, blank if none",
+          "units": "dimensionless or count unless stated"
+        },
+        "windows_parent": {
+          "meaning": "Count of positive runs at five v38 anchors",
+          "units": "dimensionless or count unless stated"
+        },
+        "windows_mid": {
+          "meaning": "Count at anchors plus intervening midpoints",
+          "units": "dimensionless or count unless stated"
+        },
+        "windows_fine": {
+          "meaning": "Count on all 20 samples including baseline/pilot",
+          "units": "dimensionless or count unless stated"
+        },
+        "nonmonotone": {
+          "meaning": "At least one valid negative directly after a positive",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "response_windows.csv": {
+      "description": "Maximal runs of consecutive positive samples; bounds are sampled, not certified",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "W",
+        "Q",
+        "criterion",
+        "window"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "W": {
+          "meaning": "Lower winding index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "Q": {
+          "meaning": "Lower charge index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "role": {
+          "meaning": "Cell role",
+          "units": "dimensionless or count unless stated"
+        },
+        "criterion": {
+          "meaning": "ridge or bracket",
+          "units": "dimensionless or count unless stated"
+        },
+        "window": {
+          "meaning": "Zero-based run index within criterion",
+          "units": "dimensionless or count unless stated"
+        },
+        "first_positive": {
+          "meaning": "First positive sampled amplitude",
+          "units": "dimensionless or count unless stated"
+        },
+        "last_positive": {
+          "meaning": "Last positive sampled amplitude",
+          "units": "dimensionless or count unless stated"
+        },
+        "lower_negative": {
+          "meaning": "Immediately preceding valid negative amplitude; blank if absent or invalid",
+          "units": "dimensionless or count unless stated"
+        },
+        "upper_negative": {
+          "meaning": "Immediately following valid negative amplitude; blank if absent or invalid",
+          "units": "dimensionless or count unless stated"
+        },
+        "left_status": {
+          "meaning": "bounded, left_censored or invalid_neighbor",
+          "units": "dimensionless or count unless stated"
+        },
+        "right_status": {
+          "meaning": "bounded, right_censored or invalid_neighbor",
+          "units": "dimensionless or count unless stated"
+        },
+        "positive_samples": {
+          "meaning": "Number of consecutive positive samples",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "paired_summary.csv": {
+      "description": "Pairwise outcomes, stratified, restricted to fully valid samples",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "control_class",
+        "max_delta_W"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_class": {
+          "meaning": "never observed ridge up to t, or older loss >=0.15 in t",
+          "units": "dimensionless or count unless stated"
+        },
+        "max_delta_W": {
+          "meaning": "Maximum allowed W difference, 0 or 1; overlapping strata",
+          "units": "dimensionless or count unless stated"
+        },
+        "pairs": {
+          "meaning": "Successful matched pairs before validity filter",
+          "units": "dimensionless or count unless stated"
+        },
+        "valid_pairs": {
+          "meaning": "Pairs with every sample valid on both sides",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_hits": {
+          "meaning": "Recent scans with >=1 ridge hit",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_hits": {
+          "meaning": "Control scans with >=1 ridge hit",
+          "units": "dimensionless or count unless stated"
+        },
+        "recent_only": {
+          "meaning": "Discordant pairs, only recent hits",
+          "units": "dimensionless or count unless stated"
+        },
+        "control_only": {
+          "meaning": "Discordant pairs, only control hits",
+          "units": "dimensionless or count unless stated"
+        },
+        "both_hit": {
+          "meaning": "Both sides hit",
+          "units": "dimensionless or count unless stated"
+        },
+        "median_log_first_hit_ratio": {
+          "meaning": "Median log(recent first amplitude/control first amplitude) among both-hit pairs; blank if none",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "anchor_checks.csv": {
+      "description": "Agreement of each retained recent scan with v38",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign",
+        "W",
+        "Q"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "W": {
+          "meaning": "Lower winding index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "Q": {
+          "meaning": "Lower charge index of extraction square",
+          "units": "dimensionless or count unless stated"
+        },
+        "status_match": {
+          "meaning": "All five old anchor status codes equal",
+          "units": "dimensionless or count unless stated"
+        },
+        "bracket_match": {
+          "meaning": "All five old bracket flags equal",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "root_replay.csv": {
+      "description": "Exact rational root and beta replay",
+      "key": [
+        "witness",
+        "sign",
+        "amplitude",
+        "W_lo",
+        "W_hi",
+        "q_stride",
+        "method"
+      ],
+      "columns": {
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "amplitude": {
+          "meaning": "Nonnegative multiplier of inherited exact energy witness, not physical force",
+          "units": "dimensionless or count unless stated"
+        },
+        "W_lo": {
+          "meaning": "Lower winding in root case",
+          "units": "dimensionless or count unless stated"
+        },
+        "W_hi": {
+          "meaning": "Upper winding in root case",
+          "units": "dimensionless or count unless stated"
+        },
+        "q_stride": {
+          "meaning": "Inherited Q stencil stride",
+          "units": "dimensionless or count unless stated"
+        },
+        "method": {
+          "meaning": "Inherited root method",
+          "units": "dimensionless or count unless stated"
+        },
+        "all_nine_roots_exact": {
+          "meaning": "All nine root differences exactly zero",
+          "units": "dimensionless or count unless stated"
+        },
+        "beta_change_exact": {
+          "meaning": "Exact beta difference",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "boundary_replay.csv": {
+      "description": "Change of original normal boundary, h=2 distinct",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "witness",
+        "sign",
+        "amplitude"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "amplitude": {
+          "meaning": "Nonnegative multiplier of inherited exact energy witness, not physical force",
+          "units": "dimensionless or count unless stated"
+        },
+        "boundary_normal_max": {
+          "meaning": "Maximum absolute component change of boundary normal",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "static_return_controls.csv": {
+      "description": "Unperturbed recomputation after challenge",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t",
+        "witness",
+        "sign"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "witness": {
+          "meaning": "Exact inherited energy direction name",
+          "units": "dimensionless or count unless stated"
+        },
+        "sign": {
+          "meaning": "Signed challenge orientation (+1/-1)",
+          "units": "dimensionless or count unless stated"
+        },
+        "identical": {
+          "meaning": "Dataframe exactly equal to original",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    },
+    "parent_count_checks.csv": {
+      "description": "Ridge-count replay against v37",
+      "key": [
+        "alpha",
+        "h",
+        "r",
+        "t"
+      ],
+      "columns": {
+        "alpha": {
+          "meaning": "Graph elevation multiplier, inverse old energy scale",
+          "units": "dimensionless or count unless stated"
+        },
+        "h": {
+          "meaning": "Normal stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "r": {
+          "meaning": "Hessian stencil radius in grid steps",
+          "units": "dimensionless or count unless stated"
+        },
+        "t": {
+          "meaning": "Area weight in [0,1], not time",
+          "units": "dimensionless or count unless stated"
+        },
+        "parent_ridges": {
+          "meaning": "v37 nominal count",
+          "units": "dimensionless or count unless stated"
+        },
+        "recomputed_ridges": {
+          "meaning": "v39 baseline count",
+          "units": "dimensionless or count unless stated"
+        }
+      }
+    }
+  }
+}
