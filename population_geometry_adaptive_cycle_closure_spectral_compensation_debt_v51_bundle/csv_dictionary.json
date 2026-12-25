@@ -1,0 +1,389 @@
+{
+  "mode_summary.csv": {
+    "primary_key": [
+      "Q",
+      "lambda_value"
+    ],
+    "source": "scripts/inspect_population_geometry_v51.py; authenticated v50 spectral sample and v43a W4 accepted ledgers",
+    "filters": "Both Q216 and Q1269; selected parent modes; episodes only named extremes; cycle rows exclude initial prefix.",
+    "missing_values": "Blank = undefined, not applicable or unobserved (e.g. censored latency); -inf log means exact zero factor.",
+    "sign_convention": "Debt, accrual and payment nonnegative; negative log gain = attenuation; negative force peak offset = before event.",
+    "columns": {
+      "Q": {
+        "description": "Fixed charge of W4 reference ledger.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "mode": {
+        "description": "Named extreme diffusion mode or sampled_mode.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "lambda_value": {
+        "description": "Eigenvalue of negative conservative discrete Laplacian; reciprocal numerical time.",
+        "units": "inverse numerical time"
+      },
+      "cycles": {
+        "description": "All grouped rejection cycles",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "positive_start_cycles": {
+        "description": "Cycles with debt before first accepted update above tolerance",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closed_cycles": {
+        "description": "Positive-start cycles with observed first closure including final cycle",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "complete_positive_cycles": {
+        "description": "Positive-start cycles bounded by an observed next event",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "complete_unclosed_cycles": {
+        "description": "Complete positive-start cycles without closure",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closed_then_positive_next": {
+        "description": "Complete cycles closing and subsequently accruing positive debt before next event",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "median_closure_steps": {
+        "description": "Median accepted updates to observed closure",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "max_closure_steps": {
+        "description": "Maximum accepted updates to observed closure",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "median_closure_time": {
+        "description": "Median accumulated accepted dt to observed closure",
+        "units": "numerical time units"
+      },
+      "median_initial_debt": {
+        "description": "Median debt immediately before positive-start event",
+        "units": "dimensionless natural log gain"
+      },
+      "median_first_payment_fraction": {
+        "description": "Median first-step fraction of all payment through observed closure",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "immediate_closure_cycles": {
+        "description": "Observed closures in one update",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "hypothetical_closed_cycles": {
+        "description": "Observed closures under first-factor substitution",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "hypothetical_median_closure_steps": {
+        "description": "Median closure steps under first-factor substitution among observed hypothetical closures",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "positive_episodes": {
+        "description": "Number of contiguous positive-debt episodes",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "terminal_debt": {
+        "description": "Debt after final accepted update",
+        "units": "dimensionless natural log gain"
+      },
+      "max_debt": {
+        "description": "Maximum reflected debt across whole ledger",
+        "units": "dimensionless natural log gain"
+      },
+      "max_debt_step": {
+        "description": "One-based accepted step at first maximum; zero for no debt",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "total_new_debt": {
+        "description": "Sum of positive increments in debt",
+        "units": "dimensionless natural log gain"
+      },
+      "total_payment": {
+        "description": "Sum of decreases in debt",
+        "units": "dimensionless natural log gain"
+      },
+      "pre_first_event_debt": {
+        "description": "Debt just before first rejection-associated accepted update",
+        "units": "dimensionless natural log gain"
+      },
+      "positive_debt_fraction": {
+        "description": "Fraction of accepted updates ending with debt above tolerance",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "low_D_count": {
+        "description": "Count of accepted updates with D below 0.5",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "low_D_with_prior_debt": {
+        "description": "Subset of low-D updates with positive pre-update debt",
+        "units": "dimensionless natural log gain"
+      }
+    }
+  },
+  "cycle_debt.csv.gz": {
+    "primary_key": [
+      "Q",
+      "lambda_value",
+      "cycle"
+    ],
+    "source": "scripts/inspect_population_geometry_v51.py; authenticated v50 spectral sample and v43a W4 accepted ledgers",
+    "filters": "Both Q216 and Q1269; selected parent modes; episodes only named extremes; cycle rows exclude initial prefix.",
+    "missing_values": "Blank = undefined, not applicable or unobserved (e.g. censored latency); -inf log means exact zero factor.",
+    "sign_convention": "Debt, accrual and payment nonnegative; negative log gain = attenuation; negative force peak offset = before event.",
+    "columns": {
+      "Q": {
+        "description": "Fixed charge of W4 reference ledger.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "mode": {
+        "description": "Named extreme diffusion mode or sampled_mode.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "lambda_value": {
+        "description": "Eigenvalue of negative conservative discrete Laplacian; reciprocal numerical time.",
+        "units": "inverse numerical time"
+      },
+      "cycle": {
+        "description": "One-based rejection cycle index.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "first_accepted_step": {
+        "description": "First accepted update after grouped rejection; one-based",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "last_accepted_step": {
+        "description": "Last accepted update of cycle; inclusive",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "next_rejection_observed": {
+        "description": "True if cycle ends before a later rejection",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "rejected_attempts": {
+        "description": "Number of rejected attempts before first accepted update",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "dt_first_rejected": {
+        "description": "First rejected trial step size",
+        "units": "numerical time units"
+      },
+      "dt_first_accepted": {
+        "description": "Actual step size after all reductions",
+        "units": "numerical time units"
+      },
+      "cycle_steps": {
+        "description": "Number of accepted updates in cycle",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "cycle_time": {
+        "description": "Sum of accepted dt in cycle",
+        "units": "numerical time units"
+      },
+      "debt_before": {
+        "description": "Debt before first accepted update",
+        "units": "dimensionless natural log gain"
+      },
+      "debt_after_first": {
+        "description": "Debt after first accepted update",
+        "units": "dimensionless natural log gain"
+      },
+      "debt_before_next": {
+        "description": "Debt at last cycle update, before next rejection or at termination",
+        "units": "dimensionless natural log gain"
+      },
+      "peak_debt_after_event": {
+        "description": "Maximum debt after an accepted update in cycle",
+        "units": "dimensionless natural log gain"
+      },
+      "peak_debt_step": {
+        "description": "First accepted step attaining cycle peak",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closed_before_next": {
+        "description": "True if positive starting debt first reaches closure during cycle",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closure_steps": {
+        "description": "Number of accepted updates to observed closure; missing if absent or no initial debt",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closure_time": {
+        "description": "Sum of accepted dt through closure; missing if absent or no initial debt",
+        "units": "numerical time units"
+      },
+      "initial_debt_positive": {
+        "description": "Debt before event exceeds tolerance",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "first_payment": {
+        "description": "Actual debt decrease in first accepted update",
+        "units": "dimensionless natural log gain"
+      },
+      "later_payment": {
+        "description": "Sum of decreases in subsequent cycle updates",
+        "units": "dimensionless natural log gain"
+      },
+      "new_debt": {
+        "description": "Sum of positive debt increments in cycle",
+        "units": "dimensionless natural log gain"
+      },
+      "total_payment": {
+        "description": "Sum of debt decreases in cycle",
+        "units": "dimensionless natural log gain"
+      },
+      "payment_until_close": {
+        "description": "Sum of debt decreases through observed first closure",
+        "units": "dimensionless natural log gain"
+      },
+      "first_payment_fraction_until_close": {
+        "description": "First payment divided by payment through observed closure",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "first_log_gain": {
+        "description": "Actual first accepted factor natural log magnitude",
+        "units": "dimensionless natural log gain"
+      },
+      "hypothetical_first_log_gain": {
+        "description": "First rejected dt factor natural log magnitude; only diagnostic counterfactual",
+        "units": "dimensionless natural log gain"
+      },
+      "hypothetical_closure_steps": {
+        "description": "First closure latency when first factor replaced and rest held fixed",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "hypothetical_closed": {
+        "description": "Whether counterfactual positive-start closure occurs",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "force_pre_event": {
+        "description": "Force norm immediately before event-associated accepted update",
+        "units": "solver relative force norm"
+      },
+      "force_post_event": {
+        "description": "Force norm after event-associated accepted update",
+        "units": "solver relative force norm"
+      },
+      "prior_cycle_force_peak": {
+        "description": "Largest sampled pre-update force since previous event through current event inclusive",
+        "units": "solver relative force norm"
+      },
+      "prior_cycle_force_peak_step": {
+        "description": "Accepted update index of first such peak",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "force_peak_offset_to_event": {
+        "description": "Peak accepted step minus current event-associated step; negative means earlier",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "low_D_in_cycle": {
+        "description": "Number of accepted updates in cycle with D below 0.5",
+        "units": "dimensionless or count/index/flag as defined"
+      }
+    }
+  },
+  "named_debt_episodes.csv": {
+    "primary_key": [
+      "Q",
+      "lambda_value",
+      "first_positive_step"
+    ],
+    "source": "scripts/inspect_population_geometry_v51.py; authenticated v50 spectral sample and v43a W4 accepted ledgers",
+    "filters": "Both Q216 and Q1269; selected parent modes; episodes only named extremes; cycle rows exclude initial prefix.",
+    "missing_values": "Blank = undefined, not applicable or unobserved (e.g. censored latency); -inf log means exact zero factor.",
+    "sign_convention": "Debt, accrual and payment nonnegative; negative log gain = attenuation; negative force peak offset = before event.",
+    "columns": {
+      "Q": {
+        "description": "Fixed charge of W4 reference ledger.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "mode": {
+        "description": "Named extreme diffusion mode or sampled_mode.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "lambda_value": {
+        "description": "Eigenvalue of negative conservative discrete Laplacian; reciprocal numerical time.",
+        "units": "inverse numerical time"
+      },
+      "first_positive_step": {
+        "description": "First accepted step ending with debt above tolerance",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "last_positive_step": {
+        "description": "Last consecutive positive-debt accepted step",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "closure_step": {
+        "description": "First subsequent step at or below tolerance; empty if not observed",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "positive_steps": {
+        "description": "Count of consecutive positive-debt updates",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "peak_step": {
+        "description": "First accepted step of episode maximum",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "peak_debt": {
+        "description": "Episode maximum reflected debt",
+        "units": "dimensionless natural log gain"
+      },
+      "rejection_events": {
+        "description": "Count of grouped rejection events from episode start through closure inclusive if observed",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "right_censored": {
+        "description": "True if no closure by end of ledger",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "positive_time": {
+        "description": "Sum of accepted dt across positive steps excluding closing update",
+        "units": "numerical time units"
+      }
+    }
+  },
+  "payment_by_phase.csv": {
+    "primary_key": [
+      "Q",
+      "lambda_value",
+      "phase"
+    ],
+    "source": "scripts/inspect_population_geometry_v51.py; authenticated v50 spectral sample and v43a W4 accepted ledgers",
+    "filters": "Both Q216 and Q1269; selected parent modes; episodes only named extremes; cycle rows exclude initial prefix.",
+    "missing_values": "Blank = undefined, not applicable or unobserved (e.g. censored latency); -inf log means exact zero factor.",
+    "sign_convention": "Debt, accrual and payment nonnegative; negative log gain = attenuation; negative force peak offset = before event.",
+    "columns": {
+      "Q": {
+        "description": "Fixed charge of W4 reference ledger.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "mode": {
+        "description": "Named extreme diffusion mode or sampled_mode.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "lambda_value": {
+        "description": "Eigenvalue of negative conservative discrete Laplacian; reciprocal numerical time.",
+        "units": "inverse numerical time"
+      },
+      "phase": {
+        "description": "Exclusive update class; rejection_accept takes precedence.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "steps": {
+        "description": "Count of accepted updates.",
+        "units": "dimensionless or count/index/flag as defined"
+      },
+      "accrual": {
+        "description": "Sum of increases in reflected debt",
+        "units": "dimensionless natural log gain"
+      },
+      "payment": {
+        "description": "Sum of actual decreases in reflected debt",
+        "units": "dimensionless natural log gain"
+      },
+      "payment_fraction": {
+        "description": "Phase payment divided by whole-ledger payment; missing if zero total",
+        "units": "dimensionless or count/index/flag as defined"
+      }
+    }
+  }
+}
