@@ -1,0 +1,772 @@
+{
+  "version": "v54",
+  "generator": "scripts/inspect_population_geometry_v54.py",
+  "coordinate_and_metric": "Fixed original axisymmetric (R,z) grid; 2\u03c0 \u03a3 u v R dR dz / Q. Time is numerical relaxation time. Sampled debt is not field energy or measured mode amplitude.",
+  "sign_conventions": "Energy change is signed final\u2212initial; force log rate signed (negative denotes decay); norm distances and paths nonnegative; all opening/closure counts nonnegative; tangency inner product signed.",
+  "missing_values": "Blank CSV cell denotes undefined quantity or no opening as specified per column, not zero. Field CSV files absent in ledger-only mode.",
+  "tables": {
+    "opening_attribution.csv": {
+      "primary_key": [
+        "Q",
+        "step"
+      ],
+      "filter_and_source": "One row per reference update in the strict two-endpoint terminal residence; v53 archived clock and v52 sampled spectrum. No field integration needed.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "step": {
+          "meaning": "One-based index of accepted reference update; endpoint is state with same index",
+          "units": "accepted update index",
+          "missing": "not expected"
+        },
+        "dt": {
+          "meaning": "Archived accepted v53 step size",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "previous_dt": {
+          "meaning": "Previous archived v53 accepted step size",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "dt_ratio": {
+          "meaning": "Current archived dt divided by previous archived dt",
+          "units": "dimensionless",
+          "missing": "not expected"
+        },
+        "force_pre": {
+          "meaning": "Reference force norm before update",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_post": {
+          "meaning": "Reference force norm after update",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "positive_before": {
+          "meaning": "Number of sampled modes above B>1e-9 before reference update",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "positive_after": {
+          "meaning": "Number of sampled modes above B>1e-9 after reference update",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "opened": {
+          "meaning": "Observed zero-to-positive transitions",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "closed": {
+          "meaning": "Observed positive-to-zero transitions",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "predicted_opened": {
+          "meaning": "Transitions predicted by direct recurrence from incoming debt and actual dt",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "held_previous_opened": {
+          "meaning": "New modes if only current update instead uses previous dt, same incoming debt",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "opening_lambda_min": {
+          "meaning": "Smallest sampled \u03bb opening in this update",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank when no opening"
+        },
+        "opening_lambda_max": {
+          "meaning": "Largest sampled \u03bb opening in this update",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank when no opening"
+        },
+        "stability_boundary_lambda": {
+          "meaning": "2/dt; strict zero-debt growth requires \u03bb above this boundary",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "debt_before": {
+          "meaning": "Sum of mode debts before observed update",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "debt_after": {
+          "meaning": "Sum after observed update",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "held_previous_debt": {
+          "meaning": "Sum after one previous-dt intervention, same incoming debt",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        }
+      }
+    },
+    "field_macro_steps.csv": {
+      "primary_key": [
+        "Q",
+        "start_state",
+        "policy",
+        "step"
+      ],
+      "filter_and_source": "One row per common reference macro endpoint for each checkpoint and policy; original v43a round-trip clock. All field measurements taken from reconstructed constrained fields.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "start_state": {
+          "meaning": "Number of accepted updates before the branch; initial shared state",
+          "units": "accepted state index",
+          "missing": "not expected"
+        },
+        "policy": {
+          "meaning": "Prescribed macro-partition rule: observed, hold_previous_cap, safe_sampled_cap, subdivide_2/4/8",
+          "units": "category",
+          "missing": "not expected"
+        },
+        "step": {
+          "meaning": "One-based index of accepted reference update; endpoint is state with same index",
+          "units": "accepted update index",
+          "missing": "not expected"
+        },
+        "elapsed": {
+          "meaning": "Elapsed numerical relaxation time since branch start",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "macro_dt": {
+          "meaning": "Original round-trip v43a duration of common reference interval",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "substeps": {
+          "meaning": "Number of prescribed substeps in macro or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "sub_dt": {
+          "meaning": "Equal substep duration inside current macro interval",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_start": {
+          "meaning": "Field force norm at macro start",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_end": {
+          "meaning": "Field force norm at macro end",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_max": {
+          "meaning": "Maximum field force norm over macro start and every substep endpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_min": {
+          "meaning": "Minimum field force norm over macro start and every substep endpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_log_rate": {
+          "meaning": "log(F_end/F_start) / macro_dt",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank if force denominator/numerator zero"
+        },
+        "force_direction_cos": {
+          "meaning": "Ambient charge-weighted cosine of pre/post macro force vectors",
+          "units": "dimensionless",
+          "missing": "blank if zero vector"
+        },
+        "path": {
+          "meaning": "Sum of charge-normalized field displacement norms after floor and normalization across macro or branch",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "net_macro": {
+          "meaning": "Charge-normalized norm of macro endpoint minus macro start",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "raw_path": {
+          "meaning": "Sum of norms of actual floating-point unnormalized raw updates",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "force_proxy": {
+          "meaning": "Sum of h times measured relative force norm over substeps (macro or branch)",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "floor_path": {
+          "meaning": "Sum of norms of floor adjustments relative to raw step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "renorm_path": {
+          "meaning": "Sum of norms of normalization adjustments relative to floored step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "correction_path": {
+          "meaning": "Sum of norms of final normalized field minus raw update",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "cumulative_path": {
+          "meaning": "Accumulated measured field path since branch start",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "net_from_start": {
+          "meaning": "Norm of current macro endpoint minus shared start field",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "distance_to_observed": {
+          "meaning": "Norm of difference from observed-policy field at identical time, zero for observed policy",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "energy_start": {
+          "meaning": "Original solver diagnostic energy at macro start",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "energy_end": {
+          "meaning": "Original solver diagnostic energy at macro end",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "energy_increase_count": {
+          "meaning": "Count of substeps with \u0394E > 64 machine eps \u00d7 max(1,|E_before|)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "max_energy_increase": {
+          "meaning": "Largest positive substep energy increase, or zero",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "max_charge_relative_error": {
+          "meaning": "Maximum absolute relative charge error after normalization over substeps of macro/branch",
+          "units": "dimensionless",
+          "missing": "not expected"
+        },
+        "strict_residence_all_substeps": {
+          "meaning": "True only if both endpoint forces <1e-7 and substep |\u0394E/E|<1e-11 for every substep in macro",
+          "units": "boolean",
+          "missing": "not expected"
+        },
+        "debt_start": {
+          "meaning": "Sum at branch macro start",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "debt_end": {
+          "meaning": "Sum at macro end",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "debt_positive": {
+          "meaning": "Positive modes at macro end",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_openings": {
+          "meaning": "Sum of zero-to-positive transitions over substeps or entire branch (not distinct mode count)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_closures": {
+          "meaning": "Sum of positive-to-zero transitions over substeps or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_variation": {
+          "meaning": "Sum of absolute mode-wise changes across all substeps of macro/branch",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        }
+      }
+    },
+    "field_fork_summary.csv": {
+      "primary_key": [
+        "Q",
+        "start_state",
+        "policy"
+      ],
+      "filter_and_source": "One row per checkpoint/policy over entire equal-time branch.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "start_state": {
+          "meaning": "Number of accepted updates before the branch; initial shared state",
+          "units": "accepted state index",
+          "missing": "not expected"
+        },
+        "policy": {
+          "meaning": "Prescribed macro-partition rule: observed, hold_previous_cap, safe_sampled_cap, subdivide_2/4/8",
+          "units": "category",
+          "missing": "not expected"
+        },
+        "macro_steps": {
+          "meaning": "Number of reference macro intervals in branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "substeps": {
+          "meaning": "Number of prescribed substeps in macro or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "elapsed": {
+          "meaning": "Elapsed numerical relaxation time since branch start",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "initial_force": {
+          "meaning": "Force norm at common checkpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "terminal_force": {
+          "meaning": "Force norm at common terminal time",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "terminal_force_ratio": {
+          "meaning": "Terminal force divided by initial branch force",
+          "units": "dimensionless",
+          "missing": "blank if zero initial force"
+        },
+        "path": {
+          "meaning": "Sum of charge-normalized field displacement norms after floor and normalization across macro or branch",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "net_displacement": {
+          "meaning": "Norm of final field minus shared checkpoint",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "distance_to_observed": {
+          "meaning": "Norm of difference from observed-policy field at identical time, zero for observed policy",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "max_distance_to_observed": {
+          "meaning": "Maximum matched-time norm of branch deviation from observed across macro endpoints",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "force_proxy": {
+          "meaning": "Sum of h times measured relative force norm over substeps (macro or branch)",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "path_over_proxy": {
+          "meaning": "Measured cumulative branch path divided by integrated force proxy",
+          "units": "dimensionless",
+          "missing": "blank if zero proxy"
+        },
+        "correction_path": {
+          "meaning": "Sum of norms of final normalized field minus raw update",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "floor_path": {
+          "meaning": "Sum of norms of floor adjustments relative to raw step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "renorm_path": {
+          "meaning": "Sum of norms of normalization adjustments relative to floored step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "max_force": {
+          "meaning": "Maximum force norm over entire branch",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "min_force": {
+          "meaning": "Minimum force norm over entire branch",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "energy_change": {
+          "meaning": "Terminal minus initial diagnostic energy (signed)",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "energy_increase_count": {
+          "meaning": "Count of substeps with \u0394E > 64 machine eps \u00d7 max(1,|E_before|)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "max_energy_increase": {
+          "meaning": "Largest positive substep energy increase, or zero",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "max_charge_relative_error": {
+          "meaning": "Maximum absolute relative charge error after normalization over substeps of macro/branch",
+          "units": "dimensionless",
+          "missing": "not expected"
+        },
+        "strict_residence_macro_fraction": {
+          "meaning": "Fraction of common macro intervals satisfying strict_residence_all_substeps",
+          "units": "dimensionless",
+          "missing": "not expected"
+        },
+        "debt_openings": {
+          "meaning": "Sum of zero-to-positive transitions over substeps or entire branch (not distinct mode count)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_closures": {
+          "meaning": "Sum of positive-to-zero transitions over substeps or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_variation": {
+          "meaning": "Sum of absolute mode-wise changes across all substeps of macro/branch",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "terminal_debt": {
+          "meaning": "Sum at branch terminal time",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "terminal_positive_modes": {
+          "meaning": "Positive sampled modes at branch endpoint",
+          "units": "count",
+          "missing": "not expected"
+        }
+      }
+    },
+    "checkpoint_diagnostics.csv": {
+      "primary_key": [
+        "Q",
+        "start_state"
+      ],
+      "filter_and_source": "One row per reference checkpoint; analytic JVP and measured field scalars.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "start_state": {
+          "meaning": "Number of accepted updates before the branch; initial shared state",
+          "units": "accepted state index",
+          "missing": "not expected"
+        },
+        "force": {
+          "meaning": "Field force norm at checkpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "lambda_multiplier": {
+          "meaning": "Original constraint Lagrange multiplier at checkpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "energy": {
+          "meaning": "Original solver diagnostic energy at checkpoint",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "charge": {
+          "meaning": "Measured axisymmetric integral of rho squared",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "tangency_ip": {
+          "meaning": "Charge-normalized inner product <rho,F> (signed tangency residual)",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "instantaneous_log_force_rate": {
+          "meaning": "Analytic local derivative <F,J[F]>/<F,F> of log relative force for charge-tangent numerical flow",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank if zero force"
+        },
+        "jvp_relative_norm": {
+          "meaning": "Charge-normalized norm of J[F] divided by force norm",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank if zero force"
+        },
+        "initial_debt": {
+          "meaning": "Sum at checkpoint",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "initial_positive_modes": {
+          "meaning": "Positive sampled modes at checkpoint",
+          "units": "count",
+          "missing": "not expected"
+        }
+      }
+    },
+    "subdivision_convergence.csv": {
+      "primary_key": [
+        "Q",
+        "start_state",
+        "coarse",
+        "fine"
+      ],
+      "filter_and_source": "One row per successive refinement pair at common terminal time.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "start_state": {
+          "meaning": "Number of accepted updates before the branch; initial shared state",
+          "units": "accepted state index",
+          "missing": "not expected"
+        },
+        "coarse": {
+          "meaning": "Coarser subdivision policy",
+          "units": "category",
+          "missing": "not expected"
+        },
+        "fine": {
+          "meaning": "Next finer subdivision policy",
+          "units": "category",
+          "missing": "not expected"
+        },
+        "endpoint_distance": {
+          "meaning": "Norm of difference between coarse and fine terminal field arrays",
+          "units": "dimensionless charge-normalized field norm (force_abs_difference is inverse numerical relaxation time)",
+          "missing": "not expected"
+        },
+        "path_abs_difference": {
+          "meaning": "Absolute difference of total measured paths",
+          "units": "dimensionless charge-normalized field norm (force_abs_difference is inverse numerical relaxation time)",
+          "missing": "not expected"
+        },
+        "force_abs_difference": {
+          "meaning": "Absolute difference of terminal force norms",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        }
+      }
+    },
+    "checkpoint_first_macro.csv": {
+      "primary_key": [
+        "Q",
+        "start_state",
+        "policy",
+        "step"
+      ],
+      "filter_and_source": "Subset of field_macro_steps where step=start_state+1; local same-state fork at every checkpoint, including event sections.",
+      "columns": {
+        "Q": {
+          "meaning": "Constrained charge target (case identifier)",
+          "units": "model charge",
+          "missing": "not expected"
+        },
+        "start_state": {
+          "meaning": "Number of accepted updates before the branch; initial shared state",
+          "units": "accepted state index",
+          "missing": "not expected"
+        },
+        "policy": {
+          "meaning": "Prescribed macro-partition rule: observed, hold_previous_cap, safe_sampled_cap, subdivide_2/4/8",
+          "units": "category",
+          "missing": "not expected"
+        },
+        "step": {
+          "meaning": "One-based index of accepted reference update; endpoint is state with same index",
+          "units": "accepted update index",
+          "missing": "not expected"
+        },
+        "elapsed": {
+          "meaning": "Elapsed numerical relaxation time since branch start",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "macro_dt": {
+          "meaning": "Original round-trip v43a duration of common reference interval",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "substeps": {
+          "meaning": "Number of prescribed substeps in macro or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "sub_dt": {
+          "meaning": "Equal substep duration inside current macro interval",
+          "units": "numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_start": {
+          "meaning": "Field force norm at macro start",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_end": {
+          "meaning": "Field force norm at macro end",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_max": {
+          "meaning": "Maximum field force norm over macro start and every substep endpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_min": {
+          "meaning": "Minimum field force norm over macro start and every substep endpoint",
+          "units": "inverse numerical relaxation time",
+          "missing": "not expected"
+        },
+        "force_log_rate": {
+          "meaning": "log(F_end/F_start) / macro_dt",
+          "units": "inverse numerical relaxation time",
+          "missing": "blank if force denominator/numerator zero"
+        },
+        "force_direction_cos": {
+          "meaning": "Ambient charge-weighted cosine of pre/post macro force vectors",
+          "units": "dimensionless",
+          "missing": "blank if zero vector"
+        },
+        "path": {
+          "meaning": "Sum of charge-normalized field displacement norms after floor and normalization across macro or branch",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "net_macro": {
+          "meaning": "Charge-normalized norm of macro endpoint minus macro start",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "raw_path": {
+          "meaning": "Sum of norms of actual floating-point unnormalized raw updates",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "force_proxy": {
+          "meaning": "Sum of h times measured relative force norm over substeps (macro or branch)",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "floor_path": {
+          "meaning": "Sum of norms of floor adjustments relative to raw step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "renorm_path": {
+          "meaning": "Sum of norms of normalization adjustments relative to floored step",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "correction_path": {
+          "meaning": "Sum of norms of final normalized field minus raw update",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "cumulative_path": {
+          "meaning": "Accumulated measured field path since branch start",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "net_from_start": {
+          "meaning": "Norm of current macro endpoint minus shared start field",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "distance_to_observed": {
+          "meaning": "Norm of difference from observed-policy field at identical time, zero for observed policy",
+          "units": "dimensionless charge-normalized field norm",
+          "missing": "not expected"
+        },
+        "energy_start": {
+          "meaning": "Original solver diagnostic energy at macro start",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "energy_end": {
+          "meaning": "Original solver diagnostic energy at macro end",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "energy_increase_count": {
+          "meaning": "Count of substeps with \u0394E > 64 machine eps \u00d7 max(1,|E_before|)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "max_energy_increase": {
+          "meaning": "Largest positive substep energy increase, or zero",
+          "units": "model energy",
+          "missing": "not expected"
+        },
+        "max_charge_relative_error": {
+          "meaning": "Maximum absolute relative charge error after normalization over substeps of macro/branch",
+          "units": "dimensionless",
+          "missing": "not expected"
+        },
+        "strict_residence_all_substeps": {
+          "meaning": "True only if both endpoint forces <1e-7 and substep |\u0394E/E|<1e-11 for every substep in macro",
+          "units": "boolean",
+          "missing": "not expected"
+        },
+        "debt_start": {
+          "meaning": "Sum at branch macro start",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "debt_end": {
+          "meaning": "Sum at macro end",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        },
+        "debt_positive": {
+          "meaning": "Positive modes at macro end",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_openings": {
+          "meaning": "Sum of zero-to-positive transitions over substeps or entire branch (not distinct mode count)",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_closures": {
+          "meaning": "Sum of positive-to-zero transitions over substeps or entire branch",
+          "units": "count",
+          "missing": "not expected"
+        },
+        "debt_variation": {
+          "meaning": "Sum of absolute mode-wise changes across all substeps of macro/branch",
+          "units": "dimensionless log multiplier (summed across sampled modes)",
+          "missing": "not expected"
+        }
+      }
+    }
+  },
+  "other_outputs": {
+    "reference_checkpoints.npz": "Full reconstructed fields, keys state_<accepted_state>, shape (400,400), original R,z axis order, model field amplitude.",
+    "fork_terminal_fields.npz": "Full field endpoint arrays keyed state_<accepted_state>_<policy>, same shape/order/units.",
+    "run_report.json": "Classification, provenance, reference protocol, thresholds, row counts, local opening events and replay parity.",
+    "scientific_summary.json": "Report plus branch summaries, checkpoint diagnostics and refinement comparisons; JSON null is undefined.",
+    "replay_parity.json": "Initial hash check, force/\u03bb/energy error bounds and selected checkpoint indices."
+  }
+}

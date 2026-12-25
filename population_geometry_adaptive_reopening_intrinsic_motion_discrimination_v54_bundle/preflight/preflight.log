@@ -1,0 +1,10 @@
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+V54 SELF TEST PASS: original short replay parity, normalized displacement, analytic JVP relative error 5.019839403148384e-08 equal-time fork, threshold, checkpoint replay
+Q1269 terminal residence start state 115054; openings at updates [115201, 115251]; checkpoints [115054, 115065, 115200, 115250]
+V54 COMPLETE 1269 CLOCK_SURROGATE_ATTRIBUTION_ONLY {'opening_attribution': 206}
+Q216 terminal residence start state 176028; openings at updates []; checkpoints [176028]
+V54 COMPLETE 216 CLOCK_SURROGATE_ATTRIBUTION_ONLY {'opening_attribution': 4}

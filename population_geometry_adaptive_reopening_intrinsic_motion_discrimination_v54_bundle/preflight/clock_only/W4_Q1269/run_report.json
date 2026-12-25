@@ -1,0 +1,113 @@
+{
+  "Q": 1269,
+  "Winding": 4,
+  "classification": "CLOCK_SURROGATE_ATTRIBUTION_ONLY",
+  "v43a_entries": 13,
+  "v43a_manifest_sha256": "08da6d7b9bcf2eae1a9ecb7acb3d4f5ea3e9d35d5e3f9f0fad3631f1a1d38241",
+  "v53_entries": 12,
+  "v53_manifest_sha256": "c44f64e39e6ba5c91906169a35301124ebf179383343c52fdef4dae6d9223170",
+  "v52_manifest_sha256": "7f147da3abbbeeab14f55d07a78820de4da59016ca2378a11414bbf220afe9c9",
+  "reference_protocol": {
+    "initialization": "gaussian_ring_then_floor_and_normalize; no continuation",
+    "grid": [
+      400,
+      400
+    ],
+    "domain": [
+      0.2,
+      20.0,
+      20.0
+    ],
+    "potential": [
+      1.0,
+      1.0,
+      0.5
+    ],
+    "dt_init": 0.0001,
+    "dt_min": 1e-07,
+    "dt_max": 0.005,
+    "max_steps": 1000000,
+    "report_every": 500,
+    "tol_rel_E": 1e-11,
+    "tol_force": 5e-08,
+    "numpy": "2.4.1",
+    "python": "3.13.18",
+    "original_solver_sha256": "8cf16e62cbfb6049fb72e985df4ca556ffa3b4ab6696fca2724b47ef35e36d28",
+    "instrumented_solver_sha256": "86aa2c86284168ef6ec96251880e00d8d833304803528fbf1945fb7f7f7db491"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "v53_reference_scalar_max_errors": {
+    "dt": 9.996344030316351e-17,
+    "force_pre": 1.7763568394002505e-15,
+    "force_post": 1.7763568394002505e-15,
+    "relE": 9.98821251402271e-17
+  },
+  "terminal_residence_start_state": 115054,
+  "checkpoint_states": [
+    115054,
+    115065,
+    115200,
+    115250
+  ],
+  "opening_events": [
+    {
+      "Q": 1269,
+      "step": 115201,
+      "dt": 0.001056284811068,
+      "previous_dt": 0.000880237342557,
+      "dt_ratio": 1.200000000000023,
+      "force_pre": 5.0765542e-08,
+      "force_post": 5.0752713e-08,
+      "positive_before": 0,
+      "positive_after": 33,
+      "opened": 33,
+      "closed": 0,
+      "predicted_opened": 33,
+      "held_previous_opened": 0,
+      "opening_lambda_min": 1895.922707921227,
+      "opening_lambda_max": 2022.311238237362,
+      "stability_boundary_lambda": 1893.428722105026,
+      "debt_before": 0.0,
+      "debt_after": 2.190891962723981,
+      "held_previous_debt": 0.0
+    },
+    {
+      "Q": 1269,
+      "step": 115251,
+      "dt": 0.001267541773282,
+      "previous_dt": 0.001056284811068,
+      "dt_ratio": 1.199999999999943,
+      "force_pre": 5.0128068e-08,
+      "force_post": 5.0112868e-08,
+      "positive_before": 33,
+      "positive_after": 114,
+      "opened": 81,
+      "closed": 0,
+      "predicted_opened": 81,
+      "held_previous_opened": 0,
+      "opening_lambda_min": 1579.9338262645456,
+      "opening_lambda_max": 1891.952144813584,
+      "stability_boundary_lambda": 1577.8572684209296,
+      "debt_before": 109.54459813619906,
+      "debt_after": 136.83223751910373,
+      "held_previous_debt": 111.73549009892463
+    }
+  ],
+  "replay_parity": null,
+  "limitations": [
+    "Frozen sampled diffusion debt is a deterministic clock functional, not a measured physical mode amplitude.",
+    "The replay fixes accepted dt from the reference; rejected trials leave rho unchanged. No counterfactual adaptive feedback is inferred.",
+    "Field displacement is measured for the constrained numerical gradient flow, not physical time evolution.",
+    "The original energy diagnostic uses centered gradients, unlike the conservative functional derivative. Energy monotonicity is diagnostic, not an exact variational identity.",
+    "Floors and renormalization are applied at every substep. Forks are prescribed-clock trajectories, not the original adaptive solver.",
+    "Common macro endpoints match elapsed numerical time, not accepted-update counts. Finer substeps are a sensitivity test, not a certified continuum solution.",
+    "No time beyond reference stop is claimed; exhaustion is not established by finite persistence or a small residual."
+  ],
+  "rows": {
+    "opening_attribution": 206
+  }
+}

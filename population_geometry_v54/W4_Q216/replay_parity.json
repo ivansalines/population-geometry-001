@@ -1,0 +1,16 @@
+{
+  "Q": 216,
+  "accepted": 176032,
+  "initial_hash_match": true,
+  "max_force_pre_abs_error": 0.0,
+  "max_lambda_pre_abs_error": 0.0,
+  "max_checked_energy_abs_error": 0.0,
+  "terminal_force": 4.9912049896824525e-08,
+  "terminal_energy": 107.17022103213706,
+  "terminal_Q": 215.99999999999997,
+  "terminal_field_sha256": "9a6e3ec303cdfcd7bf3903bd4cd1982e7a6a19f93ae8a3afad7f0c00bda2f5c4",
+  "checkpoint_states": [
+    176028,
+    176032
+  ]
+}

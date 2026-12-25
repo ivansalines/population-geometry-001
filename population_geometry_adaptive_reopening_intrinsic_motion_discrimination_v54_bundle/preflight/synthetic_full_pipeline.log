@@ -1,0 +1,14 @@
+Q216 start=0 observed: substeps=3, path=0.00013709566, final F=0.342660889, opened=0
+Q216 start=0 hold_previous_cap: substeps=4, path=0.000137092814, final F=0.342660893, opened=0
+Q216 start=0 safe_sampled_cap: substeps=3, path=0.00013709566, final F=0.342660889, opened=0
+Q216 start=0 subdivide_2: substeps=6, path=0.000137091392, final F=0.342660895, opened=0
+Q216 start=0 subdivide_4: substeps=12, path=0.000137089258, final F=0.342660898, opened=0
+Q216 start=0 subdivide_8: substeps=24, path=0.000137088191, final F=0.342660899, opened=0
+Q216 start=1 observed: substeps=2, path=0.000102818187, final F=0.342660889, opened=0
+Q216 start=1 hold_previous_cap: substeps=3, path=0.000102815341, final F=0.342660893, opened=0
+Q216 start=1 safe_sampled_cap: substeps=2, path=0.000102818187, final F=0.342660889, opened=0
+Q216 start=1 subdivide_2: substeps=4, path=0.00010281463, final F=0.342660894, opened=0
+Q216 start=1 subdivide_4: substeps=8, path=0.000102812852, final F=0.342660897, opened=0
+Q216 start=1 subdivide_8: substeps=16, path=0.000102811963, final F=0.342660898, opened=0
+SYNTHETIC FULL FIELD PIPELINE PASS (3 steps only; not historical)
+CSV schema and primary keys PASS {'field_macro_steps': 30, 'field_fork_summary': 12, 'checkpoint_diagnostics': 2, 'subdivision_convergence': 6, 'checkpoint_first_macro': 12}

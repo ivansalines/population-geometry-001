@@ -1,0 +1,18 @@
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+V54 SELF TEST PASS: original short replay parity, normalized displacement, analytic JVP relative error 5.019839403148384e-08 equal-time fork, threshold, checkpoint replay
+Q1269 initial field SHA match=False expected=a73dd4232f5b6e935498c4e258e227a4f4561a7eb9555a50775382a0ba007e74 actual=92b57eb74fd1eb8b5345fec1265396b4ce3037275ea0e2f13089a65ec68edb88 numpy=2.3.5
+Q216 initial field SHA match=False expected=be6063d9bec73318da25a446cabbac6d2bda1b6fdd8380ae2d034b202ecfcc73 actual=0cba5f3499506c2c20017c140d61af29c627b186f9d47f186931474c310d1689 numpy=2.3.5
+Traceback (most recent call last):
+  File "/mnt/data/work54/population_geometry_adaptive_reopening_intrinsic_motion_discrimination_v54_bundle/scripts/inspect_population_geometry_v54.py", line 272, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/work54/population_geometry_adaptive_reopening_intrinsic_motion_discrimination_v54_bundle/scripts/inspect_population_geometry_v54.py", line 249, in main
+    if not ok:raise RuntimeError('Initial field hash differs; reproduce reference Python/NumPy/platform before field audit')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Initial field hash differs; reproduce reference Python/NumPy/platform before field audit
+
+Exit code: 1 (local environment differs; no full field replay attempted)

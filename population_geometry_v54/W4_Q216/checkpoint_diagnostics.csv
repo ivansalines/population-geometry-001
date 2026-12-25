@@ -1,0 +1,2 @@
+Q,start_state,force,lambda_multiplier,energy,charge,tangency_ip,instantaneous_log_force_rate,jvp_relative_norm,initial_debt,initial_positive_modes
+216,176028,6.6478184014674e-08,0.9415210996127414,107.17022103213749,215.99999999999997,-6.756437439734374e-17,-879.0906845960515,1331.129817379125,369.3852218856264,47

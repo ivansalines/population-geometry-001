@@ -1,0 +1,98 @@
+./ENVIRONMENT.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_v53_sendback.zip: OK
+./inputs/reference_v43a_sendback.zip: OK
+./inputs/terminal_spectrum_v52.csv: OK
+./inputs/v52_output_sha256.txt: OK
+./preflight/clock_only/W4_Q1269/SCIENTIFIC_REPORT.md: OK
+./preflight/clock_only/W4_Q1269/csv_dictionary.json: OK
+./preflight/clock_only/W4_Q1269/opening_attribution.csv: OK
+./preflight/clock_only/W4_Q1269/output_sha256.txt: OK
+./preflight/clock_only/W4_Q1269/reopening_discrimination.png: OK
+./preflight/clock_only/W4_Q1269/run_report.json: OK
+./preflight/clock_only/W4_Q1269/scientific_summary.json: OK
+./preflight/clock_only/W4_Q216/SCIENTIFIC_REPORT.md: OK
+./preflight/clock_only/W4_Q216/csv_dictionary.json: OK
+./preflight/clock_only/W4_Q216/opening_attribution.csv: OK
+./preflight/clock_only/W4_Q216/output_sha256.txt: OK
+./preflight/clock_only/W4_Q216/reopening_discrimination.png: OK
+./preflight/clock_only/W4_Q216/run_report.json: OK
+./preflight/clock_only/W4_Q216/scientific_summary.json: OK
+./preflight/initial_hash_local.log: OK
+./preflight/preflight.log: OK
+./preflight/synthetic_full_pipeline.log: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+./scripts/toroid_solver_rigorous_par_instrumented.py: OK
+
+=== Aggressive relaxation to Q = 216 ===
+Initial: E=1.542170810809e+02, Q=2.160000000000e+02, dt=1.000e-04
+ step=     1  E=1.542145499845e+02  Q=2.160000000000e+02  λ=1.331124e+00  dt=1.000e-04  relΔE=1.641e-05  ||F||=3.428e-01
+ Warning: reached max_steps in aggressive mode without full convergence.
+V54 SELF TEST PASS: original short replay parity, normalized displacement, analytic JVP relative error 5.019934867389123e-08 equal-time fork, threshold, checkpoint replay
+Q1269 terminal residence start state 115054; openings at updates [115201, 115251]; checkpoints [115054, 115065, 115200, 115250]
+Q1269 reference accepted replay 10000/115260, F=0.051460134
+Q1269 reference accepted replay 20000/115260, F=0.0335547055
+Q1269 reference accepted replay 30000/115260, F=0.0276273703
+Q1269 reference accepted replay 40000/115260, F=0.0347670996
+Q1269 reference accepted replay 50000/115260, F=0.0525822417
+Q1269 reference accepted replay 60000/115260, F=0.0175233742
+Q1269 reference accepted replay 70000/115260, F=0.0018904139
+Q1269 reference accepted replay 80000/115260, F=0.000177290995
+Q1269 reference accepted replay 90000/115260, F=1.69408003e-05
+Q1269 reference accepted replay 100000/115260, F=1.65265194e-06
+Q1269 reference accepted replay 110000/115260, F=1.65509053e-07
+Q1269 start=115054 observed: substeps=206, path=8.90181846e-09, final F=4.99800763e-08, opened=114
+Q1269 start=115054 hold_previous_cap: substeps=376, path=8.90138799e-09, final F=4.99763679e-08, opened=0
+Q1269 start=115054 safe_sampled_cap: substeps=472, path=8.89863571e-09, final F=4.99763936e-08, opened=0
+Q1269 start=115054 subdivide_2: substeps=412, path=8.89870728e-09, final F=4.99763764e-08, opened=0
+Q1269 start=115054 subdivide_4: substeps=824, path=8.89791129e-09, final F=4.99764317e-08, opened=0
+Q1269 start=115054 subdivide_8: substeps=1648, path=8.89758277e-09, final F=4.99764594e-08, opened=0
+Q1269 start=115065 observed: substeps=195, path=8.54573535e-09, final F=4.99800763e-08, opened=114
+Q1269 start=115065 hold_previous_cap: substeps=365, path=8.54530489e-09, final F=4.99763679e-08, opened=0
+Q1269 start=115065 safe_sampled_cap: substeps=450, path=8.54521022e-09, final F=4.99763906e-08, opened=0
+Q1269 start=115065 subdivide_2: substeps=390, path=8.5452818e-09, final F=4.99763735e-08, opened=0
+Q1269 start=115065 subdivide_4: substeps=780, path=8.54505679e-09, final F=4.99764273e-08, opened=0
+Q1269 start=115065 subdivide_8: substeps=1560, path=8.54494404e-09, final F=4.99764543e-08, opened=0
+Q1269 start=115200 observed: substeps=60, path=3.29914223e-09, final F=4.99800763e-08, opened=114
+Q1269 start=115200 hold_previous_cap: substeps=120, path=3.29892397e-09, final F=4.99763172e-08, opened=0
+Q1269 start=115200 safe_sampled_cap: substeps=180, path=3.2988524e-09, final F=4.99763343e-08, opened=0
+Q1269 start=115200 subdivide_2: substeps=120, path=3.29892397e-09, final F=4.99763172e-08, opened=0
+Q1269 start=115200 subdivide_4: substeps=240, path=3.29881658e-09, final F=4.99763429e-08, opened=0
+Q1269 start=115200 subdivide_8: substeps=480, path=3.29876308e-09, final F=4.99763557e-08, opened=0
+Q1269 start=115250 observed: substeps=10, path=6.34531303e-10, final F=4.99800763e-08, opened=81
+Q1269 start=115250 hold_previous_cap: substeps=20, path=6.34479819e-10, final F=4.99762772e-08, opened=0
+Q1269 start=115250 safe_sampled_cap: substeps=30, path=6.34463805e-10, final F=4.99762811e-08, opened=0
+Q1269 start=115250 subdivide_2: substeps=20, path=6.34479819e-10, final F=4.99762772e-08, opened=0
+Q1269 start=115250 subdivide_4: substeps=40, path=6.3445581e-10, final F=4.9976283e-08, opened=0
+Q1269 start=115250 subdivide_8: substeps=80, path=6.34443788e-10, final F=4.99762859e-08, opened=0
+V54 COMPLETE 1269 AUTHENTICATED_CONSTRAINED_NUMERICAL_FLOW_FORKS_ONLY {'opening_attribution': 206, 'field_macro_steps': 2826, 'field_fork_summary': 24, 'checkpoint_diagnostics': 4, 'subdivision_convergence': 12, 'checkpoint_first_macro': 24}
+Q216 terminal residence start state 176028; openings at updates []; checkpoints [176028]
+Q216 reference accepted replay 10000/176032, F=0.0664969594
+Q216 reference accepted replay 20000/176032, F=0.102019642
+Q216 reference accepted replay 30000/176032, F=0.0422229147
+Q216 reference accepted replay 40000/176032, F=0.0250362928
+Q216 reference accepted replay 50000/176032, F=0.00451868074
+Q216 reference accepted replay 60000/176032, F=0.00131100002
+Q216 reference accepted replay 70000/176032, F=0.000470816717
+Q216 reference accepted replay 80000/176032, F=0.000189388915
+Q216 reference accepted replay 90000/176032, F=0.00016822558
+Q216 reference accepted replay 100000/176032, F=3.28593049e-05
+Q216 reference accepted replay 110000/176032, F=1.38779781e-05
+Q216 reference accepted replay 120000/176032, F=5.86422181e-06
+Q216 reference accepted replay 130000/176032, F=2.49479442e-06
+Q216 reference accepted replay 140000/176032, F=2.18742389e-05
+Q216 reference accepted replay 150000/176032, F=4.52294916e-07
+Q216 reference accepted replay 160000/176032, F=1.93961513e-07
+Q216 reference accepted replay 170000/176032, F=8.3143712e-08
+Q216 start=176028 observed: substeps=4, path=1.44482325e-10, final F=4.99120499e-08, opened=0
+Q216 start=176028 hold_previous_cap: substeps=4, path=1.44482325e-10, final F=4.99120499e-08, opened=0
+Q216 start=176028 safe_sampled_cap: substeps=8, path=1.38238866e-10, final F=4.99091595e-08, opened=0
+Q216 start=176028 subdivide_2: substeps=8, path=1.38238866e-10, final F=4.99091595e-08, opened=0
+Q216 start=176028 subdivide_4: substeps=16, path=1.37138883e-10, final F=4.99092044e-08, opened=0
+Q216 start=176028 subdivide_8: substeps=32, path=1.36735734e-10, final F=4.9909326e-08, opened=0
+V54 COMPLETE 216 AUTHENTICATED_CONSTRAINED_NUMERICAL_FLOW_FORKS_ONLY {'opening_attribution': 4, 'field_macro_steps': 24, 'field_fork_summary': 6, 'checkpoint_diagnostics': 1, 'subdivision_convergence': 3, 'checkpoint_first_macro': 6}
