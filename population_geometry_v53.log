@@ -1,0 +1,12 @@
+./ENVIRONMENT.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_v52_compact.zip: OK
+./preflight.log: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/run_on_server.sh: OK
+V53 SELF TEST PASS: reflected spectrum, L1 variation and residence boundaries
+Q216: 176032 accepted steps; authenticated spectral replay {'terminal': 0.0, 'sum': 0.0, 'max': 0.0, 'count_mismatch': 0}
+Q1269: 115260 accepted steps; authenticated spectral replay {'terminal': 0.0, 'sum': 0.0, 'max': 0.0, 'count_mismatch': 0}
+V53 COMPLETE {"residence_episodes": 2364, "residence_summary": 30, "matched_duration_windows": 16498, "residence_age": 137991, "step_activity": 291292, "terminal_occupancy_windows": 150, "window_comparison": 450}

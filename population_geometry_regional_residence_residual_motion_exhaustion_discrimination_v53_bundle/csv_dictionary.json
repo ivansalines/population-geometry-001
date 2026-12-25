@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "generator": "scripts/inspect_population_geometry_v53.py",
+  "missing_values": "Blank CSV cell = unavailable or undefined, not zero. Boolean True/False. Initial prefix age -1 is a defined sentinel.",
+  "sign_conventions": "Birth and release magnitudes nonnegative. Net=end-start signed. Debt activity dimensionless; adaptive time not physical.",
+  "files": {
+    "residence_episodes.csv": {
+      "key": "Q basis force_multiplier episode",
+      "filter": "All maximal consecutive eligible updates; no interpolation between accepted updates.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "basis": {
+          "meaning": "Force membership endpoint convention: pre, post, both",
+          "units": "category"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "episode": {
+          "meaning": "Consecutive eligible run index within Q/basis/threshold; 1-based",
+          "units": "index"
+        },
+        "right_censored": {
+          "meaning": "Episode touches observed solver stop; continuation unknown",
+          "units": "boolean"
+        },
+        "left_censored": {
+          "meaning": "Episode starts at first recorded update",
+          "units": "boolean"
+        },
+        "start_step": {
+          "meaning": "First included accepted update, inclusive",
+          "units": "step"
+        },
+        "end_step": {
+          "meaning": "Last included accepted update, inclusive",
+          "units": "step"
+        },
+        "n_steps": {
+          "meaning": "Number of included accepted updates",
+          "units": "count"
+        },
+        "duration": {
+          "meaning": "Sum of accepted dt in interval",
+          "units": "numerical time"
+        },
+        "force_start": {
+          "meaning": "Pre-update force at first included update",
+          "units": "model force"
+        },
+        "force_end": {
+          "meaning": "Post-update force at last included update",
+          "units": "model force"
+        },
+        "force_ratio": {
+          "meaning": "End force divided by start force; undefined if start zero",
+          "units": "dimensionless"
+        },
+        "force_proxy_path": {
+          "meaning": "Sum dt*force_pre, not measured field path",
+          "units": "force times numerical time"
+        },
+        "force_proxy_rate": {
+          "meaning": "Force proxy path divided by duration",
+          "units": "model force"
+        },
+        "relE_activity": {
+          "meaning": "Sum absolute per-update relative energy change",
+          "units": "dimensionless"
+        },
+        "relE_rate": {
+          "meaning": "Relative energy activity divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_start": {
+          "meaning": "Total debt before first included update; zero before first update",
+          "units": "dimensionless"
+        },
+        "debt_end": {
+          "meaning": "Total debt after last included update",
+          "units": "dimensionless"
+        },
+        "debt_net": {
+          "meaning": "End minus start debt (signed)",
+          "units": "dimensionless"
+        },
+        "debt_birth": {
+          "meaning": "Sum positive increments of all sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_release": {
+          "meaning": "Sum magnitudes of negative increments of sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_variation": {
+          "meaning": "Debt birth plus release; L1 turnover",
+          "units": "dimensionless"
+        },
+        "debt_rate": {
+          "meaning": "L1 debt variation divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_net_fraction": {
+          "meaning": "Absolute net debt change divided by L1 turnover; undefined if turnover zero",
+          "units": "dimensionless"
+        },
+        "opened_modes": {
+          "meaning": "Number of zero-to-positive sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "closed_modes": {
+          "meaning": "Number of positive-to-zero sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "zero_debt_steps": {
+          "meaning": "Included post-update states with no positive sampled debt",
+          "units": "count"
+        },
+        "positive_debt_steps": {
+          "meaning": "Included post-update states with at least one positive sampled debt",
+          "units": "count"
+        },
+        "start_cycle": {
+          "meaning": "Rejection cycle ID at first included update",
+          "units": "index"
+        },
+        "end_cycle": {
+          "meaning": "Rejection cycle ID at last included update",
+          "units": "index"
+        },
+        "start_age": {
+          "meaning": "Age since last rejection at first included update",
+          "units": "step"
+        },
+        "end_age": {
+          "meaning": "Age since last rejection at last included update",
+          "units": "step"
+        },
+        "cycle_transitions": {
+          "meaning": "Count adjacent included updates with different cycle IDs",
+          "units": "count"
+        },
+        "dt_changes": {
+          "meaning": "Count adjacent included updates with different accepted dt",
+          "units": "count"
+        }
+      }
+    },
+    "residence_summary.csv": {
+      "key": "Q basis force_multiplier",
+      "filter": "One row per threshold and endpoint convention; missing terminal metrics if absent.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "basis": {
+          "meaning": "Force membership endpoint convention: pre, post, both",
+          "units": "category"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "episodes": {
+          "meaning": "Number of maximal eligible episodes",
+          "units": "count"
+        },
+        "eligible_steps": {
+          "meaning": "Total eligible accepted updates",
+          "units": "count"
+        },
+        "eligible_duration": {
+          "meaning": "Total dt of eligible updates",
+          "units": "numerical time"
+        },
+        "internal_episodes": {
+          "meaning": "Episodes not touching terminal stop",
+          "units": "count"
+        },
+        "terminal_steps": {
+          "meaning": "Length of right-censored terminal episode, zero if absent",
+          "units": "count"
+        },
+        "terminal_duration": {
+          "meaning": "Duration of right-censored episode, zero if absent",
+          "units": "numerical time"
+        },
+        "terminal_debt_variation": {
+          "meaning": "L1 debt turnover in terminal episode",
+          "units": "dimensionless"
+        },
+        "terminal_opened": {
+          "meaning": "Zero-to-positive transitions in terminal episode",
+          "units": "count"
+        },
+        "terminal_closed": {
+          "meaning": "Positive-to-zero transitions in terminal episode",
+          "units": "count"
+        },
+        "terminal_force_proxy_rate": {
+          "meaning": "Mean time-weighted force proxy in terminal episode",
+          "units": "model force"
+        },
+        "terminal_debt_rate": {
+          "meaning": "L1 debt turnover divided by terminal duration",
+          "units": "1/numerical time"
+        },
+        "terminal_zero_steps": {
+          "meaning": "Zero-debt post-update snapshots in terminal episode",
+          "units": "count"
+        }
+      }
+    },
+    "step_activity.csv.gz": {
+      "key": "Q step",
+      "filter": "All accepted updates; inherited v52 clock, reconstructed surrogate.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "step": {
+          "meaning": "Accepted update index, 1-based",
+          "units": "step"
+        },
+        "cycle": {
+          "meaning": "v52 rejection-cycle identifier; 0 prefix",
+          "units": "index"
+        },
+        "age": {
+          "meaning": "Accepted steps since rejection, inclusive; -1 prefix",
+          "units": "step"
+        },
+        "hold_age": {
+          "meaning": "Consecutive accepted steps at identical dt, inclusive",
+          "units": "step"
+        },
+        "time": {
+          "meaning": "Cumulative accepted dt, post-update",
+          "units": "numerical time"
+        },
+        "dt": {
+          "meaning": "Actual accepted step size",
+          "units": "numerical time"
+        },
+        "force_pre": {
+          "meaning": "Pre-update constrained force norm",
+          "units": "model force"
+        },
+        "force_post": {
+          "meaning": "Post-update constrained force norm",
+          "units": "model force"
+        },
+        "relE": {
+          "meaning": "Archived relative energy change magnitude",
+          "units": "dimensionless"
+        },
+        "positive_modes": {
+          "meaning": "Sampled debt values > 1e-9",
+          "units": "count"
+        },
+        "sum_debt": {
+          "meaning": "Sum of sampled post-update debts",
+          "units": "dimensionless"
+        },
+        "force_dt_proxy": {
+          "meaning": "dt times pre-update force; not field displacement",
+          "units": "force times numerical time"
+        },
+        "debt_birth": {
+          "meaning": "Sum positive increments of all sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_release": {
+          "meaning": "Sum magnitudes of negative increments of sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_variation": {
+          "meaning": "Debt birth plus release; L1 turnover",
+          "units": "dimensionless"
+        },
+        "opened_modes": {
+          "meaning": "Number of zero-to-positive sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "closed_modes": {
+          "meaning": "Number of positive-to-zero sampled mode transitions, may include repeats",
+          "units": "count"
+        }
+      }
+    },
+    "residence_age.csv.gz": {
+      "key": "Q force_multiplier step",
+      "filter": "Both-endpoint eligible updates only; no row outside region.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "step": {
+          "meaning": "Accepted update index, 1-based",
+          "units": "step"
+        },
+        "episode": {
+          "meaning": "Consecutive eligible run index within Q/basis/threshold; 1-based",
+          "units": "index"
+        },
+        "residence_steps": {
+          "meaning": "Inclusive age in current strict endpoint episode",
+          "units": "step"
+        },
+        "residence_time": {
+          "meaning": "Cumulative dt within current strict endpoint episode",
+          "units": "numerical time"
+        }
+      }
+    },
+    "matched_duration_windows.csv": {
+      "key": "Q force_multiplier window_type target role start_step (terminal_unavailable has no start_step)",
+      "filter": "Both-endpoint only; historical windows nonoverlapping for a fixed target, before terminal window; unavailable row has blank measurement fields. At most 256 sampled by evenly spaced chronological rank per stratum; no activity-based selection.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "window_type": {
+          "meaning": "Exposure axis: steps or time",
+          "units": "category"
+        },
+        "target": {
+          "meaning": "Minimum numerical time or exact number of accepted steps",
+          "units": "step or numerical time"
+        },
+        "role": {
+          "meaning": "terminal, historical, or terminal_unavailable",
+          "units": "category"
+        },
+        "episode": {
+          "meaning": "Consecutive eligible run index within Q/basis/threshold; 1-based",
+          "units": "index"
+        },
+        "same_terminal_episode": {
+          "meaning": "True if window belongs to right-censored episode",
+          "units": "boolean"
+        },
+        "start_step": {
+          "meaning": "First included accepted update, inclusive",
+          "units": "step"
+        },
+        "end_step": {
+          "meaning": "Last included accepted update, inclusive",
+          "units": "step"
+        },
+        "n_steps": {
+          "meaning": "Number of included accepted updates",
+          "units": "count"
+        },
+        "duration": {
+          "meaning": "Sum of accepted dt in interval",
+          "units": "numerical time"
+        },
+        "force_start": {
+          "meaning": "Pre-update force at first included update",
+          "units": "model force"
+        },
+        "force_end": {
+          "meaning": "Post-update force at last included update",
+          "units": "model force"
+        },
+        "force_ratio": {
+          "meaning": "End force divided by start force; undefined if start zero",
+          "units": "dimensionless"
+        },
+        "force_proxy_path": {
+          "meaning": "Sum dt*force_pre, not measured field path",
+          "units": "force times numerical time"
+        },
+        "force_proxy_rate": {
+          "meaning": "Force proxy path divided by duration",
+          "units": "model force"
+        },
+        "relE_activity": {
+          "meaning": "Sum absolute per-update relative energy change",
+          "units": "dimensionless"
+        },
+        "relE_rate": {
+          "meaning": "Relative energy activity divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_start": {
+          "meaning": "Total debt before first included update; zero before first update",
+          "units": "dimensionless"
+        },
+        "debt_end": {
+          "meaning": "Total debt after last included update",
+          "units": "dimensionless"
+        },
+        "debt_net": {
+          "meaning": "End minus start debt (signed)",
+          "units": "dimensionless"
+        },
+        "debt_birth": {
+          "meaning": "Sum positive increments of all sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_release": {
+          "meaning": "Sum magnitudes of negative increments of sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_variation": {
+          "meaning": "Debt birth plus release; L1 turnover",
+          "units": "dimensionless"
+        },
+        "debt_rate": {
+          "meaning": "L1 debt variation divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_net_fraction": {
+          "meaning": "Absolute net debt change divided by L1 turnover; undefined if turnover zero",
+          "units": "dimensionless"
+        },
+        "opened_modes": {
+          "meaning": "Number of zero-to-positive sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "closed_modes": {
+          "meaning": "Number of positive-to-zero sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "zero_debt_steps": {
+          "meaning": "Included post-update states with no positive sampled debt",
+          "units": "count"
+        },
+        "positive_debt_steps": {
+          "meaning": "Included post-update states with at least one positive sampled debt",
+          "units": "count"
+        },
+        "start_cycle": {
+          "meaning": "Rejection cycle ID at first included update",
+          "units": "index"
+        },
+        "end_cycle": {
+          "meaning": "Rejection cycle ID at last included update",
+          "units": "index"
+        },
+        "start_age": {
+          "meaning": "Age since last rejection at first included update",
+          "units": "step"
+        },
+        "end_age": {
+          "meaning": "Age since last rejection at last included update",
+          "units": "step"
+        },
+        "cycle_transitions": {
+          "meaning": "Count adjacent included updates with different cycle IDs",
+          "units": "count"
+        },
+        "dt_changes": {
+          "meaning": "Count adjacent included updates with different accepted dt",
+          "units": "count"
+        },
+        "available_in_stratum": {
+          "meaning": "Total candidate historical windows before chronological rank sampling within same/prior episode stratum; blank for terminal rows",
+          "units": "count"
+        }
+      }
+    },
+    "window_comparison.csv": {
+      "key": "Q force_multiplier window_type target scope",
+      "filter": "Both-endpoint only; historical rank descriptive; missing when no support or undefined measure. Empirical ranks use the sampled windows, not a population inference.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "window_type": {
+          "meaning": "Exposure axis: steps or time",
+          "units": "category"
+        },
+        "target": {
+          "meaning": "Minimum numerical time or exact number of accepted steps",
+          "units": "step or numerical time"
+        },
+        "scope": {
+          "meaning": "Historical comparison set: all, prior_episodes, same_episode",
+          "units": "category"
+        },
+        "n_historical": {
+          "meaning": "Number of selected historical windows in scope",
+          "units": "count"
+        },
+        "distinct_episodes": {
+          "meaning": "Number of distinct historical episodes represented",
+          "units": "count"
+        },
+        "terminal_available": {
+          "meaning": "Whether terminal window fits the strict endpoint episode",
+          "units": "boolean"
+        },
+        "force_proxy_rate_terminal": {
+          "meaning": "Value in terminal window for force_proxy_rate",
+          "units": "model force"
+        },
+        "force_proxy_rate_historical_median": {
+          "meaning": "Median of available historical values for force_proxy_rate",
+          "units": "model force"
+        },
+        "force_proxy_rate_historical_p05": {
+          "meaning": "5th percentile of available historical values for force_proxy_rate",
+          "units": "model force"
+        },
+        "force_proxy_rate_historical_p95": {
+          "meaning": "95th percentile of available historical values for force_proxy_rate",
+          "units": "model force"
+        },
+        "force_proxy_rate_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for force_proxy_rate",
+          "units": "dimensionless"
+        },
+        "relE_rate_terminal": {
+          "meaning": "Value in terminal window for relE_rate",
+          "units": "1/numerical time"
+        },
+        "relE_rate_historical_median": {
+          "meaning": "Median of available historical values for relE_rate",
+          "units": "1/numerical time"
+        },
+        "relE_rate_historical_p05": {
+          "meaning": "5th percentile of available historical values for relE_rate",
+          "units": "1/numerical time"
+        },
+        "relE_rate_historical_p95": {
+          "meaning": "95th percentile of available historical values for relE_rate",
+          "units": "1/numerical time"
+        },
+        "relE_rate_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for relE_rate",
+          "units": "dimensionless"
+        },
+        "debt_rate_terminal": {
+          "meaning": "Value in terminal window for debt_rate",
+          "units": "1/numerical time"
+        },
+        "debt_rate_historical_median": {
+          "meaning": "Median of available historical values for debt_rate",
+          "units": "1/numerical time"
+        },
+        "debt_rate_historical_p05": {
+          "meaning": "5th percentile of available historical values for debt_rate",
+          "units": "1/numerical time"
+        },
+        "debt_rate_historical_p95": {
+          "meaning": "95th percentile of available historical values for debt_rate",
+          "units": "1/numerical time"
+        },
+        "debt_rate_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for debt_rate",
+          "units": "dimensionless"
+        },
+        "debt_net_fraction_terminal": {
+          "meaning": "Value in terminal window for debt_net_fraction",
+          "units": "dimensionless"
+        },
+        "debt_net_fraction_historical_median": {
+          "meaning": "Median of available historical values for debt_net_fraction",
+          "units": "dimensionless"
+        },
+        "debt_net_fraction_historical_p05": {
+          "meaning": "5th percentile of available historical values for debt_net_fraction",
+          "units": "dimensionless"
+        },
+        "debt_net_fraction_historical_p95": {
+          "meaning": "95th percentile of available historical values for debt_net_fraction",
+          "units": "dimensionless"
+        },
+        "debt_net_fraction_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for debt_net_fraction",
+          "units": "dimensionless"
+        },
+        "opened_modes_terminal": {
+          "meaning": "Value in terminal window for opened_modes",
+          "units": "count"
+        },
+        "opened_modes_historical_median": {
+          "meaning": "Median of available historical values for opened_modes",
+          "units": "count"
+        },
+        "opened_modes_historical_p05": {
+          "meaning": "5th percentile of available historical values for opened_modes",
+          "units": "count"
+        },
+        "opened_modes_historical_p95": {
+          "meaning": "95th percentile of available historical values for opened_modes",
+          "units": "count"
+        },
+        "opened_modes_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for opened_modes",
+          "units": "dimensionless"
+        },
+        "closed_modes_terminal": {
+          "meaning": "Value in terminal window for closed_modes",
+          "units": "count"
+        },
+        "closed_modes_historical_median": {
+          "meaning": "Median of available historical values for closed_modes",
+          "units": "count"
+        },
+        "closed_modes_historical_p05": {
+          "meaning": "5th percentile of available historical values for closed_modes",
+          "units": "count"
+        },
+        "closed_modes_historical_p95": {
+          "meaning": "95th percentile of available historical values for closed_modes",
+          "units": "count"
+        },
+        "closed_modes_empirical_le": {
+          "meaning": "Fraction of available historical values <= terminal value for closed_modes",
+          "units": "dimensionless"
+        },
+        "n_historical_total": {
+          "meaning": "Total candidate windows in scope before sampling",
+          "units": "count"
+        }
+      }
+    },
+    "terminal_occupancy_windows.csv": {
+      "key": "Q force_multiplier window_type target",
+      "filter": "Terminal windows irrespective of strict continuous membership; only windows fitting observed trajectory. Counts exclude window entry boundary.",
+      "columns": {
+        "Q": {
+          "meaning": "Charge parameter, W=4",
+          "units": "model charge"
+        },
+        "force_multiplier": {
+          "meaning": "Multiplier of nominal 5e-8 force threshold",
+          "units": "dimensionless"
+        },
+        "window_type": {
+          "meaning": "Exposure axis: steps or time",
+          "units": "category"
+        },
+        "target": {
+          "meaning": "Minimum numerical time or exact number of accepted steps",
+          "units": "step or numerical time"
+        },
+        "start_step": {
+          "meaning": "First included accepted update, inclusive",
+          "units": "step"
+        },
+        "end_step": {
+          "meaning": "Last included accepted update, inclusive",
+          "units": "step"
+        },
+        "n_steps": {
+          "meaning": "Number of included accepted updates",
+          "units": "count"
+        },
+        "duration": {
+          "meaning": "Sum of accepted dt in interval",
+          "units": "numerical time"
+        },
+        "force_start": {
+          "meaning": "Pre-update force at first included update",
+          "units": "model force"
+        },
+        "force_end": {
+          "meaning": "Post-update force at last included update",
+          "units": "model force"
+        },
+        "force_ratio": {
+          "meaning": "End force divided by start force; undefined if start zero",
+          "units": "dimensionless"
+        },
+        "force_proxy_path": {
+          "meaning": "Sum dt*force_pre, not measured field path",
+          "units": "force times numerical time"
+        },
+        "force_proxy_rate": {
+          "meaning": "Force proxy path divided by duration",
+          "units": "model force"
+        },
+        "relE_activity": {
+          "meaning": "Sum absolute per-update relative energy change",
+          "units": "dimensionless"
+        },
+        "relE_rate": {
+          "meaning": "Relative energy activity divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_start": {
+          "meaning": "Total debt before first included update; zero before first update",
+          "units": "dimensionless"
+        },
+        "debt_end": {
+          "meaning": "Total debt after last included update",
+          "units": "dimensionless"
+        },
+        "debt_net": {
+          "meaning": "End minus start debt (signed)",
+          "units": "dimensionless"
+        },
+        "debt_birth": {
+          "meaning": "Sum positive increments of all sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_release": {
+          "meaning": "Sum magnitudes of negative increments of sampled debts over update/window",
+          "units": "dimensionless"
+        },
+        "debt_variation": {
+          "meaning": "Debt birth plus release; L1 turnover",
+          "units": "dimensionless"
+        },
+        "debt_rate": {
+          "meaning": "L1 debt variation divided by duration",
+          "units": "1/numerical time"
+        },
+        "debt_net_fraction": {
+          "meaning": "Absolute net debt change divided by L1 turnover; undefined if turnover zero",
+          "units": "dimensionless"
+        },
+        "opened_modes": {
+          "meaning": "Number of zero-to-positive sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "closed_modes": {
+          "meaning": "Number of positive-to-zero sampled mode transitions, may include repeats",
+          "units": "count"
+        },
+        "zero_debt_steps": {
+          "meaning": "Included post-update states with no positive sampled debt",
+          "units": "count"
+        },
+        "positive_debt_steps": {
+          "meaning": "Included post-update states with at least one positive sampled debt",
+          "units": "count"
+        },
+        "start_cycle": {
+          "meaning": "Rejection cycle ID at first included update",
+          "units": "index"
+        },
+        "end_cycle": {
+          "meaning": "Rejection cycle ID at last included update",
+          "units": "index"
+        },
+        "start_age": {
+          "meaning": "Age since last rejection at first included update",
+          "units": "step"
+        },
+        "end_age": {
+          "meaning": "Age since last rejection at last included update",
+          "units": "step"
+        },
+        "cycle_transitions": {
+          "meaning": "Count adjacent included updates with different cycle IDs",
+          "units": "count"
+        },
+        "dt_changes": {
+          "meaning": "Count adjacent included updates with different accepted dt",
+          "units": "count"
+        },
+        "eligible_steps": {
+          "meaning": "Number of strict endpoint eligible updates in terminal window",
+          "units": "count"
+        },
+        "eligible_step_fraction": {
+          "meaning": "Eligible steps / included steps",
+          "units": "dimensionless"
+        },
+        "eligible_duration": {
+          "meaning": "Sum of dt on strict endpoint eligible updates",
+          "units": "numerical time"
+        },
+        "eligible_time_fraction": {
+          "meaning": "Eligible duration / total duration",
+          "units": "dimensionless"
+        },
+        "region_entries": {
+          "meaning": "Adjacent outside-to-inside transitions within terminal window",
+          "units": "count"
+        },
+        "region_exits": {
+          "meaning": "Adjacent inside-to-outside transitions within terminal window",
+          "units": "count"
+        },
+        "inside_debt_variation": {
+          "meaning": "L1 spectral variation on eligible updates only",
+          "units": "dimensionless"
+        },
+        "inside_opened_modes": {
+          "meaning": "Zero-to-positive transitions on eligible updates only",
+          "units": "count"
+        },
+        "inside_closed_modes": {
+          "meaning": "Positive-to-zero transitions on eligible updates only",
+          "units": "count"
+        }
+      }
+    }
+  }
+}
