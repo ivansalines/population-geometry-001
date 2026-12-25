@@ -1,0 +1,9 @@
+mode,witness,factor_exact,coordinate_l2,coordinate_linf
+native,left_support,1,2.503590203896179,1.0
+native,right_support,1,2.5309231646093,1.0
+native,root_boundary_locked__interior_redistribution_strong,1,3.150667527380758,1.0
+native,root_boundary_locked__interior_redistribution_weak,1,7.4657072814114835,1.0
+matched_l2,left_support,3146149400246867/2500000000000000,3.150667527380758,1.2584597600987468
+matched_l2,right_support,12448688966293169/10000000000000000,3.150667527380758,1.2448688966293169
+matched_l2,root_boundary_locked__interior_redistribution_strong,1,3.150667527380758,1.0
+matched_l2,root_boundary_locked__interior_redistribution_weak,844037251561003/2000000000000000,3.150667527380758,0.4220186257805015

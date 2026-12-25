@@ -1,0 +1,5 @@
+mode,witness,factor_exact,coordinate_l2,coordinate_linf
+native,root_boundary_locked__interior_redistribution_strong,1,3.150667527380758,1.0
+native,root_boundary_locked__interior_redistribution_weak,1,7.4657072814114835,1.0
+matched_l2,root_boundary_locked__interior_redistribution_strong,1,3.150667527380758,1.0
+matched_l2,root_boundary_locked__interior_redistribution_weak,844037251561003/2000000000000000,3.150667527380758,0.4220186257805015

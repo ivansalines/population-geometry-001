@@ -1,0 +1,292 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/SCIENTIFIC_REPORT.md: OK
+./preflight/boundary_replay.csv: OK
+./preflight/csv_dictionary.json: OK
+./preflight/group_summary.csv: OK
+./preflight/output_sha256.txt: OK
+./preflight/response_windows.csv: OK
+./preflight/root_replay.csv: OK
+./preflight/run_report.json: OK
+./preflight/sample_diagnostics.csv: OK
+./preflight/scan_summary.csv: OK
+./preflight/scientific_summary.json: OK
+./preflight/smoke.log: OK
+./preflight/witness_norms.csv: OK
+./preflight/witness_pair_comparison.csv: OK
+./requirements.txt: OK
+./scripts/auth_v36.py: OK
+./scripts/energy_reference_v27.py: OK
+./scripts/inspect_population_geometry_v28.py: OK
+./scripts/inspect_population_geometry_v29.py: OK
+./scripts/inspect_population_geometry_v30.py: OK
+./scripts/inspect_population_geometry_v31.py: OK
+./scripts/inspect_population_geometry_v32.py: OK
+./scripts/inspect_population_geometry_v33.py: OK
+./scripts/inspect_population_geometry_v34.py: OK
+./scripts/inspect_population_geometry_v35.py: OK
+./scripts/inspect_population_geometry_v36.py: OK
+./scripts/inspect_population_geometry_v37.py: OK
+./scripts/inspect_population_geometry_v38.py: OK
+./scripts/inspect_population_geometry_v39.py: OK
+./scripts/inspect_population_geometry_v40.py: OK
+./scripts/parent_reference.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/summarize_v37_sendback.py: OK
+./scripts/summarize_v39_windows.py: OK
+SELF TEST PASS: tensor covariance, tilted quadratic ridge, missing-slice separation, monotone field
+V35 SELF TEST PASS: planar intrinsic area, diagonal agreement, area-weight endpoints
+V36 SELF TEST PASS: metric contraction and log/raw Hessian distinction
+V37 SELF TEST PASS: moving zero, sign gauge, analytic eigenline derivative
+V38 SELF TEST PASS: matched-control uniqueness, censored sampled threshold, synthetic relaxation and overlap controls
+V39 SELF TEST PASS: nested amplitudes, disjoint windows, invalid censoring, oriented local matching
+V40 SELF TEST PASS: minimal rotation, gauge sign, flat frustrated cycle
+AUTHENTICATED {28: 11, 29: 11, 30: 15, 31: 16, 32: 18, 33: 14, 34: 12, 35: 15, 36: 12, 37: 14, 38: 13, 39: 14} points 15117
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 44
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 44
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 46
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 46
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 80
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 80
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 80
+AUDIT {'mode': 'native', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 80
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 66
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 66
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 69
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 69
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 120
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 120
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 120
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 120
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 57
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 57
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 93
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 93
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 93
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 93
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 72
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 72
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 75
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 75
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 126
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 126
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 126
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 126
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 52
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 52
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 54
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 54
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 88
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 88
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 88
+AUDIT {'mode': 'native', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 88
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 44
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 44
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 48
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 48
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 82
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 82
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 82
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 82
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 55
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 55
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 89
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 89
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 92
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 92
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 48
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 48
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 84
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 84
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 84
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 84
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 62
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 61
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 54
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 54
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 94
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 95
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 98
+AUDIT {'mode': 'native', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 98
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 44
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 44
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 46
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 46
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 80
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 80
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 80
+AUDIT {'mode': 'matched_l2', 'alpha': 1.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 80
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 66
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 66
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 69
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 69
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 120
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 120
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 120
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 120
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 57
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 57
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 93
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 93
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 93
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 93
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 72
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 72
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 75
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 75
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 126
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 126
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 126
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 126
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 52
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 52
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 54
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 54
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 88
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 88
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 88
+AUDIT {'mode': 'matched_l2', 'alpha': 1.375, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 88
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 44
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 44
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 48
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 48
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 82
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 82
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 82
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 82
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 55
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 55
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 89
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 89
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 92
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 1, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 92
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': -1} scans 48
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'left_support', 'sign': 1} scans 48
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': -1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'right_support', 'sign': 1} scans 50
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 84
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 84
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 84
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 1, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 84
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': -1} scans 62
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'left_support', 'sign': 1} scans 61
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': -1} scans 54
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'right_support', 'sign': 1} scans 54
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': -1} scans 94
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_strong', 'sign': 1} scans 95
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': -1} scans 98
+AUDIT {'mode': 'matched_l2', 'alpha': 2.0, 'h': 2, 'r': 2, 'witness': 'root_boundary_locked__interior_redistribution_weak', 'sign': 1} scans 98
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "scope": "full",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_manifests": {
+    "28": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+    "29": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+    "30": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+    "31": "dbad98250ef1aff3ef209433675af09eac202356d9f1f85f486ea87f98d44243",
+    "32": "07322443477702f46231a69415f30b09ad3db3554b015a3419da4493764080f4",
+    "33": "81404a7cdaf331cfd4daabd3ad2eff79be7b7f94198e4d1c1c12ee45e6a26bc2",
+    "34": "2459205c4df6bef449ff3bdd89813476615ff474f1d33ddc83aaf119e11a6867",
+    "35": "05cb7d41b3ae6a6a8852c136442047b7393d88c90df29ae9f90f043d9cdbb7af",
+    "36": "2f144ce95891b27586b187375f4463ebce7693b65968ad4e6e9a0574fd29047a",
+    "37": "6f320efd76114b0b364484784bf4989e70fc6fa80518594c9be89a9ebfcb75fa",
+    "38": "877aec78b2f2833ecc2585deaf6cb640f75c17e8647f89f82eaab600468cda1e",
+    "39": "2d4e1369920b006e0119014dc963419be06d562b3e6191473ed36f646103c251"
+  },
+  "parent_hashes_verified": {
+    "28": 11,
+    "29": 11,
+    "30": 15,
+    "31": 16,
+    "32": 18,
+    "33": 14,
+    "34": 12,
+    "35": 15,
+    "36": 12,
+    "37": 14,
+    "38": 13,
+    "39": 14
+  },
+  "points": 15117,
+  "locked_exact_nullity": 116,
+  "amplitudes": [
+    0.0,
+    1e-09,
+    3e-09,
+    1e-08,
+    1.5e-08,
+    2e-08,
+    2.5e-08,
+    3e-08,
+    4.75e-08,
+    6.5e-08,
+    8.25e-08,
+    1e-07,
+    1.5e-07,
+    2e-07,
+    2.5e-07,
+    3e-07,
+    4.75e-07,
+    6.5e-07,
+    8.25e-07,
+    1e-06
+  ],
+  "thresholds": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "methods": [
+    "ambient",
+    "common_frame",
+    "edge_cycle"
+  ],
+  "modes": [
+    "native",
+    "matched_l2"
+  ],
+  "rows": {
+    "witness_pair_comparison": 41088,
+    "sample_diagnostics": 217200,
+    "response_windows": 61919,
+    "scan_summary": 130320,
+    "group_summary": 1968,
+    "paired_controls": 768,
+    "root_replay": 4864,
+    "boundary_replay": 2880,
+    "witness_norms": 8
+  },
+  "findings": {
+    "native_samples": 107960,
+    "native_incoherent_bracket_samples": 14906,
+    "common_frame_recovered_at_half": 0,
+    "edge_cycle_recovered_at_half": 39,
+    "negative_cycle_samples": 203,
+    "ambient_recovered_at_quarter": 4166,
+    "common_frame_recovered_at_quarter": 4166,
+    "edge_cycle_recovered_at_quarter": 4209,
+    "median_ambient_coherence": 0.13626257053039284,
+    "median_common_frame_coherence": 0.13620482022980152,
+    "median_edge_cycle_coherence": 0.13756484727519397,
+    "median_max_normal_turn_deg": 1.5229607258864892,
+    "median_abs_loop_holonomy_rad": 1.5548565061988825e-05
+  },
+  "limitations": [
+    "Minimal normal rotations are discrete transport approximations, not certified Levi-Civita convergence. Common frame uses direct anchor path; edge cycle uses consecutive edge rotations, with sign-frustration rejection. Different gates have different meanings.",
+    "Only the v39 selected squares are replayed; no global feature continuation or continuous amplitude certificate. Invalid support is not closure.",
+    "L2 matching is on the 272 raw energy coordinates, not physical work or kinetic norm; scale factors rational approximations. Witness comparison uses the intersection of selected cells and same sign; it does not imply a common physical forcing.",
+    "Static t is not time; no scar, solver admissibility, or physical relaxation inferred. h1 boundary lock only."
+  ]
+}
