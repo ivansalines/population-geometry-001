@@ -1,0 +1,444 @@
+{
+  "schema_version": "v49",
+  "classification": "STATIC_NUMERICAL_DIAGNOSTIC_ONLY",
+  "files": {
+    "paired_trials.csv": {
+      "key": [
+        "grid",
+        "Winding",
+        "Q",
+        "field",
+        "amplitude",
+        "dt"
+      ],
+      "columns": {
+        "grid": {
+          "description": "Number of nodes along each axis (square grid).",
+          "units": "count"
+        },
+        "Winding": {
+          "description": "Azimuthal winding number n.",
+          "units": "count"
+        },
+        "Q": {
+          "description": "Target constrained weighted squared norm.",
+          "units": "weighted norm squared"
+        },
+        "field": {
+          "description": "Synthetic perturbation family; alternating signs at adjacent nodes for checkerboard.",
+          "units": "category"
+        },
+        "amplitude": {
+          "description": "Fractional multiplicative perturbation of the Gaussian reference before normalization.",
+          "units": "dimensionless"
+        },
+        "dt": {
+          "description": "Numerical trial step size, common to both fields.",
+          "units": "numerical time"
+        },
+        "mu_R": {
+          "description": "dt/dR\u00b2.",
+          "units": "dimensionless"
+        },
+        "mu_Z": {
+          "description": "dt/dZ\u00b2.",
+          "units": "dimensionless"
+        },
+        "dt_over_diffusion_R": {
+          "description": "Trial dt divided by radial diffusion-only limit.",
+          "units": "dimensionless"
+        },
+        "dt_over_diffusion_Z": {
+          "description": "Trial dt divided by axial diffusion-only limit.",
+          "units": "dimensionless"
+        },
+        "dt_over_diffusion_joint": {
+          "description": "Trial dt divided by combined diffusion-only limit.",
+          "units": "dimensionless"
+        },
+        "G_pair": {
+          "description": "Weighted norm of output difference divided by weighted norm of input difference.",
+          "units": "dimensionless"
+        },
+        "G_tangent": {
+          "description": "Directional derivative output norm divided by input tangent norm.",
+          "units": "dimensionless"
+        },
+        "signed_tangent_gain": {
+          "description": "Signed projection of directional derivative onto input tangent, divided by its squared norm.",
+          "units": "dimensionless"
+        },
+        "tangent_orthogonal_gain": {
+          "description": "Weighted gain component orthogonal to the input tangent in common ambient coordinates.",
+          "units": "dimensionless"
+        },
+        "signed_pair_gain": {
+          "description": "Signed projection of output difference onto input difference, divided by squared input difference norm.",
+          "units": "dimensionless"
+        },
+        "pair_orthogonal_gain": {
+          "description": "Weighted gain component orthogonal to input difference.",
+          "units": "dimensionless"
+        },
+        "base_diag_accept": {
+          "description": "Unperturbed trial has diagnostic energy change <=0.",
+          "units": "boolean"
+        },
+        "base_cons_accept": {
+          "description": "Unperturbed trial has conservative energy change <=0.",
+          "units": "boolean"
+        },
+        "diag_accept": {
+          "description": "Perturbed trial has diagnostic energy change <=0.",
+          "units": "boolean"
+        },
+        "cons_accept": {
+          "description": "Perturbed trial has conservative energy change <=0.",
+          "units": "boolean"
+        },
+        "delta_E_diag": {
+          "description": "Diagnostic energy after minus before perturbed trial.",
+          "units": "model energy"
+        },
+        "delta_E_cons": {
+          "description": "Conservative energy after minus before perturbed trial.",
+          "units": "model energy"
+        },
+        "amplified_pair": {
+          "description": "Paired gain >1+1e-8.",
+          "units": "boolean"
+        },
+        "amplified_tangent": {
+          "description": "Directional tangent gain >1+1e-8.",
+          "units": "boolean"
+        },
+        "triple": {
+          "description": "Perturbed diagnostic acceptance AND conservative rejection AND paired amplification.",
+          "units": "boolean"
+        },
+        "triple_both_diag": {
+          "description": "Triple witness with unperturbed diagnostic acceptance as well.",
+          "units": "boolean"
+        },
+        "parent_replay_match": {
+          "description": "Matching v48 trial key exists and both acceptance flags agree; false for new trials.",
+          "units": "boolean"
+        },
+        "floor_nodes": {
+          "description": "Number of raw perturbed trial nodes below floor epsilon.",
+          "units": "count"
+        },
+        "Q_relative_error": {
+          "description": "Absolute relative error of perturbed output Q.",
+          "units": "dimensionless"
+        }
+      },
+      "provenance": "Static original solver and v48 helper, v49 generated",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "diffusion_spectrum.csv": {
+      "key": [
+        "grid"
+      ],
+      "columns": {
+        "grid": {
+          "description": "Number of nodes along each axis (square grid).",
+          "units": "count"
+        },
+        "dR": {
+          "description": "Radial grid spacing.",
+          "units": "model length"
+        },
+        "dZ": {
+          "description": "Axial grid spacing.",
+          "units": "model length"
+        },
+        "lambda_R_max": {
+          "description": "Largest eigenvalue of negative radial conservative Laplacian.",
+          "units": "inverse numerical time"
+        },
+        "lambda_Z_max": {
+          "description": "Largest eigenvalue of negative axial conservative Laplacian.",
+          "units": "inverse numerical time"
+        },
+        "lambda_joint_max": {
+          "description": "Sum of radial and axial maximum eigenvalues.",
+          "units": "inverse numerical time"
+        },
+        "dt_R": {
+          "description": "2/lambda_R_max; radial diffusion-only reference.",
+          "units": "numerical time"
+        },
+        "dt_Z": {
+          "description": "2/lambda_Z_max; axial diffusion-only reference.",
+          "units": "numerical time"
+        },
+        "dt_joint": {
+          "description": "2/lambda_joint_max; joint diffusion-only reference.",
+          "units": "numerical time"
+        }
+      },
+      "provenance": "Static original solver and v48 helper, v49 generated",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "tangent_checks.csv": {
+      "key": [
+        "grid",
+        "Winding",
+        "Q",
+        "field",
+        "dt"
+      ],
+      "columns": {
+        "grid": {
+          "description": "Number of nodes along each axis (square grid).",
+          "units": "count"
+        },
+        "Winding": {
+          "description": "Azimuthal winding number n.",
+          "units": "count"
+        },
+        "Q": {
+          "description": "Target constrained weighted squared norm.",
+          "units": "weighted norm squared"
+        },
+        "field": {
+          "description": "Synthetic perturbation family; alternating signs at adjacent nodes for checkerboard.",
+          "units": "category"
+        },
+        "dt": {
+          "description": "Numerical trial step size, common to both fields.",
+          "units": "numerical time"
+        },
+        "relative_FD_error": {
+          "description": "Norm of symmetric finite-difference derivative minus analytic directional derivative, divided by analytic norm.",
+          "units": "dimensionless"
+        },
+        "mask_changes": {
+          "description": "Count of raw trial nodes with different floor masks in plus/minus finite differences.",
+          "units": "count"
+        },
+        "tangent_residual": {
+          "description": "Absolute weighted cosine of output directional derivative with output base field; zero for tangent.",
+          "units": "dimensionless"
+        }
+      },
+      "provenance": "Static original solver and v48 helper, v49 generated",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "trial_groups.csv": {
+      "key": [
+        "grid",
+        "field"
+      ],
+      "columns": {
+        "grid": {
+          "description": "Number of nodes along each axis (square grid).",
+          "units": "count"
+        },
+        "field": {
+          "description": "Synthetic perturbation family; alternating signs at adjacent nodes for checkerboard.",
+          "units": "category"
+        },
+        "trials": {
+          "description": "Number of perturbed trials in group.",
+          "units": "count"
+        },
+        "amplified_pair": {
+          "description": "Count of trials satisfying: Paired gain >1+1e-8.",
+          "units": "count"
+        },
+        "amplified_tangent": {
+          "description": "Count of trials satisfying: Directional tangent gain >1+1e-8.",
+          "units": "count"
+        },
+        "triple": {
+          "description": "Count of trials satisfying: Perturbed diagnostic acceptance AND conservative rejection AND paired amplification.",
+          "units": "count"
+        },
+        "triple_both_diag": {
+          "description": "Count of trials satisfying: Triple witness with unperturbed diagnostic acceptance as well.",
+          "units": "count"
+        },
+        "max_G_pair": {
+          "description": "Maximum paired gain in group.",
+          "units": "dimensionless"
+        },
+        "max_G_tangent": {
+          "description": "Maximum directional tangent gain in group.",
+          "units": "dimensionless"
+        }
+      },
+      "provenance": "Static original solver and v48 helper, v49 generated",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "historical_thresholds.csv": {
+      "key": [
+        "Winding",
+        "Q",
+        "reference",
+        "group"
+      ],
+      "columns": {
+        "Winding": {
+          "description": "Azimuthal winding number n.",
+          "units": "count"
+        },
+        "Q": {
+          "description": "Target constrained weighted squared norm.",
+          "units": "weighted norm squared"
+        },
+        "reference": {
+          "description": "Diffusion-only reference direction: joint, R, Z.",
+          "units": "category"
+        },
+        "dt_threshold": {
+          "description": "Numerical dt reference for chosen direction.",
+          "units": "numerical time"
+        },
+        "group": {
+          "description": "All accepted, above dt threshold, or at_or_below dt threshold.",
+          "units": "category"
+        },
+        "accepted": {
+          "description": "Number of accepted updates in stratum.",
+          "units": "count"
+        },
+        "accepted_fraction": {
+          "description": "Accepted count divided by all accepted updates for same Q.",
+          "units": "dimensionless"
+        },
+        "low_D": {
+          "description": "Number of accepted updates with actual/nominal loss <0.5.",
+          "units": "count"
+        },
+        "low_D_fraction": {
+          "description": "Low-D count divided by accepted count in stratum.",
+          "units": "dimensionless"
+        },
+        "nominal_share": {
+          "description": "Sum of Q F_pre\u00b2 dt in stratum divided by same sum across accepted ledger.",
+          "units": "dimensionless"
+        },
+        "actual_share": {
+          "description": "Sum of observed losses in stratum divided by total observed loss.",
+          "units": "dimensionless"
+        },
+        "time_share": {
+          "description": "Sum of accepted dt in stratum divided by total accepted dt.",
+          "units": "dimensionless"
+        },
+        "defect_share": {
+          "description": "Signed net nominal-minus-actual loss in stratum divided by total signed net defect.",
+          "units": "dimensionless"
+        },
+        "low_D_nominal_share": {
+          "description": "Nominal loss in stratum restricted to low-D updates divided by total nominal loss among low-D updates.",
+          "units": "dimensionless"
+        },
+        "all_attempts": {
+          "description": "Accepted plus rejected attempts in dt stratum, initialization excluded.",
+          "units": "count"
+        },
+        "rejected": {
+          "description": "Rejected attempts in stratum, initialization excluded.",
+          "units": "count"
+        }
+      },
+      "provenance": "Authenticated v43a ledger",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "historical_dt_bins.csv": {
+      "key": [
+        "Q",
+        "ratio_low",
+        "ratio_high"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Target constrained weighted squared norm.",
+          "units": "weighted norm squared"
+        },
+        "ratio_low": {
+          "description": "Exclusive lower edge of dt/radial reference bin.",
+          "units": "dimensionless"
+        },
+        "ratio_high": {
+          "description": "Inclusive upper edge of dt/radial reference bin; inf means unbounded.",
+          "units": "dimensionless"
+        },
+        "count": {
+          "description": "Accepted updates in bin.",
+          "units": "count"
+        },
+        "low_D_count": {
+          "description": "Accepted updates with D<0.5.",
+          "units": "count"
+        },
+        "nominal_share": {
+          "description": "Sum of Q F_pre\u00b2 dt in stratum divided by same sum across accepted ledger.",
+          "units": "dimensionless"
+        },
+        "loss_share": {
+          "description": "Observed loss in bin divided by total observed loss.",
+          "units": "dimensionless"
+        },
+        "median_D": {
+          "description": "Median actual/nominal loss among accepted updates in bin.",
+          "units": "dimensionless"
+        },
+        "median_force_pre": {
+          "description": "Median logged pre-update relative force norm among accepted updates in bin.",
+          "units": "relative force norm"
+        }
+      },
+      "provenance": "Authenticated v43a ledger",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    },
+    "ledger_summary.csv": {
+      "key": [
+        "Q"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Target constrained weighted squared norm.",
+          "units": "weighted norm squared"
+        },
+        "accepted": {
+          "description": "Number of accepted updates in stratum.",
+          "units": "count"
+        },
+        "rejected": {
+          "description": "Rejected attempts in stratum, initialization excluded.",
+          "units": "count"
+        },
+        "time": {
+          "description": "Sum of actual accepted step sizes.",
+          "units": "numerical time"
+        },
+        "min_dt": {
+          "description": "Minimum accepted step size.",
+          "units": "numerical time"
+        },
+        "max_dt": {
+          "description": "Maximum accepted step size.",
+          "units": "numerical time"
+        },
+        "nominal_loss": {
+          "description": "Sum of Q F_pre\u00b2 dt over all accepted updates.",
+          "units": "model energy"
+        },
+        "actual_loss": {
+          "description": "Total energy loss from consecutive accepted diagnostic energies.",
+          "units": "model energy"
+        },
+        "low_D_count": {
+          "description": "Accepted updates with D<0.5.",
+          "units": "count"
+        }
+      },
+      "provenance": "Authenticated v43a ledger",
+      "missing": "Empty CSV cell = undefined (e.g. empty bin); inf = unbounded bin edge only."
+    }
+  }
+}
