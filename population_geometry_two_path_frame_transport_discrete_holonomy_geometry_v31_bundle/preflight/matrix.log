@@ -1,0 +1,33 @@
+SELF TEST PASS: spherical area, plane, saddle, separable curved graph, flat connection, analytic derivative, block boundary
+AUTHENTICATED 11 11 15 nodes 12681 cells 11412 affected 368
+{
+  "classification": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "source_points_sha256": "cf54b1a1880289f570f975b52c67b2456f83eddaf35d2de7f519ae95f698212f",
+  "parent_v28_manifest": "e8e9bf44922ff85c9bed55aa65b3e926e69920a8b697e98960b29ceb74652696",
+  "parent_v29_manifest": "f768dba1475c59fd5cac7034c59d532661edae4d70b762dd83448596ecfa0c47",
+  "parent_v30_manifest": "a01ac440e6f0a233fb6c0cd88d877cc17c38cbe01448b4cdba0cb326d7b40aab",
+  "parent_hashes_verified": [
+    11,
+    11,
+    15
+  ],
+  "nodes": 12681,
+  "elementary_cells": 11412,
+  "affected_cells": 368,
+  "coordinates": 272,
+  "profile_nullity": 176,
+  "root_nullity": 184,
+  "matrix_only": true,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "limitations": [
+    "Discrete normal connection of the scaled energy graph; W is discrete, Q not time.",
+    "Central differences require all neighbor nodes; no bridges across missing or excluded samples.",
+    "Holonomy is a connection-dependent geometric observable; flat chart control is not a physical alternative.",
+    "Normal spherical area and minimal rotation agree for this geodesic normal polygon; triangulations are not independent physical measurements.",
+    "Gaussian curvature area is an approximation, not an equality or continuum certificate.",
+    "Numerical rank depends on tolerance and chosen Euclidean input norm; solver admissibility not established.",
+    "Block sums use overlapping blocks and do not imply independent measurements; scale stacking is sensitivity control."
+  ]
+}
