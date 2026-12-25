@@ -1,0 +1,434 @@
+{
+  "generator": "scripts/inspect_population_geometry_v50.py",
+  "source": "inputs/parent_v49_sendback.zip; embedded v43a complete ledgers",
+  "conventions": "W=4; positive log gain means growth; negative means decay; empty interval gain 1; -inf exact zero product; blank D if denominator zero; event windows complete only; missing strata omitted; no physical units inferred.",
+  "tables": {
+    "control_windows.csv": {
+      "key": [
+        "Q",
+        "lambda_value",
+        "control",
+        "replicate",
+        "horizon_steps"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "control": {
+          "meaning": "Original/reversed/constant mean/iid permutation/block50 permutation",
+          "unit": "category"
+        },
+        "replicate": {
+          "meaning": "Zero-based seeded control index",
+          "unit": "index"
+        },
+        "horizon_steps": {
+          "meaning": "Fixed window length",
+          "unit": "accepted step"
+        },
+        "windows": {
+          "meaning": "Number of complete overlapping windows",
+          "unit": "count"
+        },
+        "positive_fraction": {
+          "meaning": "Fraction of windows with log gain >1e-10",
+          "unit": "fraction"
+        },
+        "max_log_gain": {
+          "meaning": "Maximum log gain over complete windows of specified length",
+          "unit": "natural log gain"
+        },
+        "max_start_step": {
+          "meaning": "First maximizing window start, inclusive 1-based",
+          "unit": "step"
+        },
+        "max_end_step": {
+          "meaning": "Last step of maximizing window, inclusive 1-based",
+          "unit": "step"
+        },
+        "zero_product_windows": {
+          "meaning": "Count of windows with exact zero product",
+          "unit": "count"
+        }
+      }
+    },
+    "force_associations.csv": {
+      "key": [
+        "Q",
+        "mode",
+        "horizon_steps",
+        "step_decile",
+        "prior_positive"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "horizon_steps": {
+          "meaning": "Fixed window length",
+          "unit": "accepted step"
+        },
+        "step_decile": {
+          "meaning": "Zero-based accepted-step progress stratum, 0 to 9",
+          "unit": "index"
+        },
+        "prior_positive": {
+          "meaning": "Previous h accepted steps have log gain >1e-10, excludes current update",
+          "unit": "boolean"
+        },
+        "count": {
+          "meaning": "Number of current accepted updates in association stratum",
+          "unit": "count"
+        },
+        "rejection_event_count": {
+          "meaning": "Count of updates preceded by one or more rejections",
+          "unit": "count"
+        },
+        "low_D_count": {
+          "meaning": "Count with D<0.5",
+          "unit": "count"
+        },
+        "force_doubling_count": {
+          "meaning": "Count with F_post > 2 F_pre",
+          "unit": "count"
+        }
+      }
+    },
+    "horizon_windows.csv": {
+      "key": [
+        "Q",
+        "lambda_value",
+        "horizon_steps"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "lambda_fraction": {
+          "meaning": "Eigenvalue divided by joint maximum",
+          "unit": "dimensionless"
+        },
+        "horizon_steps": {
+          "meaning": "Fixed window length",
+          "unit": "accepted step"
+        },
+        "windows": {
+          "meaning": "Number of complete overlapping windows",
+          "unit": "count"
+        },
+        "positive_fraction": {
+          "meaning": "Fraction of windows with log gain >1e-10",
+          "unit": "fraction"
+        },
+        "max_log_gain": {
+          "meaning": "Maximum log gain over complete windows of specified length",
+          "unit": "natural log gain"
+        },
+        "max_start_step": {
+          "meaning": "First maximizing window start, inclusive 1-based",
+          "unit": "step"
+        },
+        "max_end_step": {
+          "meaning": "Last step of maximizing window, inclusive 1-based",
+          "unit": "step"
+        },
+        "zero_product_windows": {
+          "meaning": "Count of windows with exact zero product",
+          "unit": "count"
+        }
+      }
+    },
+    "ledger_summary.csv": {
+      "key": [
+        "Q"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "accepted": {
+          "meaning": "Number of accepted updates excluding initialization",
+          "unit": "count"
+        },
+        "rejected": {
+          "meaning": "Number of rejected attempts excluding initialization",
+          "unit": "count"
+        },
+        "time": {
+          "meaning": "Sum of accepted dt",
+          "unit": "numerical time"
+        },
+        "mean_dt": {
+          "meaning": "Mean accepted dt",
+          "unit": "numerical time"
+        },
+        "min_dt": {
+          "meaning": "Minimum accepted dt",
+          "unit": "numerical time"
+        },
+        "max_dt": {
+          "meaning": "Maximum accepted dt",
+          "unit": "numerical time"
+        }
+      }
+    },
+    "order_controls.csv": {
+      "key": [
+        "Q",
+        "lambda_value",
+        "control",
+        "replicate"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "control": {
+          "meaning": "Original/reversed/constant mean/iid permutation/block50 permutation",
+          "unit": "category"
+        },
+        "replicate": {
+          "meaning": "Zero-based seeded control index",
+          "unit": "index"
+        },
+        "mean_log_gain": {
+          "meaning": "Mean natural log absolute one-step gain; -inf if any exact zero",
+          "unit": "log gain per accepted update"
+        },
+        "zero_factors": {
+          "meaning": "Count of exactly zero one-step gains",
+          "unit": "count"
+        },
+        "max_interval_log_gain": {
+          "meaning": "Largest contiguous sum of log gains, allowing empty interval",
+          "unit": "natural log gain"
+        },
+        "max_interval_start_step": {
+          "meaning": "First accepted step of maximizing interval, 1-based inclusive, 0 for empty",
+          "unit": "step"
+        },
+        "max_interval_end_step": {
+          "meaning": "Last accepted step, 1-based inclusive, 0 for empty",
+          "unit": "step"
+        },
+        "max_interval_steps": {
+          "meaning": "Number of updates in maximizing interval",
+          "unit": "step"
+        },
+        "longest_amplifying_run": {
+          "meaning": "Longest consecutive run with absolute gain strictly >1",
+          "unit": "step"
+        }
+      }
+    },
+    "rejection_events.csv": {
+      "key": [
+        "Q",
+        "mode",
+        "horizon_steps",
+        "accepted_step"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "horizon_steps": {
+          "meaning": "Fixed window length",
+          "unit": "accepted step"
+        },
+        "accepted_step": {
+          "meaning": "Accepted step immediately following rejected attempt(s), 1-based",
+          "unit": "step"
+        },
+        "rejected_attempts": {
+          "meaning": "Failed trials preceding this accepted step",
+          "unit": "count"
+        },
+        "dt_previous": {
+          "meaning": "Previous accepted dt",
+          "unit": "numerical time"
+        },
+        "dt_accepted": {
+          "meaning": "Event accepted dt",
+          "unit": "numerical time"
+        },
+        "force_pre": {
+          "meaning": "Recorded norm prior to accepted update",
+          "unit": "model force norm"
+        },
+        "force_post": {
+          "meaning": "Recorded norm after accepted update",
+          "unit": "model force norm"
+        },
+        "D": {
+          "meaning": "Diagnostic energy drop / (Q F_pre^2 dt_accepted); not a discrete energy identity",
+          "unit": "dimensionless"
+        },
+        "before_log_gain": {
+          "meaning": "Log gain across h accepted updates before event, excludes event",
+          "unit": "natural log gain"
+        },
+        "after_log_gain": {
+          "meaning": "Log gain across h accepted updates starting at event",
+          "unit": "natural log gain"
+        },
+        "combined_log_gain": {
+          "meaning": "Sum of before and after log gains",
+          "unit": "natural log gain"
+        }
+      }
+    },
+    "rejection_summary.csv": {
+      "key": [
+        "Q",
+        "mode",
+        "horizon_steps"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "horizon_steps": {
+          "meaning": "Fixed window length",
+          "unit": "accepted step"
+        },
+        "events": {
+          "meaning": "Number of rejection events with complete before and after windows",
+          "unit": "count"
+        },
+        "median_before": {
+          "meaning": "Median before log gain",
+          "unit": "natural log gain"
+        },
+        "median_after": {
+          "meaning": "Median after log gain",
+          "unit": "natural log gain"
+        },
+        "before_positive_fraction": {
+          "meaning": "Fraction of before windows with log gain >1e-10",
+          "unit": "fraction"
+        },
+        "after_positive_fraction": {
+          "meaning": "Fraction of after windows with log gain >1e-10",
+          "unit": "fraction"
+        },
+        "combined_positive_fraction": {
+          "meaning": "Fraction of combined windows with log gain >1e-10",
+          "unit": "fraction"
+        },
+        "median_dt_ratio": {
+          "meaning": "Median accepted event dt divided by preceding accepted dt",
+          "unit": "dimensionless"
+        }
+      }
+    },
+    "spectral_summary.csv": {
+      "key": [
+        "Q",
+        "lambda_value"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Fixed charge label; W=4 for both ledgers",
+          "unit": "model charge"
+        },
+        "mode": {
+          "meaning": "Named extremal eigenvalue or sampled_mode",
+          "unit": "category"
+        },
+        "lambda_value": {
+          "meaning": "Eigenvalue of negative weighted conservative Laplacian",
+          "unit": "inverse squared model length"
+        },
+        "lambda_fraction": {
+          "meaning": "Eigenvalue divided by joint maximum",
+          "unit": "dimensionless"
+        },
+        "mean_log_gain": {
+          "meaning": "Mean natural log absolute one-step gain; -inf if any exact zero",
+          "unit": "log gain per accepted update"
+        },
+        "zero_factors": {
+          "meaning": "Count of exactly zero one-step gains",
+          "unit": "count"
+        },
+        "max_interval_log_gain": {
+          "meaning": "Largest contiguous sum of log gains, allowing empty interval",
+          "unit": "natural log gain"
+        },
+        "max_interval_start_step": {
+          "meaning": "First accepted step of maximizing interval, 1-based inclusive, 0 for empty",
+          "unit": "step"
+        },
+        "max_interval_end_step": {
+          "meaning": "Last accepted step, 1-based inclusive, 0 for empty",
+          "unit": "step"
+        },
+        "max_interval_steps": {
+          "meaning": "Number of updates in maximizing interval",
+          "unit": "step"
+        },
+        "longest_amplifying_run": {
+          "meaning": "Longest consecutive run with absolute gain strictly >1",
+          "unit": "step"
+        }
+      }
+    }
+  }
+}

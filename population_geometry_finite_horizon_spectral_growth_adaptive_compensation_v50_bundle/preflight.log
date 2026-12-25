@@ -1,0 +1,73 @@
+V50 SELF TEST PASS: direct products, max interval, zero factors, neutral mode
+Completed Q216: 67 spectral samples; 11 control modes
+Completed Q1269: 67 spectral samples; 11 control modes
+{
+  "v49_source": 25,
+  "v49_output": 12,
+  "v49_manifest_sha256": "2886b28ddaf73830e21f9d5c9e50e94742218f140f9e65851f91cc8fabc603ee",
+  "v43a_source": 63,
+  "v43a_output": 13,
+  "v43a_manifest_sha256": "08da6d7b9bcf2eae1a9ecb7acb3d4f5ea3e9d35d5e3f9f0fad3631f1a1d38241",
+  "classification": "LINEAR_DIFFUSION_SURROGATE_ONLY",
+  "full": false,
+  "spectral_samples": 67,
+  "discrete_eigenmode_count": 160000,
+  "shuffle_replicates": 3,
+  "rows": {
+    "spectral_summary": 134,
+    "horizon_windows": 938,
+    "order_controls": 198,
+    "control_windows": 1386,
+    "rejection_events": 22770,
+    "rejection_summary": 30,
+    "force_associations": 424,
+    "ledger_summary": 2
+  },
+  "named_modes": {
+    "axial_extreme": 397.9963623327502,
+    "radial_extreme": 1624.3148759046119,
+    "joint_extreme": 2022.311238237362
+  },
+  "limitations": [
+    "Frozen pure diffusion eigenmodes; no spatial fields, nonlinear tangent, floor or feedback replay.",
+    "Finite spectral sample: no certified maximum over all 160000 eigenmodes.",
+    "Log gains are natural logarithms; exact zeros imply minus infinity.",
+    "Permutation controls preserve dt multiset, not force, energy or an admissible adaptive trajectory.",
+    "Event windows overlap; descriptive association only; no significance or causal attribution.",
+    "Accepted-step clock is numerical, not physical."
+  ],
+  "joint": {
+    "216": {
+      "original": {
+        "mean_log_gain": -0.11654948160820823,
+        "max_interval_log_gain": 34.71902160159516,
+        "longest_amplifying_run": 122
+      },
+      "permutation_median_max_log_gain": 8.726150282943763,
+      "block50_median_max_log_gain": 147.84016924828938
+    },
+    "1269": {
+      "original": {
+        "mean_log_gain": -0.09758910704969789,
+        "max_interval_log_gain": 34.71902160159516,
+        "longest_amplifying_run": 123
+      },
+      "permutation_median_max_log_gain": 10.240735143575876,
+      "block50_median_max_log_gain": 146.3915154299939
+    }
+  },
+  "spectral_peak": {
+    "216": {
+      "lambda_value": 2022.311238237362,
+      "mean_log_gain": -0.11654948160820823,
+      "max_interval_log_gain": 34.71902160159516,
+      "max_interval_steps": 105
+    },
+    "1269": {
+      "lambda_value": 2022.311238237362,
+      "mean_log_gain": -0.09758910704969789,
+      "max_interval_log_gain": 34.71902160159516,
+      "max_interval_steps": 105
+    }
+  }
+}
